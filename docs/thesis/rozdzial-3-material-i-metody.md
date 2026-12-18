@@ -297,29 +297,7 @@ Wynik SUS mieści się w zakresie 0-100 punktów i interpretowany jest następuj
 
 Na potrzeby badania kwestionariusz SUS przetłumaczono na język polski, zachowując oryginalną strukturę 10 stwierdzeń.
 
-### 3.4.8. Adaptacja Kart ocen z Procedury MZ v2.3
-
-Jako dodatkowe narzędzie ewaluacyjne zastosowano adaptację **Kart ocen** zdefiniowanych w Procedurze postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych [Ministerstwo Zdrowia, 2024, zał. nr 15-26]. W oryginale Karty ocen stanowią ustrukturyzowany formularz wypełniany przez uczestników akcji ratowniczej po jej zakończeniu, służący identyfikacji obszarów wymagających poprawy.
-
-Na potrzeby niniejszego badania zaadaptowano format Kart ocen, stosując oryginalną trzystopniową skalę:
-
-| Ocena | Znaczenie |
-|-------|-----------|
-| **Prawidłowa** | Zadanie zrealizowane poprawnie, bez istotnych uchybień |
-| **Nieoptymalna** | Zadanie zrealizowane, ale z uchybieniami wpływającymi na efektywność |
-| **Wymaga poprawy** | Zadanie zrealizowane z istotnymi brakami lub niezrealizowane |
-
-Ocenie podlegały trzy obszary, odpowiadające wymiarom ocenianym w oryginalnych Kartach ocen:
-
-1. **Przepływ informacji** — czy dane o poszkodowanych (kategoria, numer, obrażenia) były rejestrowane w sposób umożliwiający szybki dostęp i odczyt?
-2. **Podejmowanie decyzji** — czy klasyfikacja segregacyjna i dyslokacja poszkodowanych były realizowane w sposób systematyczny i zgodny z algorytmem START?
-3. **Dokumentacja i raportowanie** — czy raport końcowy zawierał elementy wymagane przez Raport GDM [zał. nr 14] i był sporządzony w sposób czytelny?
-
-Oceny dokonywał obserwator (autor badania lub wyznaczony asystent) na podstawie obserwacji przebiegu sesji eksperymentalnej oraz analizy wytworzonej dokumentacji (tradycyjnej lub cyfrowej). Każdy uczestnik otrzymywał odrębną ocenę dla sesji tradycyjnej i sesji z aplikacją, co umożliwiało porównanie jakości realizacji zadań KAM między obiema metodami w ramach schematu crossover.
-
-Zastosowanie adaptacji oficjalnego narzędzia ewaluacyjnego z Procedury MZ v2.3 wzmacnia ekologiczną trafność badania — uczestnik jest oceniany według kryteriów, które obowiązują w realnej praktyce ratowniczej.
-
-### 3.4.9. Rola Dyspozytora Medycznego (DM) w eksperymencie
+### 3.4.8. Rola Dyspozytora Medycznego (DM) w eksperymencie
 
 W celu zwiększenia ekologicznej trafności badania i odwzorowania realistycznego przepływu informacji zdefiniowanego w Procedurze MZ v2.3, prowadzący eksperyment pełnił jednocześnie rolę Dyspozytora Medycznego (DM) — uproszczoną, łączącą funkcje DM-W i GDM.
 

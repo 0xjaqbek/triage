@@ -58,7 +58,6 @@ Poniższe elementy MUSZĄ być identyczne dla każdego uczestnika, niezależnie 
 - [ ] Arkusz czasów (jeden wiersz na sesję)
 - [ ] Klucz referencyjny — segregacja (z scenariusze-eksperyment.md)
 - [ ] Klucz referencyjny — dyslokacja (z scenariusze-eksperyment.md)
-- [ ] Karta ocen (formularz obserwatora, jeden na sesję)
 - [ ] **Karta przebiegu sesji** (jedna na sesję): kategoria nadana każdej karcie + każda decyzja dyslokacyjna przekazana DM (nr poszkodowanego, kategoria, ZRM, szpital, godzina) — podstawa oceny WPD
 - [ ] Lista audytu WPD (do oceny po sesji) i lista kontrolna kompletności (zał. 14)
 - [ ] Karta informacyjna do pól ręcznych dokumentacji (nazwa dyspozytorni, WKRM, typy ZRM: P / S / LZRM) — identyczna w obu metodach
@@ -542,7 +541,6 @@ Losowanie: randomizacja blokowa, bloki po 4 (w każdym bloku każda sekwencja S1
 - [ ] **EKSPORT JSON z loggera eksperymentalnego:** tapnij REC (prawy górny róg) → Export JSON → zapisz plik `exp_[ID]_[scenariusz]_[data].json`
 - [ ] **STOP nagrywania:** w panelu eksportu kliknij „Stop Recording"
 - [ ] Arkusz czasów wypełniony dla obu sesji
-- [ ] Karta ocen wypełniona dla obu sesji
 - [ ] Kwestionariusz SUS + preferencje + dane demograficzne zebrane
 - [ ] Aplikacja zresetowana dla następnego uczestnika: na ekranie startowym `experiment.html` usuń zdarzenie tego uczestnika z listy zapisanych zdarzeń (lista ma być pusta)
 - [ ] Nowy komplet kart pacjentów przygotowany i potasowany

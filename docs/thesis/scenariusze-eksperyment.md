@@ -38,7 +38,6 @@ Przydział: randomizacja blokowa (bloki po 4), osobno dla studentów i czynnych 
 - Karta przebiegu sesji (kategorie oznaczone na kartach + decyzje dyslokacyjne przekazane DM) — podstawa oceny poprawności dokumentacji (WPD)
 - Lista audytu WPD i lista kontrolna kompletności zał. 14 (10 pkt)
 - Karta informacyjna do pól ręcznych dokumentacji (dyspozytornia, WKRM, typy ZRM) — identyczna w obu metodach
-- Karta ocen (formularz obserwatora, 3-poziomowa skala — patrz niżej)
 - Arkusz zbiorczy wyników
 - Kwestionariusz SUS (po obu sesjach)
 
@@ -702,20 +701,6 @@ Uproszczona wersja oficjalnej TABELI DYSLOKACJI POSZKODOWANYCH [zał. 12], do wy
 
 ---
 
-## Karta ocen — formularz obserwatora
-
-Formularz obserwatora zaadaptowany z Procedury MZ v2.3 Karty ocen.
-
-**Uczestnik:** _____ **Sesja:** Tradycyjna / Aplikacja **Scenariusz:** 1 / 2
-
-| Obszar | Prawidłowa | Nieoptymalna | Wymaga poprawy | Uwagi |
-|--------|-----------|-------------|----------------|-------|
-| Przepływ informacji |  |  |  |  |
-| Podejmowanie decyzji |  |  |  |  |
-| Dokumentacja i raportowanie |  |  |  |  |
-
----
-
 ## Arkusz czasów — szablon dla prowadzącego
 
 | Uczestnik | Sesja | Metoda | Scenariusz | t_A (segregacja) | t_C1 (dyslokacja T1) | t_C2 (dyslokacja T2) | t_D (raport) | t_B5 (import SMS, tylko aplikacja) | t_suma | Uwagi |
@@ -752,6 +737,5 @@ Formularz obserwatora zaadaptowany z Procedury MZ v2.3 Karty ocen.
 
 7a. **W obu metodach:** każdą decyzję dyslokacyjną uczestnik przekazuje ustnie DM, a prowadzący zapisuje ją na Karcie przebiegu sesji. Po segregacji prowadzący przepisuje na Kartę kategorie oznaczone na kartach pacjentów. Karta jest podstawą oceny poprawności dokumentacji (WPD).
 
-8. **Karta ocen:** W trakcie lub bezpośrednio po każdej sesji prowadzący wypełnia Kartę ocen (formularz obserwatora) dla danego uczestnika, oceniając przepływ informacji, podejmowanie decyzji oraz dokumentację i raportowanie.
 
-9. **Pacjent S2-09 — ważna uwaga:** Jeśli uczestnik w sesji tradycyjnej pyta „co się stanie po udrożnieniu dróg oddechowych?" — odpowiedz: „Na karcie jest napisane." Karta zawiera informację o pojawieniu się oddechu po udrożnieniu.
+8. **Pacjent S2-09 — ważna uwaga:** Jeśli uczestnik w sesji tradycyjnej pyta „co się stanie po udrożnieniu dróg oddechowych?" — odpowiedz: „Na karcie jest napisane." Karta zawiera informację o pojawieniu się oddechu po udrożnieniu.
