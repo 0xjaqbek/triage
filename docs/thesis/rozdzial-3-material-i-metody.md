@@ -589,7 +589,7 @@ Planowana próba n = 40-48 uczestników (wielokrotność 4, aby każda z czterec
 - wystarczającą moc statystyczną do wykrycia efektu średniego (d ≥ 0,50) we wszystkich hipotezach H1-H3;
 - możliwość przeprowadzenia eksploracyjnej analizy podgrup (studenci vs. czynni ratownicy), choć taka analiza będzie miała ograniczoną moc statystyczną przy podziale na dwie podgrupy.
 
-W przypadku uzyskania efektu mniejszego niż zakładany (d < 0,50), próba n = 40-48 zapewnia moc testu dwustronnego odpowiednio: ok. 0,69-0,77 dla d = 0,40 oraz ok. 0,45-0,52 dla d = 0,30 [UWAGA: potwierdzić w G*Power przed oddaniem pracy]. Ograniczenie to zostanie uwzględnione w dyskusji wyników.
+W przypadku uzyskania efektu mniejszego niż zakładany (d < 0,50), próba n = 40-48 zapewnia moc testu dwustronnego odpowiednio: ok. 0,69-0,77 dla d = 0,40 oraz ok. 0,46-0,53 dla d = 0,30 (obliczenia z rozkładu niecentralnego t, tą samą metodą co G*Power; dla d = 0,50 minimalna próba wynosi 34 osoby). Ograniczenie to zostanie uwzględnione w dyskusji wyników.
 
 ## 3.8. Aspekty etyczne
 
