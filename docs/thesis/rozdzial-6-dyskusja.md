@@ -117,6 +117,16 @@ Na podstawie uzyskanych wyników można sformułować następujące implikacje p
 
 2. **Standaryzacja wymagań.** Rozwój rynku aplikacji medycznych dla ratownictwa wymaga opracowania kryteriów oceny takich narzędzi (funkcjonalność, bezpieczeństwo danych, praca offline, dostępność językowa).
 
+### 6.4.4. Warunki wdrożenia: SWD PRM, status prawny i warunki polowe
+
+Nawet korzystny wynik eksperymentu nie oznacza, że aplikacja może zostać użyta w realnej akcji. Przed wdrożeniem trzeba rozstrzygnąć co najmniej trzy kwestie, których niniejsze badanie nie obejmuje.
+
+1. **Relacja do SWD PRM.** Dysponowanie zespołami ratownictwa medycznego w Polsce odbywa się w Systemie Wspomagania Dowodzenia Państwowego Ratownictwa Medycznego (SWD PRM) [UWAGA: wskazać podstawę prawną — ustawa o Państwowym Ratownictwie Medycznym]. Dane o zespołach i szpitalach, które w eksperymencie przekazywano SMS-em z modułu dyspozytora, w realnej akcji pochodzą z tego systemu. Aplikacja działająca obok SWD PRM tworzy drugi, niezależny zapis tych samych zdarzeń, co może prowadzić do rozbieżności. Praktyczne wdrożenie wymagałoby albo integracji z SWD PRM, albo jasnego podziału ról: SWD PRM jako system dyspozytorski, aplikacja jako narzędzie KAM do segregacji i dokumentacji na miejscu zdarzenia.
+
+2. **Status prawny dokumentów.** Procedura MZ v2.3 określa wzory dokumentów (zał. nr 12–14), ale nie przewiduje ich wersji elektronicznej generowanej przez zewnętrzne oprogramowanie. Dokumenty z aplikacji odwzorowują układ formularzy, lecz to, czy mogą je zastąpić, wymaga decyzji podmiotu odpowiedzialnego za Procedurę. Do tego czasu aplikację należy traktować jako narzędzie pomocnicze, z którego dane przepisuje się lub drukuje na obowiązujących formularzach. Osobną kwestią jest przetwarzanie danych osobowych i danych o stanie zdrowia poszkodowanych na prywatnych telefonach ratowników (RODO), w tym ich przechowywanie po zakończeniu akcji.
+
+3. **Warunki polowe.** Eksperyment prowadzono w pomieszczeniu, na sprawnym urządzeniu. W terenie dochodzą: obsługa ekranu w rękawiczkach, odblaski słońca, deszcz i niska temperatura, rozładowanie baterii oraz uszkodzenie lub utrata telefonu. Aplikacja działa bez dostępu do sieci, co eliminuje jedną z barier wskazywanych w ankiecie, ale nie rozwiązuje pozostałych. Każde wdrożenie powinno więc zakładać papierowe formularze jako procedurę awaryjną.
+
 ## 6.5. Ograniczenia badania
 
 Niniejsze badanie obarczone jest ograniczeniami, które należy uwzględnić przy interpretacji wyników:
@@ -157,7 +167,7 @@ Na podstawie uzyskanych wyników i zidentyfikowanych ograniczeń można zapropon
 
 3. **Badanie wieloośrodkowe.** Replikacja badania na większej, reprezentatywnej próbie ratowników medycznych z różnych regionów Polski.
 
-4. **Integracja z systemami dyspozytorskimi.** Badanie możliwości integracji danych z aplikacji do segregacji z systemami zarządzania dyspozytorskiego (np. SWD PRM), co mogłoby usprawnić przepływ informacji między miejscem zdarzenia a centrum powiadamiania ratunkowego.
+4. **Integracja z systemami dyspozytorskimi (zob. 6.4.4).** Badanie możliwości integracji danych z aplikacji do segregacji z systemami zarządzania dyspozytorskiego (np. SWD PRM), co mogłoby usprawnić przepływ informacji między miejscem zdarzenia a centrum powiadamiania ratunkowego.
 
 5. **Porównanie algorytmów.** Rozszerzenie aplikacji o inne algorytmy segregacyjne (SALT, Sieve/Sort) i porównanie ich efektywności w wersji cyfrowej.
 
