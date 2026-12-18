@@ -247,7 +247,7 @@ Kompletność oceniono za pomocą 10-elementowej listy kontrolnej opartej na za�
 
 ### 4.5.2. Interpretacja wyniku SUS
 
-Zgodnie z klasyfikacją Bangora i in. [2009], uzyskany średni wynik [M_SUS] punktów plasuje aplikację TRIAGE MCI w kategorii [niska użyteczność (<50) / marginalna użyteczność (50-68) / dobra użyteczność (68-80) / wysoka użyteczność (>80)].
+Zgodnie z przyjętą klasyfikacją [Bangor i in., 2008; Lewis i Sauro, 2018], uzyskany średni wynik [M_SUS] punktów plasuje aplikację TRIAGE MCI w kategorii [niska użyteczność (<50) / marginalna użyteczność (50-68) / dobra użyteczność (68-80) / wysoka użyteczność (>80)].
 
 Do weryfikacji hipotezy H4 (wynik SUS > 68 punktów) zastosowano jednostronny test t-Studenta dla jednej próby z wartością referencyjną 68. Wynik testu: t([df])=[wartość], p=[wartość].
 

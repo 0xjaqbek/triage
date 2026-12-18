@@ -25,7 +25,7 @@ Warto zauważyć, że [ewentualna] analiza podgrup wykazała [większą / mniejs
 
 [Wyższa / porównywalna] trafność klasyfikacji przy zastosowaniu aplikacji ([M_app]% vs. [M_trad]%, p=[wartość]) stanowi [istotne / niejednoznaczne] potwierdzenie potencjału cyfryzacji w zakresie redukcji błędów segregacyjnych.
 
-W literaturze przedmiotu wskaźniki błędów segregacyjnych przy stosowaniu algorytmu START wahają się od 15 do 50% w zależności od badania, populacji i warunków [Jenkins i in., 2008; Bhalla i in., 2015]. Overtriage (nadklasyfikacja) dominuje nad undertriage (niedoklasyfikacją), co jest zjawiskiem częściowo pożądanym — lepiej jest przeszacować priorytet pacjenta niż go niedoszacować. American College of Surgeons przyjmuje za akceptowalny wskaźnik overtriage do 50% przy jednoczesnym utrzymaniu undertriage poniżej 5% [ACS, 2014].
+W literaturze przedmiotu odsetek błędnych klasyfikacji przy stosowaniu algorytmu START wynosił od ok. 29% [Hong i in., 2017] do ok. 55% [Kahn i in., 2009], w zależności od badania, populacji i warunków. Overtriage (nadklasyfikacja) dominuje nad undertriage (niedoklasyfikacją), co jest zjawiskiem częściowo pożądanym — lepiej jest przeszacować priorytet pacjenta niż go niedoszacować. Dla porównania, w segregacji urazowej (poza zdarzeniami masowymi) American College of Surgeons przyjmuje za akceptowalny undertriage poniżej 5% i overtriage na poziomie 25–35% [ACS, 2014].
 
 [Jeśli aplikacja redukuje błędy:]
 Redukcja błędów przy zastosowaniu aplikacji jest spójna z mechanizmem działania narzędzia — algorytm zaimplementowany w TRIAGE MCI jest realizowany zawsze w prawidłowej, pełnej sekwencji, co eliminuje dwie główne przyczyny błędów: pominięcie kroków procedury i subiektywną interpretację kryteriów [Kahn i in., 2009]. Warto podkreślić, że aplikacja nie eliminuje wszystkich źródeł błędów — ocena parametrów klinicznych (czy pacjent oddycha? czy CRT < 2 sekundy?) pozostaje w gestii użytkownika. Błędy obserwowane przy użyciu aplikacji wynikały zatem z [nieprawidłowej oceny parametrów klinicznych na kartach / ...], a nie z defektu algorytmu.
@@ -45,7 +45,7 @@ Kompletność dokumentacji (lista kontrolna zał. 14) była w sesjach z aplikacj
 
 ### 6.1.4. Użyteczność — wynik SUS (H4)
 
-Wynik SUS wynoszący [M_SUS] punktów plasuje aplikację TRIAGE MCI w kategorii [dobrej / wysokiej] użyteczności według klasyfikacji Bangora i in. [2009]. Wynik ten jest [porównywalny z / wyższy niż] wyniki raportowane dla innych aplikacji medycznych: średni wynik SUS dla aplikacji mobilnych w ochronie zdrowia mieści się w przedziale 65-78 punktów [Zapata i in., 2015].
+Wynik SUS wynoszący [M_SUS] punktów plasuje aplikację TRIAGE MCI w kategorii [dobrej / wysokiej] użyteczności według przyjętej klasyfikacji [Bangor i in., 2008; Lewis i Sauro, 2018]. Wynik ten jest [porównywalny z / wyższy niż] średnią wartością SUS w bazach porównawczych, wynoszącą ok. 68 punktów [Lewis i Sauro, 2018]. Przegląd systematyczny Zapaty i in. [2015] wskazuje przy tym, że kwestionariusze, w tym SUS, są najczęściej stosowaną metodą oceny użyteczności aplikacji mobilnych w ochronie zdrowia.
 
 [Wysoki wynik SUS jest szczególnie obiecujący, biorąc pod uwagę, że:] uczestnicy korzystali z aplikacji po raz pierwszy, po zaledwie 5-minutowym instruktażu. Sugeruje to, że interfejs aplikacji jest na tyle intuicyjny, że minimalizuje barierę wejścia — cecha kluczowa dla narzędzia przeznaczonego do użycia w warunkach stresu i deficytu czasu.
 
@@ -55,7 +55,7 @@ Wynik SUS wynoszący [M_SUS] punktów plasuje aplikację TRIAGE MCI w kategorii 
 
 ### 6.2.1. Doświadczenie ze zdarzeniami masowymi
 
-Wyniki ankiety ogólnopolskiej ujawniają [niepokojący / zróżnicowany] obraz przygotowania polskich ratowników medycznych do działania w zdarzeniach masowych. Fakt, że [jedynie X]% respondentów miało doświadczenie z realnym zdarzeniem masowym, potwierdza obserwacje z literatury — zdarzenia masowe, choć spektakularne, są w praktyce ratowniczej stosunkowo rzadkie, co utrudnia budowanie kompetencji opartych na doświadczeniu [Koenig i Schultz, 2010]. Jednocześnie średnia samoocena przygotowania na poziomie [M]/5 wskazuje na [subiektywne poczucie niedostatecznego przygotowania / umiarkowaną pewność siebie w tym zakresie].
+Wyniki ankiety ogólnopolskiej ujawniają [niepokojący / zróżnicowany] obraz przygotowania polskich ratowników medycznych do działania w zdarzeniach masowych. Fakt, że [jedynie X]% respondentów miało doświadczenie z realnym zdarzeniem masowym, potwierdza obserwacje z literatury — zdarzenia masowe, choć spektakularne, są w praktyce ratowniczej stosunkowo rzadkie, co utrudnia budowanie kompetencji opartych na doświadczeniu [Koenig i Schultz, 2016]. Jednocześnie średnia samoocena przygotowania na poziomie [M]/5 wskazuje na [subiektywne poczucie niedostatecznego przygotowania / umiarkowaną pewność siebie w tym zakresie].
 
 Te ustalenia wzmacniają argument za stosowaniem narzędzi cyfrowych: skoro doświadczenie z realnymi zdarzeniami masowymi jest z natury ograniczone, a szkolenia — choć wartościowe — nie zawsze prowadzą do trwałego utrwalenia algorytmu, narzędzie cyfrowe prowadzące użytkownika krok po kroku przez algorytm START może stanowić cenną „siatkę bezpieczeństwa" (*safety net*) kompensującą braki w doświadczeniu i pamięci proceduralnej.
 
