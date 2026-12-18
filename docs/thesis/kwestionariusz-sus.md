@@ -85,7 +85,7 @@ Zakres: 0–100 punktów.
 Suma: 3+3+4+4+3+3+4+4+3+4 = **35**
 **Wynik SUS = 35 × 2,5 = 87,5 pkt**
 
-### Interpretacja wyniku [Bangor i in., 2009]
+### Interpretacja wyniku [Bangor i in., 2008; Lewis i Sauro, 2018]
 
 | Zakres | Ocena | Kategoria |
 |--------|-------|-----------|
