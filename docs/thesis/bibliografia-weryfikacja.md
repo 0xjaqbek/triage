@@ -17,6 +17,8 @@ Legenda: ✅ zgodne · ⚠️ istnieje, ale do poprawy · ❌ nie znaleziono (pr
 
 ## 1. Pozycje nieistniejące (❌) — usunąć lub zastąpić
 
+> **Stan 18.12.2026:** wszystkie cytowania tych 7 pozycji oraz błędne przypisania Cone 2011 („18%”) i Aungst 2013 zostały usunięte z tekstu lub zastąpione (Bolduc 2018, Boulos 2011, Garner 2001, Jenkins 2008, Lerner 2008, SALT 2008). Usunięto też zdania, dla których nie ma zweryfikowanego źródła: modyfikacja START z tętnem promieniowym, zgodność międzyoceniaczowa (kappa 0,5–0,8), SALT a undertriage, opis systemu „e-Triage” (−30% czasu), zakres SUS 60–75 dla aplikacji ratowniczych. Pozycje z sekcji 2–4 czekają na decyzję.
+
 | Cytowanie w pracy | Gdzie | Co znaleziono | Propozycja zastąpienia (zweryfikowana) |
 |---|---|---|---|
 | Kirsch T.D. i in. (2012). Electronic triage systems for mass casualty incidents… *J Emerg Med* 43(5) | rozdz. 1 (H1), 2 | Brak w Crossref i Europe PMC | Bolduc C. i in. (2018). Comparison of Electronic Versus Manual Mass-Casualty Incident Triage. *Prehosp Disaster Med* 33(3):273–278. https://doi.org/10.1017/S1049023X1800033X |
