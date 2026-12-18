@@ -23,6 +23,8 @@ Warto zauważyć, że [ewentualna] analiza podgrup wykazała [większą / mniejs
 
 ### 6.1.2. Trafność klasyfikacji (H2)
 
+[Jeśli trafność w obu metodach była bliska 100%:] Wysoka trafność w obu metodach wskazuje na efekt sufitu: w symulacji z kartami pacjentów, nawet przy kartach wymagających interpretacji, przeszkoleni uczestnicy rzadko się mylili. Wynik ten nie świadczy o braku wpływu aplikacji na trafność w realnych warunkach, w których ocena parametrów życiowych jest trudniejsza. Szczególnie istotna jest analiza przypadków granicznych (tabela 4.[_]), bo to w nich ujawniają się różnice między metodami.
+
 [Wyższa / porównywalna] trafność klasyfikacji przy zastosowaniu aplikacji ([M_app]% vs. [M_trad]%, p=[wartość]) stanowi [istotne / niejednoznaczne] potwierdzenie potencjału cyfryzacji w zakresie redukcji błędów segregacyjnych.
 
 W literaturze przedmiotu odsetek błędnych klasyfikacji przy stosowaniu algorytmu START wynosił od ok. 29% [Hong i in., 2017] do ok. 55% [Kahn i in., 2009], w zależności od badania, populacji i warunków. Overtriage (nadklasyfikacja) dominuje nad undertriage (niedoklasyfikacją), co jest zjawiskiem częściowo pożądanym — lepiej jest przeszacować priorytet pacjenta niż go niedoszacować. Dla porównania, w segregacji urazowej (poza zdarzeniami masowymi) American College of Surgeons przyjmuje za akceptowalny undertriage poniżej 5% i overtriage na poziomie 25–35% [ACS, 2014].
@@ -37,6 +39,8 @@ Redukcja błędów przy zastosowaniu aplikacji jest spójna z mechanizmem dział
 
 Poprawność dokumentacji zdarzenia, mierzona Wskaźnikiem Poprawności Dokumentacji (WPD), [była istotnie wyższa / nie różniła się istotnie] przy zastosowaniu aplikacji ([M_app]% vs. [M_trad]%, p=[wartość], d=[wartość]).
 
+Dla porównania, w badaniu Chana i współpracowników [2011] elektroniczna dokumentacja podczas ćwiczeń zdecydowanie zwiększyła kompletność zapisu parametrów START (np. częstość oddechów udokumentowano u 92,3% poszkodowanych wobec 5,3% przy dokumentacji papierowej), bez wydłużenia czasu pracy na miejscu zdarzenia. [Odnieść wynik WPD i kompletności z niniejszego badania do tych obserwacji.]
+
 Raportowanie ze zdarzenia masowego jest elementem procesu, który w warunkach realnych jest szczególnie podatny na błędy i pominięcia. W atmosferze chaosu, stresu i wielozadaniowości ratownik musi jednocześnie zarządzać wieloma poszkodowanymi, koordynować zespoły i utrzymywać łączność — dokumentacja schodzi na dalszy plan [Auf der Heide, 2006]. Dla dalszego przebiegu akcji (szpitale, WKRM, późniejsza identyfikacja poszkodowanych) ważniejsze od tego, czy dokument ma wszystkie rubryki, jest to, czy zawarte w nim dane są prawdziwe. Dlatego w niniejszej pracy miarą główną H3 uczyniono poprawność, a nie kompletność.
 
 Interpretując wynik, należy rozdzielić dwa źródła ewentualnej przewagi aplikacji. Pierwszym jest automatyczna spójność: aplikacja tworzy Tabelę Dyslokacji, Tabelę Szpitali i Raport z jednego zbioru danych, więc liczebności w dokumentach nie mogą być ze sobą sprzeczne. Jest to rzeczywista zaleta narzędzia, ale nie świadczy o lepszej pracy uczestnika. Drugim źródłem jest wierność zapisu decyzji: czy w narzędziu odnotowano dokładnie te kategorie, zespoły i szpitale, które uczestnik faktycznie przydzielił i przekazał DM. Tę część mierzy WPD-ręczny, który [wykazał / nie wykazał] istotnej różnicy między metodami ([M_app]% vs. [M_trad]%, p=[wartość]). [Komentarz: jeśli przewaga utrzymuje się w WPD-ręcznym — aplikacja ułatwia rzetelną rejestrację decyzji w chwili ich podejmowania; jeśli nie — przewaga wynika głównie z automatyzacji.]
@@ -45,7 +49,7 @@ Kompletność dokumentacji (lista kontrolna zał. 14) była w sesjach z aplikacj
 
 ### 6.1.4. Użyteczność — wynik SUS (H4)
 
-Wynik SUS wynoszący [M_SUS] punktów plasuje aplikację TRIAGE MCI w kategorii [dobrej / wysokiej] użyteczności według przyjętej klasyfikacji [Bangor i in., 2008; Lewis i Sauro, 2018]. Wynik ten jest [porównywalny z / wyższy niż] średnią wartością SUS w bazach porównawczych, wynoszącą ok. 68 punktów [Lewis i Sauro, 2018]. Przegląd systematyczny Zapaty i in. [2015] wskazuje przy tym, że kwestionariusze, w tym SUS, są najczęściej stosowaną metodą oceny użyteczności aplikacji mobilnych w ochronie zdrowia.
+Uczestnicy ocenili użyteczność aplikacji na [M_SUS] pkt, a metody papierowej na [M_SUS_T] pkt (różnica [_] pkt, p=[_]). [Komentarz: czy przewaga aplikacji utrzymuje się po uwzględnieniu efektu okresu; czy ocena papieru zmieniała się w zależności od tego, czy uczestnik znał już aplikację.] Wynik aplikacji plasuje ją w kategorii [dobrej / wysokiej] użyteczności według przyjętej klasyfikacji [Bangor i in., 2008; Lewis i Sauro, 2018]. Wynik ten jest [porównywalny z / wyższy niż] średnią wartością SUS w bazach porównawczych, wynoszącą ok. 68 punktów [Lewis i Sauro, 2018]. Przegląd systematyczny Zapaty i in. [2015] wskazuje przy tym, że kwestionariusze, w tym SUS, są najczęściej stosowaną metodą oceny użyteczności aplikacji mobilnych w ochronie zdrowia.
 
 [Wysoki wynik SUS jest szczególnie obiecujący, biorąc pod uwagę, że:] uczestnicy korzystali z aplikacji po raz pierwszy, po zaledwie 5-minutowym instruktażu. Sugeruje to, że interfejs aplikacji jest na tyle intuicyjny, że minimalizuje barierę wejścia — cecha kluczowa dla narzędzia przeznaczonego do użycia w warunkach stresu i deficytu czasu.
 
@@ -55,11 +59,19 @@ Wynik SUS wynoszący [M_SUS] punktów plasuje aplikację TRIAGE MCI w kategorii 
 
 ### 6.2.1. Doświadczenie ze zdarzeniami masowymi
 
-Wyniki ankiety ogólnopolskiej ujawniają [niepokojący / zróżnicowany] obraz przygotowania polskich ratowników medycznych do działania w zdarzeniach masowych. Fakt, że [jedynie X]% respondentów miało doświadczenie z realnym zdarzeniem masowym, potwierdza obserwacje z literatury — zdarzenia masowe, choć spektakularne, są w praktyce ratowniczej stosunkowo rzadkie, co utrudnia budowanie kompetencji opartych na doświadczeniu [Koenig i Schultz, 2016]. Jednocześnie średnia samoocena przygotowania na poziomie [M]/5 wskazuje na [subiektywne poczucie niedostatecznego przygotowania / umiarkowaną pewność siebie w tym zakresie].
+Wyniki ankiety internetowej ujawniają [niepokojący / zróżnicowany] obraz przygotowania polskich ratowników medycznych do działania w zdarzeniach masowych. Fakt, że [jedynie X]% respondentów miało doświadczenie z realnym zdarzeniem masowym, potwierdza obserwacje z literatury — zdarzenia masowe, choć spektakularne, są w praktyce ratowniczej stosunkowo rzadkie, co utrudnia budowanie kompetencji opartych na doświadczeniu [Koenig i Schultz, 2016]. Jednocześnie średnia samoocena przygotowania na poziomie [M]/5 wskazuje na [subiektywne poczucie niedostatecznego przygotowania / umiarkowaną pewność siebie w tym zakresie].
 
 Te ustalenia wzmacniają argument za stosowaniem narzędzi cyfrowych: skoro doświadczenie z realnymi zdarzeniami masowymi jest z natury ograniczone, a szkolenia — choć wartościowe — nie zawsze prowadzą do trwałego utrwalenia algorytmu, narzędzie cyfrowe prowadzące użytkownika krok po kroku przez algorytm START może stanowić cenną „siatkę bezpieczeństwa" (*safety net*) kompensującą braki w doświadczeniu i pamięci proceduralnej.
 
-### 6.2.2. Gotowość do adopcji i bariery
+### 6.2.2. Procedura MZ v2.3 i dokumentacja papierowa w praktyce (H5)
+
+[X]% respondentów deklarowało dobrą znajomość Procedury MZ v2.3, a [Y]% wypełniało co najmniej jeden z dokumentów zał. nr 12–14, w tym [Z]% podczas realnego zdarzenia. [Komentarz: jeśli większość ratowników nigdy nie wypełniała tych dokumentów, papierowa metoda w eksperymencie była dla uczestników równie nowa jak aplikacja — ma to znaczenie dla interpretacji H1 i H3.]
+
+Według respondentów Tabelę Dyslokacji najczęściej prowadzi [osoba]. [Jeśli nie jest to KAM osobiście: w eksperymencie wszystkie zadania wykonywał jeden uczestnik w roli KAM, co upraszcza rzeczywisty podział pracy; wyniki eksperymentu należy więc odnosić do osoby prowadzącej dokumentację, a nie do KAM w ogóle.]
+
+Najczęściej wskazywane trudności z papierową dokumentacją to [trudność 1] i [trudność 2]. [Komentarz: czy są to trudności, które aplikacja rozwiązuje konstrukcyjnie (np. przepisywanie danych, niezgodność liczb między dokumentami), czy takie, na które nie ma wpływu (np. brak czasu, komunikacja z DM).] Wynik H5 [omówienie: czy doświadczenie z formularzami wiąże się z ich gorszą czy lepszą oceną].
+
+### 6.2.3. Gotowość do adopcji i bariery
 
 [X]% respondentów wyraziło gotowość do korzystania z aplikacji do segregacji na realnym zdarzeniu, co wskazuje na [pozytywny / umiarkowanie pozytywny / zróżnicowany] stosunek środowiska ratowniczego do cyfryzacji tego procesu.
 
@@ -67,7 +79,7 @@ Analiza barier ujawnia interesujące rozbieżności między obawami respondentó
 
 Bariera „brak oficjalnego zatwierdzenia / rekomendacji" wskazuje na kluczową rolę autorytetu instytucjonalnego w procesie wdrażania innowacji w ratownictwie medycznym. Ratownicy medyczni pracują w systemie silnie zhierarchizowanym i zregulowanym, w którym odejście od ustalonych procedur — nawet w celu ich usprawnienia — wymaga sankcji formalnej. Ten wynik ma istotne implikacje praktyczne: nawet doskonałe technologicznie narzędzie cyfrowe może nie zyskać akceptacji bez rekomendacji Konsultanta Krajowego w dziedzinie medycyny ratunkowej lub innego autorytetu instytucjonalnego.
 
-### 6.2.3. Profil respondenta otwartego na cyfryzację
+### 6.2.4. Profil respondenta otwartego na cyfryzację (H6)
 
 [Na podstawie danych — omówienie czynników predykcyjnych pozytywnego stosunku do cyfryzacji, np.:]
 
@@ -75,7 +87,7 @@ Zidentyfikowane zależności między gotowością do adopcji a zmiennymi demogra
 
 ## 6.3. Integracja wyników obu części badania
 
-Zestawienie wyników eksperymentu crossover z wynikami ankiety ogólnopolskiej pozwala na sformułowanie zintegrowanej oceny potencjału cyfryzacji segregacji medycznej w Polsce.
+Zestawienie wyników eksperymentu crossover z wynikami ankiety internetowej pozwala na sformułowanie zintegrowanej oceny potencjału cyfryzacji segregacji medycznej w Polsce.
 
 Z jednej strony, dane eksperymentalne [wskazują na mierzalne korzyści / sugerują potencjalne korzyści] w zakresie [czasu, trafności, poprawności dokumentacji] — są to obiektywne wskaźniki efektywności, trudne do zakwestionowania. Z drugiej strony, dane ankietowe ujawniają, że nawet przy istniejących korzyściach technicznych, wdrożenie wymaga przezwyciężenia barier organizacyjnych, kulturowych i percepcyjnych.
 
@@ -107,6 +119,16 @@ Na podstawie uzyskanych wyników można sformułować następujące implikacje p
 
 2. **Standaryzacja wymagań.** Rozwój rynku aplikacji medycznych dla ratownictwa wymaga opracowania kryteriów oceny takich narzędzi (funkcjonalność, bezpieczeństwo danych, praca offline, dostępność językowa).
 
+### 6.4.4. Warunki wdrożenia: SWD PRM, status prawny i warunki polowe
+
+Nawet korzystny wynik eksperymentu nie oznacza, że aplikacja może zostać użyta w realnej akcji. Przed wdrożeniem trzeba rozstrzygnąć co najmniej trzy kwestie, których niniejsze badanie nie obejmuje.
+
+1. **Relacja do SWD PRM.** Dysponowanie zespołami ratownictwa medycznego w Polsce odbywa się w Systemie Wspomagania Dowodzenia Państwowego Ratownictwa Medycznego (SWD PRM), którego podstawą prawną jest art. 24a ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym; system nadzoruje minister właściwy do spraw zdrowia, a korzystają z niego m.in. dyspozytorzy medyczni, wojewódzcy koordynatorzy ratownictwa medycznego i zespoły ratownictwa medycznego. [UWAGA: dopisać aktualny tekst jednolity — Dz.U. rok, poz.] Dane o zespołach i szpitalach, które w eksperymencie przekazywano SMS-em z modułu dyspozytora, w realnej akcji pochodzą z tego systemu. Aplikacja działająca obok SWD PRM tworzy drugi, niezależny zapis tych samych zdarzeń, co może prowadzić do rozbieżności. Praktyczne wdrożenie wymagałoby albo integracji z SWD PRM, albo jasnego podziału ról: SWD PRM jako system dyspozytorski, aplikacja jako narzędzie KAM do segregacji i dokumentacji na miejscu zdarzenia.
+
+2. **Status prawny dokumentów.** Procedura MZ v2.3 określa wzory dokumentów (zał. nr 12–14), ale nie przewiduje ich wersji elektronicznej generowanej przez zewnętrzne oprogramowanie. Dokumenty z aplikacji odwzorowują układ formularzy, lecz to, czy mogą je zastąpić, wymaga decyzji podmiotu odpowiedzialnego za Procedurę. Do tego czasu aplikację należy traktować jako narzędzie pomocnicze, z którego dane przepisuje się lub drukuje na obowiązujących formularzach. Osobną kwestią jest przetwarzanie danych osobowych i danych o stanie zdrowia poszkodowanych na prywatnych telefonach ratowników (RODO), w tym ich przechowywanie po zakończeniu akcji.
+
+3. **Warunki polowe.** Eksperyment prowadzono w pomieszczeniu, na sprawnym urządzeniu. W terenie dochodzą: obsługa ekranu w rękawiczkach, odblaski słońca, deszcz i niska temperatura, rozładowanie baterii oraz uszkodzenie lub utrata telefonu. Aplikacja działa bez dostępu do sieci, co eliminuje jedną z barier wskazywanych w ankiecie, ale nie rozwiązuje pozostałych. Każde wdrożenie powinno więc zakładać papierowe formularze jako procedurę awaryjną.
+
 ## 6.5. Ograniczenia badania
 
 Niniejsze badanie obarczone jest ograniczeniami, które należy uwzględnić przy interpretacji wyników:
@@ -123,9 +145,11 @@ Niniejsze badanie obarczone jest ograniczeniami, które należy uwzględnić prz
 
 5. **Specyficzność narzędzia.** Wyniki dotyczą konkretnej aplikacji (TRIAGE MCI) i nie mogą być automatycznie uogólniane na inne rozwiązania cyfrowe do segregacji medycznej.
 
-6. **Zakres testowanych funkcji.** Badanie obejmowało główny przepływ pracy KAM: segregację, dyslokację i raport. Aplikacja TRIAGE MCI v2.4.0 zawiera również funkcje nieobjęte formalną oceną eksperymentalną: retriaż z potwierdzeniem i historią zmian, zmianę szpitala docelowego w trakcie transportu, moduł strony dyspozytora do przygotowywania danych, dymki pomocy kontekstowej oraz wielojęzyczność interfejsu. Ewaluacja tych funkcji stanowi potencjalny kierunek przyszłych badań.
+6. **Zakres testowanych funkcji.** Badanie obejmowało główny przepływ pracy KAM: segregację, dyslokację i raport. Aplikacja TRIAGE MCI v2.6.0 zawiera również funkcje nieobjęte formalną oceną eksperymentalną: retriaż z potwierdzeniem i historią zmian, zmianę szpitala docelowego w trakcie transportu, moduł strony dyspozytora do przygotowywania danych, dymki pomocy kontekstowej oraz wielojęzyczność interfejsu. Ewaluacja tych funkcji stanowi potencjalny kierunek przyszłych badań.
 
 7. **Asymetria narzędzi pomiarowych.** W sesjach z aplikacją dostępny był wbudowany logger eksperymentalny rejestrujący akcje z precyzją milisekundową (czas per pacjent, pełna ścieżka decyzyjna). Dane te nie mają odpowiednika w sesjach tradycyjnych, w których pomiar ograniczony był do stopera i analizy wytworzonej dokumentacji. Dane z loggera wykorzystano wyłącznie jako uzupełniającą analizę eksploracyjną, a nie jako podstawowe narzędzie porównawcze.
+
+8. **Jednoosobowa realizacja zadań.** Uczestnik wykonywał w pojedynkę zadania, które w realnej akcji są rozdzielane między kilka osób, a aplikacja działała na jednym urządzeniu. Nie badano więc współdzielenia danych między KAM a Dyspozytorem Medycznym ani pracy kilku zespołów na wspólnych danych. [Odnieść do wyników pytania 23 ankiety: kto w praktyce prowadzi Tabelę Dyslokacji.]
 
 ### 6.5.2. Ograniczenia ankiety
 
@@ -145,7 +169,7 @@ Na podstawie uzyskanych wyników i zidentyfikowanych ograniczeń można zapropon
 
 3. **Badanie wieloośrodkowe.** Replikacja badania na większej, reprezentatywnej próbie ratowników medycznych z różnych regionów Polski.
 
-4. **Integracja z systemami dyspozytorskimi.** Badanie możliwości integracji danych z aplikacji do segregacji z systemami zarządzania dyspozytorskiego (np. SWD PRM), co mogłoby usprawnić przepływ informacji między miejscem zdarzenia a centrum powiadamiania ratunkowego.
+4. **Integracja z systemami dyspozytorskimi (zob. 6.4.4).** Badanie możliwości integracji danych z aplikacji do segregacji z systemami zarządzania dyspozytorskiego (np. SWD PRM), co mogłoby usprawnić przepływ informacji między miejscem zdarzenia a centrum powiadamiania ratunkowego.
 
 5. **Porównanie algorytmów.** Rozszerzenie aplikacji o inne algorytmy segregacyjne (SALT, Sieve/Sort) i porównanie ich efektywności w wersji cyfrowej.
 

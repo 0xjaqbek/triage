@@ -24,7 +24,7 @@ Cele szczegółowe obejmują:
 
 3. Porównanie jakości dokumentacji zdarzenia (Tabela Dyslokacji Poszkodowanych, Tabela Szpitali, Raport z przebiegu zdarzenia — zał. nr 12–14 Procedury MZ v2.3), mierzonej przede wszystkim poprawnością danych, czyli ich zgodnością z rzeczywistym przebiegiem sesji, a uzupełniająco kompletnością, przy zastosowaniu aplikacji i metody papierowej.
 
-4. Ocenę użyteczności aplikacji TRIAGE MCI z perspektywy użytkowników (ratowników medycznych i studentów ratownictwa) z wykorzystaniem standaryzowanego kwestionariusza SUS.
+4. Porównanie użyteczności aplikacji TRIAGE MCI i metody papierowej z perspektywy użytkowników (ratowników medycznych i studentów ratownictwa) z wykorzystaniem standaryzowanego kwestionariusza SUS, wypełnianego po każdej sesji.
 
 5. Zbadanie postaw, doświadczeń i barier polskich ratowników medycznych wobec cyfryzacji narzędzi dokumentacyjnych zdefiniowanych w Procedurze MZ v2.3, w tym znajomości obowiązującej procedury i doświadczeń z papierowymi narzędziami dokumentacyjnymi.
 
@@ -36,17 +36,27 @@ Na podstawie przesłanek wynikających z przeglądu literatury sformułowano nas
 
 Uzasadnienie: Na czas pracy z aplikacją działają dwa przeciwne mechanizmy. Z jednej strony kreator START prowadzi użytkownika krok po kroku, klasyfikacja następuje automatycznie, a dokumenty zdarzenia (zał. nr 12–14) są generowane z danych zebranych w trakcie akcji, co eliminuje ręczne przepisywanie. Z drugiej strony uczestnicy używają aplikacji po raz pierwszy, po krótkim instruktażu, a obsługa ekranu dotykowego i bardziej szczegółowa dokumentacja pacjenta (diagram obrażeń, płeć, wiek) mogą wydłużać fazę segregacji. W symulacyjnym badaniu porównującym elektroniczną i ręczną segregację START nie stwierdzono różnicy trafności (83% vs 80%), a ratownicy medyczni segregowali metodą ręczną średnio o 8,4 s szybciej [Bolduc i in., 2018]. Ponieważ kierunek wypadkowego efektu nie jest oczywisty, hipotezę sformułowano jako niekierunkową. Miarą główną jest czas całkowity, a czasy poszczególnych faz (segregacja, dyslokacja, dokumentacja) analizowane są jako miary drugorzędowe, co pozwala ustalić, w której fazie każda z metod ma przewagę.
 
-**H2:** Trafność klasyfikacji segregacyjnej jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
+**H2 (hipoteza dodatkowa):** Trafność klasyfikacji segregacyjnej jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
 
-Uzasadnienie: Algorytm w aplikacji jest realizowany zawsze w pełnej, prawidłowej sekwencji, co eliminuje ryzyko pominięcia kroków, błędnej interpretacji kryteriów i subiektywnych odstępstw od procedury. Badania wskazują, że nawet przeszkolony personel popełnia błędy segregacyjne pod wpływem stresu [Risavi i in., 2001], a standaryzacja procesu cyfrowego ma potencjał do redukcji tych błędów.
+Uzasadnienie: Algorytm w aplikacji jest realizowany zawsze w pełnej, prawidłowej sekwencji, co eliminuje ryzyko pominięcia kroków, błędnej interpretacji kryteriów i subiektywnych odstępstw od procedury. Badania wskazują, że nawet przeszkolony personel popełnia błędy segregacyjne pod wpływem stresu [Risavi i in., 2001], a standaryzacja procesu cyfrowego ma potencjał do redukcji tych błędów. H2 ma charakter hipotezy dodatkowej: w symulacji z kartami pacjentów przeszkoleni uczestnicy mogą osiągać trafność bliską 100% w obu metodach (efekt sufitu). Aby temu przeciwdziałać, w każdym scenariuszu cztery karty zawierają surowe obserwacje wymagające interpretacji (np. liczbę oddechów policzoną w 15 lub 30 sekund zamiast gotowej częstości, wartość graniczną dokładnie 30/min, brak tętna promieniowego zamiast podanego czasu nawrotu kapilarnego) oraz przypadki, których wygląd sugeruje inną kategorię niż wynika z algorytmu (podrozdział 3.4.3). Aplikacja prowadzi przez kolejne pytania algorytmu, ale nie interpretuje obserwacji za uczestnika, dlatego błędy przeliczenia i oceny są możliwe w obu metodach.
 
 **H3:** Poprawność danych w dokumentacji zdarzenia (zgodność Tabeli Dyslokacji, Tabeli Szpitali i Raportu z przebiegu zdarzenia z rzeczywistym przebiegiem sesji) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
 
 Uzasadnienie: Aplikacja zapisuje każdą decyzję KAM (kategoria, zespół, szpital, czas) w chwili jej podjęcia i z tych samych danych tworzy wszystkie trzy dokumenty, co eliminuje błędy przepisywania i rozbieżności między dokumentami. Przy metodzie tradycyjnej dane są zapisywane ręcznie w kilku miejscach, co sprzyja pominięciom, pomyłkom i niespójnościom. Autor ma świadomość, że sama kompletność dokumentu wygenerowanego przez aplikację jest w dużej mierze zapewniona konstrukcyjnie (większość pól dokumentów wypełniana jest automatycznie), dlatego miarą główną dla H3 nie jest kompletność, lecz poprawność danych, czyli to, czy dokumentacja wiernie odzwierciedla decyzje faktycznie podjęte i przekazane Dyspozytorowi Medycznemu. Kompletność (lista kontrolna Raportu z przebiegu zdarzenia, zał. nr 14) raportowana jest jako miara uzupełniająca.
 
-**H4:** Uczestnicy badania oceniają aplikację TRIAGE MCI jako narzędzie o wysokiej użyteczności, osiągając wynik powyżej 68 punktów w skali SUS (średni wynik SUS w bazach porównawczych, przyjmowany jako próg dobrej użyteczności [Bangor i in., 2008; Lewis i Sauro, 2018]).
+**H4:** Użyteczność aplikacji TRIAGE MCI oceniana kwestionariuszem SUS jest istotnie wyższa niż użyteczność metody papierowej (formularze zał. nr 12–14) ocenianej tym samym kwestionariuszem przez tych samych uczestników.
 
-Uzasadnienie: Aplikacja została zaprojektowana z myślą o minimalizmie interfejsu, intuicyjnej nawigacji i szybkości obsługi. Technologia PWA eliminuje barierę instalacji i konfiguracji. Praca offline zapewnia niezawodność w warunkach polowych.
+Uzasadnienie: Aplikacja została zaprojektowana z myślą o prostym interfejsie i prowadzeniu użytkownika krok po kroku, a dokumenty zdarzenia tworzy automatycznie. Sam wynik SUS aplikacji, oceniany bez punktu odniesienia, mówi niewiele: po krótkim użyciu nowe narzędzia często uzyskują wyniki powyżej średniej. Dlatego hipoteza porównuje obie metody ocenione przez tych samych uczestników. Uzupełniająco wynik aplikacji odniesiono do średniej wartości SUS w bazach porównawczych, wynoszącej ok. 68 punktów [Bangor i in., 2008; Lewis i Sauro, 2018].
+
+**H5:** Ocena praktyczności papierowych dokumentów z Procedury MZ v2.3 (zał. nr 12–14) różni się istotnie między respondentami, którzy wypełniali co najmniej jeden z tych dokumentów (na realnym zdarzeniu lub na ćwiczeniach), a respondentami, którzy ich nie wypełniali.
+
+Uzasadnienie: Ocena osób, które pracowały z formularzami, opiera się na doświadczeniu, a ocena pozostałych na wyobrażeniu. Kierunek różnicy nie jest oczywisty: praktyka może ujawniać trudności, ale może też budować wprawę. Dlatego hipotezę sformułowano jako niekierunkową.
+
+**H6:** Gotowość do użycia aplikacji do segregacji na realnym zdarzeniu jest istotnie wyższa wśród respondentów regularnie korzystających z aplikacji medycznych niż wśród korzystających sporadycznie lub niekorzystających.
+
+Uzasadnienie: Zgodnie z teorią dyfuzji innowacji wcześniejsze doświadczenie z podobną technologią obniża postrzeganą złożoność nowego narzędzia i zwiększa skłonność do jego przyjęcia [Rogers, 2003].
+
+Hipotezy H1–H4 dotyczą eksperymentu symulacyjnego, a H5 i H6 ankiety.
 
 ## 1.4. Uzasadnienie wyboru tematu
 
@@ -83,7 +93,7 @@ Niniejsza praca ma charakter badawczy i składa się z ośmiu rozdziałów.
 
 **Rozdział 4 (Wyniki — eksperyment crossover)** prezentuje wyniki badania eksperymentalnego: porównanie czasu realizacji zadań KAM, trafności klasyfikacji, poprawności i kompletności dokumentacji oraz oceny użyteczności (SUS) między metodą cyfrową a tradycyjną. Zawiera analizę statystyczną z weryfikacją hipotez H1-H4.
 
-**Rozdział 5 (Wyniki — ankieta ogólnopolska)** prezentuje wyniki ankiety skierowanej do polskich ratowników medycznych: doświadczenie ze zdarzeniami masowymi, stosunek do narzędzi cyfrowych, gotowość do adopcji i zidentyfikowane bariery wdrożeniowe.
+**Rozdział 5 (Wyniki — ankieta internetowa)** prezentuje wyniki ankiety skierowanej do polskich ratowników medycznych: doświadczenie ze zdarzeniami masowymi, stosunek do narzędzi cyfrowych, gotowość do adopcji i zidentyfikowane bariery wdrożeniowe.
 
 **Rozdział 6 (Dyskusja)** interpretuje uzyskane wyniki w kontekście istniejącej literatury, omawia implikacje praktyczne dla polskiego ratownictwa medycznego, analizuje ograniczenia badania oraz proponuje kierunki przyszłych badań.
 

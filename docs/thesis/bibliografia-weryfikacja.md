@@ -113,3 +113,7 @@ Wszystkie poniższe zmiany są już w tekście. Pełna lista źródeł jest tera
 - START: usunięto niezweryfikowany odsetek T3 „40–60%”; JumpSTART opracowano w 1995 r. (artykuł Romig z 2002 r. go opisuje).
 
 - START: usunięto niepotwierdzone zdanie, że twórcami byli „dr Michael Villaire i Jim Benson”; zostało, że algorytm opracowały Hoag Hospital i straż pożarna Newport Beach.
+
+## 7. Nowe źródła do rozdz. 2.6.3 (18.12.2026)
+
+Dodano 4 zweryfikowane prace z DOI o porównaniu narzędzi cyfrowych i papierowych w zdarzeniach masowych: Chan i in. 2011 (PDM, dokumentacja WIISARD vs papier), Henning i in. 2020 (PLOS ONE, crossover cyfrowy vs analogowy), Follmann i in. 2019 (JMIR, inteligentne okulary), Režek i Žvanut 2024 (IJDRR, przegląd systematyczny). Liczby w tekście pochodzą z abstraktów i pełnych tekstów dostępnych u wydawców. Lista ma teraz 38 pozycji z DOI i 6 bez DOI.

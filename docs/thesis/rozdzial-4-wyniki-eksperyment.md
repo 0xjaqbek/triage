@@ -80,6 +80,8 @@ Zastosowano test Wilcoxona dla prób zależnych. Wynik testu: Z=[wartość], p=[
 
 Uzupełniająco, na podstawie loggera eksperymentalnego (wyłącznie sesje z aplikacją), średni czas segregacji jednego poszkodowanego (t_pacjent) wynosił [M] s (SD=[SD]); czas ten [malał / nie zmieniał się] wraz z kolejnym pacjentem (korelacja Spearmana z numerem pacjenta: rho=[_], p=[_]), co [wskazuje / nie wskazuje] na szybkie uczenie się obsługi aplikacji w trakcie sesji.
 
+**Analiza wrażliwości.** Średni czas importu danych z SMS w sesjach z aplikacją (t_B5) wynosił [M] s (SD=[SD]). Po doliczeniu t_B5 do t_suma w sesjach z aplikacją różnica między metodami wynosiła [_] s (p=[_]), co [nie zmienia / zmienia] wniosku dla H1.
+
 ### 4.2.5. Analiza czasu w podziale na podgrupy
 
 W celu pogłębienia analizy porównano różnice czasu między metodami w podziale na podgrupy ze względu na status zawodowy (studenci vs. ratownicy).
@@ -93,7 +95,7 @@ W celu pogłębienia analizy porównano różnice czasu między metodami w podzi
 
 [Komentarz do wyników — np. czy korzyść z aplikacji jest większa w jednej z podgrup.]
 
-## 4.3. Weryfikacja hipotezy H2 — trafność klasyfikacji
+## 4.3. Weryfikacja hipotezy dodatkowej H2 — trafność klasyfikacji
 
 ### 4.3.1. Statystyki opisowe
 
@@ -165,6 +167,21 @@ Dodatkowo, na poziomie pojedynczych klasyfikacji (12 przypadków × 2 sesje na u
 
 [Komentarz — np. czy różnice są większe w kategoriach granicznych T1/T2.]
 
+### 4.3.6. Trafność w przypadkach granicznych
+
+**Tabela 4.9a.** Odsetek prawidłowych klasyfikacji w przypadkach granicznych (karty z surowymi obserwacjami lub mylącym obrazem klinicznym, po 4 w każdym scenariuszu)
+
+| Przypadek (pułapka) | Metoda tradycyjna (%) | Aplikacja (%) |
+|---------------------|-----------------------|---------------|
+| Przeliczenie liczby oddechów (S1-07, S1-08, S2-08) | [_] | [_] |
+| Wartość progowa 30/min (S2-07) | [_] | [_] |
+| Brak tętna promieniowego (S1-09, S2-10) | [_] | [_] |
+| Ciężki wygląd przy prawidłowych parametrach (S1-05, S2-05) | [_] | [_] |
+| **Razem przypadki graniczne** | [_] | [_] |
+| **Pozostałe przypadki** | [_] | [_] |
+
+[Komentarz: czy różnica między metodami ujawnia się głównie w przypadkach granicznych.]
+
 ## 4.4. Weryfikacja hipotezy H3 — poprawność dokumentacji zdarzenia
 
 ### 4.4.1. Zgodność między oceniającymi
@@ -226,36 +243,32 @@ Kompletność oceniono za pomocą 10-elementowej listy kontrolnej opartej na za�
 
 [Komentarz: elementy wypełniane automatycznie przez aplikację vs. elementy wymagające ręcznego uzupełnienia w oknie dokumentów MZ (np. dysponent, typy ZRM, autor raportu) — czy uczestnicy uzupełniali je w obu metodach.]
 
-## 4.5. Weryfikacja hipotezy H4 — ocena użyteczności (SUS)
+## 4.5. Weryfikacja hipotezy H4 — użyteczność obu metod (SUS)
 
-### 4.5.1. Wynik ogólny SUS
+### 4.5.1. Wyniki SUS dla aplikacji i metody papierowej
 
-Średni wynik w skali SUS dla aplikacji TRIAGE MCI wynosił [M_SUS] punktów (SD=[SD_SUS], Me=[Me_SUS], zakres: [Min]-[Max]).
+**Tabela 4.13.** Wynik SUS wg metody — statystyki opisowe (każdy uczestnik ocenił obie metody)
 
-**Tabela 4.13.** Wynik SUS — statystyki opisowe
+| Statystyka | Metoda tradycyjna | Aplikacja | Różnica (A − T) |
+|------------|-------------------|-----------|-----------------|
+| n | [_] | [_] | [_] |
+| Średnia (M) | [_] | [_] | [_] |
+| Odchylenie standardowe (SD) | [_] | [_] | [_] |
+| Mediana (Me) | [_] | [_] | [_] |
+| Q1–Q3 | [_] | [_] | [_] |
+| Min–Max | [_] | [_] | [_] |
 
-| Statystyka | Wartość |
-|------------|---------|
-| n | [_] |
-| Średnia (M) | [_] |
-| Odchylenie standardowe (SD) | [_] |
-| Mediana (Me) | [_] |
-| Minimum | [_] |
-| Maksimum | [_] |
-| Q1 | [_] |
-| Q3 | [_] |
+### 4.5.2. Test hipotezy H4
 
-### 4.5.2. Interpretacja wyniku SUS
+Różnica wyników SUS między aplikacją a metodą papierową wyniosła [_] pkt (95% CI: [_]–[_]); test [t dla prób zależnych / Wilcoxona]: [t([df])=[_] / Z=[_]], p=[_], d_z=[_]. W modelu mieszanym z efektami metody, okresu i scenariusza efekt metody wyniósł [_] pkt (p=[_]), a efekt okresu [_] pkt (p=[_]).
 
-Zgodnie z przyjętą klasyfikacją [Bangor i in., 2008; Lewis i Sauro, 2018], uzyskany średni wynik [M_SUS] punktów plasuje aplikację TRIAGE MCI w kategorii [niska użyteczność (<50) / marginalna użyteczność (50-68) / dobra użyteczność (68-80) / wysoka użyteczność (>80)].
+**Interpretacja:** Hipoteza H4, zakładająca istotnie wyższą użyteczność aplikacji niż metody papierowej, [została potwierdzona / nie została potwierdzona].
 
-Do weryfikacji hipotezy H4 (wynik SUS > 68 punktów) zastosowano jednostronny test t-Studenta dla jednej próby z wartością referencyjną 68. Wynik testu: t([df])=[wartość], p=[wartość].
-
-**Interpretacja:** Hipoteza H4, zakładająca wynik SUS powyżej progu dobrej użyteczności (68 punktów), [została potwierdzona / nie została potwierdzona].
+**Analiza uzupełniająca.** Według przyjętej klasyfikacji [Bangor i in., 2008; Lewis i Sauro, 2018] średni wynik aplikacji [M_SUS] pkt odpowiada kategorii [niska użyteczność (<50) / marginalna użyteczność (50-68) / dobra użyteczność (68-80) / wysoka użyteczność (>80)], a metody papierowej [M_SUS_T] pkt — kategorii [_]. Porównanie wyniku aplikacji z wartością 68 (test t dla jednej próby): t([df])=[_], p=[_].
 
 ### 4.5.3. Rozkład odpowiedzi na poszczególne stwierdzenia SUS
 
-**Tabela 4.14.** Średnie oceny poszczególnych stwierdzeń SUS (skala 1-5)
+**Tabela 4.14.** Średnie oceny poszczególnych stwierdzeń SUS dla aplikacji (skala 1-5; analogiczna tabela dla metody papierowej w aneksie)
 
 | Nr | Stwierdzenie | M | SD |
 |----|-------------|---|-----|
@@ -336,6 +349,6 @@ Efekt interakcji metoda × okres [był / nie był] istotny statystycznie (wszyst
 | H2 | Trafność (%) | [_] ([_]) | [_] ([_]) | [_] | [_] | d=[_] | [Potwierdzona / Niepotwierdzona] |
 | H3 | Poprawność dokumentacji WPD (%) | [_] ([_]) | [_] ([_]) | [_] | [_] | d=[_] | [Potwierdzona / Niepotwierdzona] |
 | H3 (uzup.) | Kompletność, zał. 14 (pkt) | [_] ([_]) | [_] ([_]) | [_] | [_] | r=[_] | — |
-| H4 | SUS (pkt) | — | [_] ([_]) | t-test (vs. 68) | [_] | — | [Potwierdzona / Niepotwierdzona] |
+| H4 | SUS (pkt) | [_] ([_]) | [_] ([_]) | [t / Wilcoxon] | [_] | d=[_] | [Potwierdzona / Niepotwierdzona] |
 
 [Krótki akapit podsumowujący najważniejsze ustalenia — np.: Wyniki eksperymentu wskazują, że zastosowanie aplikacji TRIAGE MCI wiązało się z [krótszym/dłuższym/porównywalnym] całkowitym czasem realizacji zadań KAM, [wyższą/porównywalną] trafnością klasyfikacji i [wyższą/porównywalną] poprawnością dokumentacji w porównaniu z metodą tradycyjną. Aplikacja uzyskała wynik SUS wynoszący [M_SUS] punktów, co odpowiada kategorii [dobrej/wysokiej] użyteczności. Szczegółowa dyskusja wyników w kontekście istniejącej literatury została przedstawiona w rozdziale 6.]

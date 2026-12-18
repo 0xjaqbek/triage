@@ -43,13 +43,13 @@ Na podstawie przesłanek z przeglądu literatury sformułowano następujące hip
 
 **H1 (główna):** Średni całkowity czas realizacji zadań KAM (t_suma = t_A + t_C1 + t_C2 + t_D) różni się istotnie statystycznie między aplikacją TRIAGE MCI a metodą tradycyjną. Hipoteza ma charakter niekierunkowy (uzasadnienie w podrozdziale 1.3); czasy poszczególnych faz stanowią miary drugorzędowe.
 
-**H2:** Trafność klasyfikacji segregacyjnej (odsetek prawidłowo przypisanych kategorii T1-T4) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
+**H2 (hipoteza dodatkowa):** Trafność klasyfikacji segregacyjnej (odsetek prawidłowo przypisanych kategorii T1-T4) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
 
 **H3:** Poprawność danych w dokumentacji zdarzenia (Wskaźnik Poprawności Dokumentacji, WPD — podrozdział 3.4.6) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej. Kompletność dokumentacji (lista kontrolna zał. 14) stanowi miarę uzupełniającą.
 
-**H4:** Uczestnicy badania oceniają aplikację TRIAGE MCI jako narzędzie o wysokiej użyteczności (wynik powyżej 68 punktów w skali SUS).
+**H4:** Wynik SUS aplikacji TRIAGE MCI jest istotnie wyższy niż wynik SUS metody papierowej, przy ocenie obu metod przez tych samych uczestników (SUS wypełniany po każdej sesji). Analizą uzupełniającą jest porównanie wyniku SUS aplikacji z wartością 68 punktów.
 
-**Hipoteza zerowa (H0)** dla hipotez H1-H3: Nie istnieje statystycznie istotna różnica między metodą cyfrową a tradycyjną w zakresie badanej zmiennej. Wszystkie testy dla H1-H3 przeprowadzane są jako dwustronne, także tam, gdzie hipoteza badawcza wskazuje oczekiwany kierunek różnicy.
+**Hipoteza zerowa (H0)** dla hipotez H1-H4: Nie istnieje statystycznie istotna różnica między metodą cyfrową a tradycyjną w zakresie badanej zmiennej. Wszystkie testy dla H1-H4 przeprowadzane są jako dwustronne, także tam, gdzie hipoteza badawcza wskazuje oczekiwany kierunek różnicy.
 
 ### 3.2.4. Ocena pytania badawczego według kryteriów FINER
 
@@ -68,7 +68,7 @@ Badanie zaprojektowano jako dwuczęściowe, z komplementarnymi źródłami danyc
 **Część I — Eksperyment symulacyjny** (dane pierwotne, badanie dynamiczne)
 Badanie eksperymentalne z zastosowaniem schematu crossover (krzyżowego), w którym każdy uczestnik pełnił rolę zarówno grupy eksperymentalnej, jak i kontrolnej. Schemat ten pozwolił na eliminację zmienności międzyosobniczej i uzyskanie istotnych statystycznie wyników przy relatywnie niewielkiej próbie.
 
-**Część II — Ankieta ogólnopolska** (dane pierwotne, badanie przekrojowe)
+**Część II — Ankieta internetowa** (dane pierwotne, badanie przekrojowe)
 Anonimowa ankieta internetowa skierowana do ratowników medycznych w Polsce, mająca na celu zbadanie postaw, doświadczeń i barier związanych z cyfryzacją segregacji medycznej.
 
 Poniższy schemat ilustruje ogólną strukturę badania:
@@ -81,13 +81,13 @@ BADANIE
 │   ├── Sekwencja 3: Tradycyjna / Scenariusz 2 → Aplikacja / Scenariusz 1
 │   ├── Sekwencja 4: Aplikacja / Scenariusz 2 → Tradycyjna / Scenariusz 1
 │   ├── Pomiar: czas (fazy + t_suma), trafność, poprawność i kompletność dokumentacji
-│   └── Kwestionariusz SUS + preferencje
+│   └── SUS po każdej sesji (dla jej metody) + preferencje
 │
-└── Część II: Ankieta ogólnopolska (cel: n=100-200+)
-    ├── Doświadczenie z MCI
-    ├── Znajomość algorytmu START
+└── Część II: Ankieta internetowa (cel: n=100-200+)
+    ├── Doświadczenie z MCI i szkolenia
     ├── Stosunek do narzędzi cyfrowych
-    └── Gotowość do adopcji i bariery
+    ├── Bariery i czynniki adopcji
+    └── Procedura MZ v2.3 i dokumentacja papierowa (zał. 12–14)
 ```
 
 ## 3.4. Część I — Eksperyment symulacyjny
@@ -149,6 +149,8 @@ Scenariusze zaprojektowano tak, aby:
 - były realistyczne i klinicznie wiarygodne;
 - różniły się kontekstem i mechanizmem urazu, aby zminimalizować efekt pamięciowy.
 
+Aby ograniczyć efekt sufitu w ocenie trafności (H2), karty nie podają gotowych wartości progowych dla wszystkich pacjentów. W każdym scenariuszu cztery karty zawierają surowe obserwacje, które uczestnik musi sam zinterpretować: liczbę oddechów policzoną w ciągu 15 lub 30 sekund (w tym jeden przypadek z wartością dokładnie na progu 30/min), opis nawrotu kapilarnego zamiast liczby sekund oraz brak tętna promieniowego przy wyczuwalnym tętnie na tętnicy szyjnej. Część kart opisuje pacjentów, których wygląd sugeruje cięższą kategorię, niż wynika z algorytmu (np. rozległe oparzenia lub porażenie kończyn przy prawidłowych parametrach), oraz pacjentów chodzących mimo niepokojących objawów. Na kartach nie wyróżniono pogrubieniem wartości nieprawidłowych. Pełną listę przypadków granicznych zawiera klucz referencyjny w aneksie.
+
 Prawidłowość kategoryzacji każdego przypadku (klucz referencyjny) została ustalona niezależnie przez dwóch doświadczonych ratowników medycznych. W przypadku rozbieżności przeprowadzono dyskusję i osiągnięto konsensus. Ponieważ każdy scenariusz występuje w badaniu zarówno w pierwszej, jak i w drugiej sesji, oraz z każdą z metod (podrozdział 3.4.2), ewentualna różnica trudności scenariuszy jest szacowana w analizie statystycznej i nie wpływa na porównanie metod.
 
 ### 3.4.4. Przebieg eksperymentu
@@ -168,7 +170,7 @@ Eksperyment przeprowadzono według następującego protokołu:
 - Wyjaśnienie zasad oceny i dokumentacji wyników.
 
 **Faza 2: Sesja 1 (bez limitu czasu)**
-Każdy uczestnik indywidualnie realizował uproszczony zakres zadań Kierującego Akcją Medyczną (KAM) zgodnie z Procedurą MZ v2.3, w interakcji z prowadzącym pełniącym rolę Dyspozytora Medycznego (DM). Sesja składała się z czterech podfaz:
+Każdy uczestnik indywidualnie realizował uproszczony zakres zadań Kierującego Akcją Medyczną (KAM) zgodnie z Procedurą MZ v2.3, w interakcji z prowadzącym pełniącym rolę Dyspozytora Medycznego (DM). Model ten odpowiada początkowej fazie akcji, w której kierownik pierwszego ZRM przybyłego na miejsce zdarzenia przyjmuje rolę KAM, a przy braku innych podmiotów na miejscu sam przeprowadza segregację pierwotną; KAM wprowadza też dane do Tabeli Dyslokacji Poszkodowanych i ustala dyslokację wspólnie z DM-W [Ministerstwo Zdrowia, 2024, rozdz. 13 i 14]. W dalszej fazie akcji zadania te są rozdzielane między kilka osób, czego badanie nie odtwarza (podrozdział 3.9). Sesja składała się z czterech podfaz:
 
 **Podfaza A: Segregacja pierwotna.** Uczestnik samodzielnie przeprowadzał segregację 12 poszkodowanych (na kartach) algorytmem START. W sesji z aplikacją uczestnik najpierw wpisywał nazwę zdarzenia i swoje dane jako KAM na ekranie startowym, a przy każdym pacjencie oznaczał płeć (M/K/?), wiek oraz obrażenia na interaktywnym diagramie ciała (wybierając strefy anatomiczne i typy obrażeń). W sesji tradycyjnej uczestnik zaznaczał obrażenia na papierowym diagramie ciała i wpisywał opis tekstowy. Prowadzący (DM) nie inicjował kontaktu w tej podfazie. Czas mierzony od momentu otwarcia koperty z kartami.
 
@@ -182,7 +184,9 @@ W obu metodach uczestnik przekazywał DM ustnie każdą decyzję dyslokacyjną (
 
 Metoda realizacji zależała od przypisanej sekwencji: tradycyjnie (papierowe formularze zał. 12–14) lub z aplikacją TRIAGE MCI.
 
-Czas sesji mierzono w podziale na podfazy (A, C1, C2, D) za pomocą timera z funkcją międzyczasów, co umożliwiało analizę, w której fazie metoda cyfrowa lub papierowa wykazuje przewagę. Wymiany DM (podfaza B, komunikat o powrocie ZRM) oraz krok B.5 (wprowadzenie danych do aplikacji) nie były mierzone — stanowiły kontrolowane stałe eksperymentu.
+Czas sesji mierzono w podziale na podfazy (A, C1, C2, D) za pomocą timera z funkcją międzyczasów, co umożliwiało analizę, w której fazie metoda cyfrowa lub papierowa wykazuje przewagę. Wymiany DM (podfaza B, komunikat o powrocie ZRM) nie wchodziły do t_suma, ponieważ ich treść i długość były identyczne w obu metodach (skrypt DM). Krok B.5 (import danych z SMS do aplikacji) występuje tylko w sesji z aplikacją, dlatego mierzono go osobnym stoperem jako t_B5 i raportowano w analizie wrażliwości (t_suma + t_B5), aby wykazać, że wyłączenie tego kroku nie zmienia wniosku dla H1. Odpowiednikiem importu w sesji tradycyjnej jest wręczenie wydrukowanej Karty informacyjnej szpitali; oba sposoby przekazania danych są uproszczeniem względem realnej łączności radiowej (podrozdział 3.9).
+
+Zakres zadań w podfazie A był w obu metodach taki sam: uczestnik oznaczał obrażenia na diagramie ciała (interaktywnym lub papierowym) oraz płeć i wiek. Elementy te wykraczają poza minimum wymagane przez Procedurę MZ v2.3, ale ponieważ występują w obu metodach, nie zaburzają porównania; wydłużają natomiast t_A, co uwzględniono przy interpretacji czasów faz.
 
 **Faza 3: Przerwa (15 minut)**
 Czas na odpoczynek i neutralizację efektu zmęczenia.
@@ -190,9 +194,10 @@ Czas na odpoczynek i neutralizację efektu zmęczenia.
 **Faza 4: Sesja 2 (bez limitu czasu)**
 Analogicznie do sesji 1, ale z drugim scenariuszem i drugą metodą (zgodnie z przypisaną sekwencją).
 
+Bezpośrednio po zakończeniu każdej sesji (przed przerwą lub przed fazą 5) uczestnik wypełniał kwestionariusz SUS dotyczący metody, którą właśnie stosował (ok. 2–3 minuty).
+
 **Faza 5: Kwestionariusz (10 minut)**
 Po zakończeniu obu sesji każdy uczestnik wypełniał kwestionariusz obejmujący:
-- skalę SUS (System Usability Scale) dla aplikacji TRIAGE MCI;
 - pytania o preferencje (którą metodę wybrałby na realnym zdarzeniu i dlaczego);
 - dane demograficzne i zawodowe.
 
@@ -209,14 +214,15 @@ Metoda segregacji (dwa poziomy: tradycyjna vs. aplikacja TRIAGE MCI).
 | t_C1 — czas dyslokacji Tura 1 | Ilościowa ciągła | Sekundy | Stoper [C1] + logger*: od polecenia dyslokacji (B.6) do zadysponowania 4 poszkodowanych |
 | t_C2 — czas dyslokacji Tura 2 | Ilościowa ciągła | Sekundy | Stoper [C2] + logger*: od komunikatu DM o powrocie ZRM do deklaracji zakończenia dyslokacji |
 | t_D — czas dokumentacji | Ilościowa ciągła | Sekundy | Stoper [D] + logger*: od polecenia DM do deklaracji ukończenia dokumentacji (zał. 12–14) |
-| **t_suma — czas łączny (miara główna H1)** | Ilościowa ciągła | Sekundy | t_A + t_C1 + t_C2 + t_D (wymiany DM i krok importu wyłączone — stałe) |
+| **t_suma — czas łączny (miara główna H1)** | Ilościowa ciągła | Sekundy | t_A + t_C1 + t_C2 + t_D (wymiany DM wyłączone — identyczne w obu metodach) |
+| t_B5 — czas importu danych z SMS | Ilościowa ciągła | Sekundy | Stoper [B5]: od wysłania SMS do potwierdzenia importu (tylko sesja z aplikacją; analiza wrażliwości t_suma + t_B5) |
 | t_pacjent — czas per pacjent | Ilościowa ciągła | Sekundy | Logger*: od rozpoczęcia kreatora START do potwierdzenia pacjenta (dostępne wyłącznie w sesji z aplikacją) |
 | Trafność klasyfikacji | Ilościowa dyskretna | Odsetek (0-100%) | Zgodność z kluczem: liczba prawidłowych / 12 × 100% |
 | Ścieżka decyzyjna | Jakościowa | Sekwencja kroków | Logger*: pełna sekwencja odpowiedzi TAK/NIE w kreatorze START per pacjent (dostępne wyłącznie w sesji z aplikacją) |
 | **WPD — poprawność dokumentacji (miara główna H3)** | Ilościowa | Odsetek (0-100%) | Audyt dokumentacji względem Karty przebiegu sesji (podrozdział 3.4.6) |
 | Kompletność dokumentacji (miara uzupełniająca H3) | Ilościowa dyskretna | Punkty (0-10) | Standaryzowana lista kontrolna Raportu z przebiegu zdarzenia [zał. 14] |
 | Jakość dyslokacji | Ilościowa dyskretna | Punkty (0-12) | Kompletność (0-6 pkt) + zgodność z pojemnością szpitali (0-6 pkt) |
-| Ocena użyteczności (SUS) | Ilościowa ciągła | Punkty (0-100) | Kwestionariusz SUS |
+| Ocena użyteczności (SUS, miara H4) | Ilościowa ciągła | Punkty (0-100) | Kwestionariusz SUS wypełniany po każdej sesji dla jej metody (aplikacja / formularze papierowe) |
 | Preferencja metody | Jakościowa nominalna | Tradycyjna / Cyfrowa | Pytanie zamknięte |
 
 **Zmienne kontrolowane:**
@@ -280,7 +286,7 @@ Maksymalny wynik: 10 punktów. Lista została opracowana bezpośrednio na podsta
 
 ### 3.4.7. Kwestionariusz SUS (System Usability Scale)
 
-Do oceny użyteczności aplikacji TRIAGE MCI zastosowano kwestionariusz SUS (*System Usability Scale*) opracowany przez Brooke'a [1996]. SUS jest jednym z najszerzej stosowanych standaryzowanych narzędzi oceny użyteczności systemów informatycznych, o dobrze udokumentowanej rzetelności i trafności [Bangor i in., 2008; Lewis i Sauro, 2018].
+Do oceny i porównania użyteczności obu metod zastosowano kwestionariusz SUS (*System Usability Scale*) opracowany przez Brooke'a [1996]. SUS jest jednym z najszerzej stosowanych standaryzowanych narzędzi oceny użyteczności systemów informatycznych, o dobrze udokumentowanej rzetelności i trafności [Bangor i in., 2008; Lewis i Sauro, 2018].
 
 Kwestionariusz składa się z 10 stwierdzeń ocenianych na pięciostopniowej skali Likerta (1 — zdecydowanie się nie zgadzam, 5 — zdecydowanie się zgadzam). Stwierdzenia naprzemiennie sformułowane są pozytywnie i negatywnie, co zapobiega tendencji do automatycznego zaznaczania skrajnych odpowiedzi.
 
@@ -290,31 +296,9 @@ Wynik SUS mieści się w zakresie 0-100 punktów i interpretowany jest następuj
 - 68-80: dobra użyteczność (powyżej średniej, która w bazach porównawczych wynosi ok. 68 punktów);
 - powyżej 80: wysoka użyteczność (górne ok. 10% wyników).
 
-Na potrzeby badania kwestionariusz SUS przetłumaczono na język polski, zachowując oryginalną strukturę 10 stwierdzeń.
+Na potrzeby badania kwestionariusz SUS przetłumaczono na język polski, zachowując oryginalną strukturę 10 stwierdzeń. Stwierdzenia sformułowano neutralnie („to narzędzie”), tak aby ten sam kwestionariusz mógł ocenić zarówno aplikację, jak i papierowe formularze. Uczestnik wypełniał SUS po każdej sesji, dla metody właśnie zastosowanej. Ocena metody w drugiej sesji następuje już po doświadczeniu z drugą metodą, co może wpływać na wynik; ten efekt okresu uwzględnia model mieszany (podrozdział 3.7.4).
 
-### 3.4.8. Adaptacja Kart ocen z Procedury MZ v2.3
-
-Jako dodatkowe narzędzie ewaluacyjne zastosowano adaptację **Kart ocen** zdefiniowanych w Procedurze postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych [Ministerstwo Zdrowia, 2024, zał. nr 15-26]. W oryginale Karty ocen stanowią ustrukturyzowany formularz wypełniany przez uczestników akcji ratowniczej po jej zakończeniu, służący identyfikacji obszarów wymagających poprawy.
-
-Na potrzeby niniejszego badania zaadaptowano format Kart ocen, stosując oryginalną trzystopniową skalę:
-
-| Ocena | Znaczenie |
-|-------|-----------|
-| **Prawidłowa** | Zadanie zrealizowane poprawnie, bez istotnych uchybień |
-| **Nieoptymalna** | Zadanie zrealizowane, ale z uchybieniami wpływającymi na efektywność |
-| **Wymaga poprawy** | Zadanie zrealizowane z istotnymi brakami lub niezrealizowane |
-
-Ocenie podlegały trzy obszary, odpowiadające wymiarom ocenianym w oryginalnych Kartach ocen:
-
-1. **Przepływ informacji** — czy dane o poszkodowanych (kategoria, numer, obrażenia) były rejestrowane w sposób umożliwiający szybki dostęp i odczyt?
-2. **Podejmowanie decyzji** — czy klasyfikacja segregacyjna i dyslokacja poszkodowanych były realizowane w sposób systematyczny i zgodny z algorytmem START?
-3. **Dokumentacja i raportowanie** — czy raport końcowy zawierał elementy wymagane przez Raport GDM [zał. nr 14] i był sporządzony w sposób czytelny?
-
-Oceny dokonywał obserwator (autor badania lub wyznaczony asystent) na podstawie obserwacji przebiegu sesji eksperymentalnej oraz analizy wytworzonej dokumentacji (tradycyjnej lub cyfrowej). Każdy uczestnik otrzymywał odrębną ocenę dla sesji tradycyjnej i sesji z aplikacją, co umożliwiało porównanie jakości realizacji zadań KAM między obiema metodami w ramach schematu crossover.
-
-Zastosowanie adaptacji oficjalnego narzędzia ewaluacyjnego z Procedury MZ v2.3 wzmacnia ekologiczną trafność badania — uczestnik jest oceniany według kryteriów, które obowiązują w realnej praktyce ratowniczej.
-
-### 3.4.9. Rola Dyspozytora Medycznego (DM) w eksperymencie
+### 3.4.8. Rola Dyspozytora Medycznego (DM) w eksperymencie
 
 W celu zwiększenia ekologicznej trafności badania i odwzorowania realistycznego przepływu informacji zdefiniowanego w Procedurze MZ v2.3, prowadzący eksperyment pełnił jednocześnie rolę Dyspozytora Medycznego (DM) — uproszczoną, łączącą funkcje DM-W i GDM.
 
@@ -327,13 +311,17 @@ Przyjęto umiarkowany poziom wierności (*moderate fidelity*): DM uczestniczył 
 **Standaryzacja roli DM:**
 Wszystkie wypowiedzi DM były skryptowane — prowadzący odczytywał standaryzowane komunikaty z protokołu eksperymentu. Dla pytań uczestników spoza skryptu opracowano bibliotekę standaryzowanych odpowiedzi. DM nigdy nie udzielał wskazówek dotyczących klasyfikacji segregacyjnej ani dyslokacji — jedynie przekazywał informacje i potwierdzał odbiór raportów. Identyczność komunikatów DM we wszystkich sesjach (niezależnie od metody i scenariusza) zapewniała, że rola DM stanowiła kontrolowaną stałą, a nie zmienną.
 
-## 3.5. Część II — Ankieta ogólnopolska
+## 3.5. Część II — Ankieta internetowa
 
 ### 3.5.1. Cel i charakter ankiety
 
 Ankieta stanowiła komplementarne źródło danych, rozszerzające zakres badania poza grupę eksperymentalną. O ile eksperyment crossover dostarczał obiektywnych danych pomiarowych na temat efektywności aplikacji, ankieta miała na celu zbadanie szerszego kontekstu: postaw, doświadczeń i barier związanych z cyfryzacją segregacji medycznej wśród polskich ratowników.
 
 Ankieta miała charakter badania przekrojowego (*cross-sectional*) — dane zbierano jednorazowo, uzyskując migawkowy obraz badanego zjawiska w określonym punkcie czasowym.
+
+Ankieta łączy się z eksperymentem przez sekcję E, poświęconą Procedurze MZ v2.3 i papierowym dokumentom zdarzenia (zał. nr 12–14). Eksperyment sprawdza, czy aplikacja zmienia czas i poprawność tej dokumentacji w warunkach kontrolowanych, a ankieta pokazuje, jak te same dokumenty wyglądają w praktyce: kto je prowadzi, czy ratownicy je znają i co sprawia im trudność. Dla ankiety sformułowano a priori dwie hipotezy (H5 i H6, podrozdział 1.3), a pozostałe analizy mają charakter opisowy i eksploracyjny.
+
+Ankietę rozpowszechniano przez internet, z wykorzystaniem doboru celowego i metody kuli śnieżnej (podrozdział 3.5.2). Próba nie jest reprezentatywna dla populacji ratowników medycznych w Polsce, dlatego wyniki opisują badaną grupę respondentów i nie są uogólniane na całą populację.
 
 ### 3.5.2. Populacja i próba
 
@@ -345,7 +333,7 @@ Ankieta miała charakter badania przekrojowego (*cross-sectional*) — dane zbie
 - kontakty zawodowe autora w środowisku ratowniczym;
 - prośby o dalsze udostępnianie (efekt kuli śnieżnej).
 
-**Planowana wielkość próby:** Minimum 100 respondentów, cel optymalny 200+. Wielkość próby ustalono na podstawie analizy mocy testu: przy zakładanym średnim rozmiarze efektu (d=0,5), poziomie istotności α=0,05 i mocy testu 0,80, minimalna wielkość próby dla testu chi-kwadrat z dwiema zmiennymi dychotomicznymi wynosi n≈88 [Cohen, 1992].
+**Planowana wielkość próby:** Minimum 100 respondentów, cel optymalny 200+. Wielkość próby ustalono na podstawie analizy mocy testu [Cohen, 1992; Faul i in., 2007]. Dla testu chi-kwadrat w tabeli 2×2, przy średnim rozmiarze efektu w=0,3, α=0,05 i mocy 0,80, potrzeba n≈88. Dla H5 (test U Manna-Whitneya, średni efekt d=0,5, α=0,05, moc 0,80) potrzeba ok. 67 osób w każdej z porównywanych grup, czyli przy nierównych grupach łącznie zwykle 150–200 respondentów. [UWAGA: potwierdzić w G*Power po pilotażu, gdy znany będzie odsetek osób, które wypełniały formularze.]
 
 **Kryteria włączenia:**
 - posiadanie kwalifikacji ratownika medycznego (dyplom licencjata lub magistra ratownictwa medycznego) LUB status studenta ratownictwa medycznego (co najmniej II rok studiów);
@@ -371,16 +359,15 @@ Ankieta została opracowana przez autora na potrzeby niniejszego badania. Kwesti
 11. Czy uczestniczył/a Pan/Pani w ćwiczeniach/symulacjach zdarzenia masowego? (Tak — ile razy? / Nie)
 12. Jak ocenia Pan/Pani swoje przygotowanie do działania w zdarzeniu masowym? (skala Likerta 1-5: 1 — zdecydowanie nieprzygotowany, 5 — w pełni przygotowany)
 
-**Sekcja C: Stosunek do narzędzi cyfrowych (6 pytań)**
+**Sekcja C: Stosunek do narzędzi cyfrowych (5 pytań)**
 13. Czy korzysta Pan/Pani z aplikacji medycznych w pracy zawodowej? (Tak — regularnie / Tak — sporadycznie / Nie)
-14. Jeśli tak, z jakich? (pytanie otwarte)
-15. Czy słyszał/a Pan/Pani o aplikacjach mobilnych do segregacji medycznej w zdarzeniach masowych? (Tak / Nie)
-16. Jak ocenia Pan/Pani przydatność aplikacji mobilnej wspierającej segregację START w zdarzeniu masowym? (skala Likerta 1-5: 1 — zdecydowanie nieprzydatna, 5 — zdecydowanie przydatna)
-17. Czy chciałby/chciałaby Pan/Pani korzystać z takiej aplikacji na realnym zdarzeniu? (Zdecydowanie tak / Raczej tak / Trudno powiedzieć / Raczej nie / Zdecydowanie nie)
-18. Jakie wymagania powinna spełniać taka aplikacja, aby była przydatna w praktyce? (pytanie otwarte)
+14. Czy słyszał/a Pan/Pani o aplikacjach mobilnych do segregacji medycznej w zdarzeniach masowych? (Tak / Nie)
+15. Jak ocenia Pan/Pani przydatność aplikacji mobilnej wspierającej segregację START w zdarzeniu masowym? (skala Likerta 1-5: 1 — zdecydowanie nieprzydatna, 5 — zdecydowanie przydatna)
+16. Czy chciałby/chciałaby Pan/Pani korzystać z takiej aplikacji na realnym zdarzeniu? (Zdecydowanie tak / Raczej tak / Trudno powiedzieć / Raczej nie / Zdecydowanie nie)
+17. Jakie wymagania powinna spełniać taka aplikacja, aby była przydatna w praktyce? (pytanie otwarte)
 
-**Sekcja D: Bariery i obawy (4 pytania)**
-19. Jakie dostrzega Pan/Pani przeszkody w stosowaniu aplikacji mobilnych podczas zdarzeń masowych? (wielokrotny wybór + „inne"):
+**Sekcja D: Bariery i obawy (3 pytania)**
+18. Jakie dostrzega Pan/Pani przeszkody w stosowaniu aplikacji mobilnych podczas zdarzeń masowych? (wielokrotny wybór):
     - Ryzyko awarii/rozładowania telefonu
     - Trudności z obsługą w rękawiczkach
     - Brak czasu na obsługę aplikacji
@@ -388,31 +375,41 @@ Ankieta została opracowana przez autora na potrzeby niniejszego badania. Kwesti
     - Brak zaufania do technologii w sytuacjach krytycznych
     - Brak oficjalnego zatwierdzenia/rekomendacji
     - Przyzwyczajenie do metod tradycyjnych
+    - Obawy dotyczące ochrony danych pacjentów
+    - Brak szkoleń z obsługi takich narzędzi
     - Inne (jakie?)
-20. Które z powyższych barier uważa Pan/Pani za najpoważniejszą? (jedna odpowiedź)
-21. Co mogłoby przekonać Pana/Panią do stosowania takiej aplikacji? (wielokrotny wybór):
-    - Oficjalna rekomendacja KGP/Konsultanta Krajowego
+19. Które z powyższych barier uważa Pan/Pani za najpoważniejszą? (jedna odpowiedź)
+20. Co mogłoby przekonać Pana/Panią do stosowania takiej aplikacji? (wielokrotny wybór):
+    - Oficjalna rekomendacja Konsultanta Krajowego lub KG PSP
     - Szkolenie z obsługi aplikacji
     - Możliwość pracy offline
     - Pozytywne wyniki badań naukowych
     - Rekomendacja kolegów z zespołu
-    - Inne (jakie?)
-22. Czy uważa Pan/Pani, że cyfrowe narzędzia wspomagające segregację staną się standardem w ciągu najbliższych 5-10 lat? (Zdecydowanie tak / Raczej tak / Trudno powiedzieć / Raczej nie / Zdecydowanie nie)
-
-**Sekcja E: Znajomość Procedury MZ v2.3 i narzędzi dokumentacyjnych (5 pytań)**
-23. Czy zna Pan/Pani aktualną *Procedurę postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych* (MZ v2.3, 2024)? (Tak, znam dobrze / Tak, słyszałem/am o niej / Nie znam)
-24. Czy ćwiczył/a Pan/Pani wypełnianie Tabeli Dyslokacji Poszkodowanych [zał. nr 12] z Procedury MZ? (Tak — na szkoleniu / Tak — na realnym zdarzeniu / Nie)
-25. Jak ocenia Pan/Pani praktyczność papierowej Tabeli Dyslokacji Poszkodowanych w warunkach zdarzenia masowego? (skala Likerta 1-5: 1 — zdecydowanie niepraktyczna, 5 — w pełni praktyczna)
-26. Czy uważa Pan/Pani, że cyfrowa wersja Tabeli Dyslokacji Poszkodowanych i Raportu GDM byłaby praktyczna w warunkach zdarzenia? (Zdecydowanie tak / Raczej tak / Trudno powiedzieć / Raczej nie / Zdecydowanie nie)
-27. Jakie elementy Procedury MZ v2.3 najtrudniej realizować w warunkach zdarzenia masowego? (wielokrotny wybór):
-    - Wypełnianie Tabeli Dyslokacji Poszkodowanych
-    - Prowadzenie Tabeli Szpitali
-    - Sporządzenie Raportu GDM
-    - Komunikacja KAM–DM-W
-    - Koordynacja dyslokacji z wieloma szpitalami
+    - Przetestowanie aplikacji na ćwiczeniach
+    - Certyfikacja jako wyrób medyczny
+    - Nic — nie chcę korzystać z takich narzędzi
     - Inne (jakie?)
 
-Łączna liczba pytań: 27. Szacowany czas wypełniania: 10-15 minut.
+**Sekcja E: Procedura MZ v2.3 i dokumentacja papierowa (6 pytań)**
+21. Czy zna Pan/Pani aktualną *Procedurę postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych* (MZ v2.3, 2024)? (Tak, znam ją dobrze / Słyszałem/am o niej, ale nie znam szczegółów / Nie znam)
+22. Czy wypełniał/a Pan/Pani Tabelę Dyslokacji Poszkodowanych (zał. nr 12), Tabelę Szpitali (zał. nr 13) i Raport z przebiegu zdarzenia (zał. nr 14)? (siatka: dla każdego dokumentu — Tak, podczas realnego zdarzenia / Tak, tylko na szkoleniu lub ćwiczeniach / Nie, nigdy)
+23. Kto w Pana/Pani rejonie operacyjnym najczęściej prowadzi Tabelę Dyslokacji Poszkodowanych podczas zdarzenia masowego lub ćwiczeń? (KAM osobiście / członek zespołu wyznaczony przez KAM / Dyspozytor Medyczny / inna osoba / nie wiem)
+24. Jak ocenia Pan/Pani praktyczność papierowych dokumentów z Procedury MZ (zał. nr 12–14) w warunkach zdarzenia masowego? (skala Likerta 1-5: 1 — zdecydowanie niepraktyczne, 5 — w pełni praktyczne)
+25. Co sprawia lub mogłoby sprawiać największą trudność przy prowadzeniu papierowej dokumentacji zdarzenia masowego? (wielokrotny wybór):
+    - Brak czasu na wypełnianie formularzy w trakcie akcji
+    - Przepisywanie tych samych danych do kilku dokumentów
+    - Niezgodność liczby poszkodowanych między dokumentami
+    - Nieczytelne lub niekompletne zapisy
+    - Brak formularzy na miejscu zdarzenia
+    - Warunki atmosferyczne (deszcz, wiatr, ciemność)
+    - Uzgadnianie danych z Dyspozytorem Medycznym
+    - Śledzenie wolnych miejsc w wielu szpitalach
+    - Inne (jakie?)
+26. Jak ocenia Pan/Pani przydatność aplikacji, która z danych zebranych podczas segregacji i dyslokacji automatycznie tworzy zał. nr 12–14? (skala Likerta 1-5: 1 — zdecydowanie nieprzydatna, 5 — zdecydowanie przydatna)
+
+Pytanie 23 dostarcza także informacji kontekstowej dla eksperymentu: pokazuje, czy w praktyce dokumentację prowadzi KAM osobiście, czy inna osoba (por. ograniczenia w podrozdziale 3.9).
+
+Łączna liczba pytań: 26. Szacowany czas wypełniania: 10-12 minut.
 
 ### 3.5.4. Pilotaż ankiety
 
@@ -521,13 +518,15 @@ Dla porównania wyników między metodami (w schemacie crossover) zastosowano:
 - **Test t-Studenta dla prób zależnych** (*paired t-test*) — w przypadku spełnienia założenia o normalności rozkładu różnic. Test ten porównuje średnie wartości dwóch pomiarów wykonanych na tych samych uczestnikach, co odpowiada schematowi crossover.
 - **Test Wilcoxona** (*Wilcoxon signed-rank test*) — nieparametryczny odpowiednik testu t, stosowany w przypadku niespełnienia założenia normalności.
 
+Wynik SUS (H4) porównywano tymi samymi testami dla prób zależnych. Uzupełniająco wynik SUS aplikacji porównano z wartością 68 punktów testem t dla jednej próby.
+
 Trafność klasyfikacji (H2) i poprawność dokumentacji (H3, WPD) wyrażone są jako odsetek na uczestnika w każdej sesji, dlatego porównywano je tymi samymi testami dla prób zależnych (test t lub Wilcoxona), a nie testem McNemara, który dotyczy pojedynczej dychotomicznej obserwacji na osobę. Uzupełniająco, dla analizy błędów na poziomie pojedynczych przypadków, zastosowano uogólniony liniowy model mieszany (regresja logistyczna z losowym efektem uczestnika), uwzględniający to, że 12 przypadków od jednej osoby nie jest niezależnych.
 
 Dodatkowo obliczono:
 - **Rozmiar efektu** (d Cohena dla prób zależnych, d_z; dla testu Wilcoxona r = Z/√N) — w celu oceny praktycznego znaczenia różnic;
 - **95% przedział ufności** dla różnicy średnich.
 
-**Analiza wrażliwości.** Dla miar głównych (t_suma, trafność, WPD) wyniki testu dla prób zależnych potwierdzono liniowym modelem mieszanym z efektami stałymi metody, okresu (sesja 1 / sesja 2) i scenariusza (1 / 2) oraz losowym efektem uczestnika. Model ten wykorzystuje zrównoważenie czterech sekwencji (podrozdział 3.4.2) i pozwala oszacować efekt metody po uwzględnieniu efektu uczenia się i różnicy trudności scenariuszy.
+**Analiza wrażliwości.** Dla miar głównych (t_suma, trafność, WPD, SUS) wyniki testu dla prób zależnych potwierdzono liniowym modelem mieszanym z efektami stałymi metody, okresu (sesja 1 / sesja 2) i scenariusza (1 / 2) oraz losowym efektem uczestnika. Model ten wykorzystuje zrównoważenie czterech sekwencji (podrozdział 3.4.2) i pozwala oszacować efekt metody po uwzględnieniu efektu uczenia się i różnicy trudności scenariuszy.
 
 **Miary drugorzędowe.** Czasy poszczególnych faz (t_A, t_C1, t_C2, t_D), WPD-ręczny i kompletność dokumentacji analizowano jako miary drugorzędowe. Aby ograniczyć ryzyko fałszywie dodatnich wyników przy wielu porównaniach, w obrębie rodziny czasów faz zastosowano poprawkę Holma.
 
@@ -538,6 +537,12 @@ Dla danych ankietowych zastosowano:
 - **Test U Manna-Whitneya** — dla porównania zmiennych porządkowych (skala Likerta) między dwiema grupami;
 - **Test Kruskala-Wallisa** — dla porównania zmiennych porządkowych między trzema lub więcej grupami;
 - **Korelacja Spearmana** — dla oceny związku między zmiennymi porządkowymi.
+
+Hipotezy ankietowe weryfikowano następująco:
+- **H5:** test U Manna-Whitneya — porównanie oceny praktyczności papierowych dokumentów (pytanie 24) między respondentami, którzy wypełniali co najmniej jeden z dokumentów zał. nr 12–14 (pytanie 22), a pozostałymi; wielkość efektu jako r = Z/√N.
+- **H6:** test Kruskala-Wallisa — porównanie gotowości do użycia aplikacji (pytanie 16) między trzema grupami korzystania z aplikacji medycznych (pytanie 13), z porównaniami post hoc testem Dunna z poprawką Holma; uzupełniająco korelacja Spearmana.
+
+Pozostałe zależności w danych ankietowych (np. z wiekiem, stażem i miejscem pracy) traktowano jako eksploracyjne i raportowano z poprawką Holma na liczbę porównań.
 
 ### 3.7.6. Poziom istotności
 
@@ -584,7 +589,7 @@ Planowana próba n = 40-48 uczestników (wielokrotność 4, aby każda z czterec
 - wystarczającą moc statystyczną do wykrycia efektu średniego (d ≥ 0,50) we wszystkich hipotezach H1-H3;
 - możliwość przeprowadzenia eksploracyjnej analizy podgrup (studenci vs. czynni ratownicy), choć taka analiza będzie miała ograniczoną moc statystyczną przy podziale na dwie podgrupy.
 
-W przypadku uzyskania efektu mniejszego niż zakładany (d < 0,50), próba n = 40-48 zapewnia moc testu dwustronnego odpowiednio: ok. 0,69-0,77 dla d = 0,40 oraz ok. 0,45-0,52 dla d = 0,30 [UWAGA: potwierdzić w G*Power przed oddaniem pracy]. Ograniczenie to zostanie uwzględnione w dyskusji wyników.
+W przypadku uzyskania efektu mniejszego niż zakładany (d < 0,50), próba n = 40-48 zapewnia moc testu dwustronnego odpowiednio: ok. 0,69-0,77 dla d = 0,40 oraz ok. 0,46-0,53 dla d = 0,30 (obliczenia z rozkładu niecentralnego t, tą samą metodą co G*Power; dla d = 0,50 minimalna próba wynosi 34 osoby). Ograniczenie to zostanie uwzględnione w dyskusji wyników.
 
 ## 3.8. Aspekty etyczne
 
@@ -646,6 +651,8 @@ Zaprojektowane badanie obarczone jest następującymi ograniczeniami, które nal
 
 7. **Automatyzacja części mierzonych elementów.** Część elementów dokumentacji (zwłaszcza spójność liczebności między dokumentami i kompletność pól) jest w aplikacji zapewniona automatycznie. Dlatego miarą główną H3 jest poprawność danych, a dodatkowo raportowany jest WPD-ręczny, obejmujący wyłącznie elementy zależne od uczestnika (podrozdział 3.4.6). Przewagi aplikacji w kompletności nie należy interpretować jako lepszej pracy uczestnika, lecz jako cechę narzędzia.
 
-8. **Konflikt interesów.** Autor jest twórcą badanego narzędzia, co stanowi potencjalne źródło stronniczości. Zastosowane mechanizmy mitygacji (klucz referencyjny, standaryzowane narzędzia pomiarowe, schemat crossover, transparentne raportowanie) ograniczają, ale nie eliminują tego ryzyka (patrz 3.8.4).
+8. **Jednoosobowa realizacja zadań i jedno urządzenie.** W badaniu jeden uczestnik segregował, dysponował i dokumentował zdarzenie na jednym urządzeniu. W realnej akcji zadania te są rozłożone na kilka osób, a jedną z zalet aplikacji mógłby być wspólny obraz sytuacji dla KAM i Dyspozytora Medycznego. Ta funkcja nie była przedmiotem badania. Wyniki dotyczą więc osoby prowadzącej segregację i dokumentację w początkowej fazie akcji. Informację, kto w praktyce prowadzi dokumentację, dostarcza ankieta (pytanie 23).
+
+9. **Konflikt interesów.** Autor jest twórcą badanego narzędzia, co stanowi potencjalne źródło stronniczości. Zastosowane mechanizmy mitygacji (klucz referencyjny, standaryzowane narzędzia pomiarowe, schemat crossover, transparentne raportowanie) ograniczają, ale nie eliminują tego ryzyka (patrz 3.8.4).
 
 Powyższe ograniczenia zostały szczegółowo omówione w rozdziale 6 (Dyskusja).

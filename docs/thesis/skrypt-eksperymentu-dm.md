@@ -11,7 +11,7 @@
 ### A.1. Rola prowadzącego
 
 Prowadzący pełni jednocześnie dwie funkcje:
-1. **Obserwator** — mierzy czas, ocenia wyniki, wypełnia Kartę ocen
+1. **Obserwator** — mierzy czas, ocenia wyniki, prowadzi Kartę przebiegu sesji
 2. **Dyspozytor Medyczny (DM)** — symuluje uproszczoną rolę DM-W/GDM z Procedury MZ v2.3
 
 ### A.2. Zasady standaryzacji
@@ -58,7 +58,6 @@ Poniższe elementy MUSZĄ być identyczne dla każdego uczestnika, niezależnie 
 - [ ] Arkusz czasów (jeden wiersz na sesję)
 - [ ] Klucz referencyjny — segregacja (z scenariusze-eksperyment.md)
 - [ ] Klucz referencyjny — dyslokacja (z scenariusze-eksperyment.md)
-- [ ] Karta ocen (formularz obserwatora, jeden na sesję)
 - [ ] **Karta przebiegu sesji** (jedna na sesję): kategoria nadana każdej karcie + każda decyzja dyslokacyjna przekazana DM (nr poszkodowanego, kategoria, ZRM, szpital, godzina) — podstawa oceny WPD
 - [ ] Lista audytu WPD (do oceny po sesji) i lista kontrolna kompletności (zał. 14)
 - [ ] Karta informacyjna do pól ręcznych dokumentacji (nazwa dyspozytorni, WKRM, typy ZRM: P / S / LZRM) — identyczna w obu metodach
@@ -218,7 +217,7 @@ Odczytaj:
 
 **Krok B.5 — Import danych od dyspozytora (tylko sesja z aplikacją)**
 
-**⏱ Stoper NIE działa — import danych jest stałą procedurą, nie mierzoną zmienną.**
+**⏱ Uruchom osobny stoper [B5] w chwili wysłania SMS i zatrzymaj go, gdy dane pojawią się w aplikacji. Czas B5 nie wchodzi do t_suma, ale jest raportowany w analizie wrażliwości.**
 
 Odczytaj:
 
@@ -351,7 +350,7 @@ Jeśli uczestnik pyta:
 2. Sesja z aplikacją: Zachowaj pobrany plik dokumentów MZ (`dokumenty-mci-[data].html`, zmień nazwę na `dok_[ID]_[scenariusz].html`) + eksport JSON z loggera. Zbierz karty pacjentów (z oznaczonymi kategoriami).
 3. Dołącz Kartę przebiegu sesji do materiałów tej sesji
 4. Wpisz czasy na Arkusz czasów
-5. Wypełnij Kartę ocen (obserwatora) dla tej sesji
+5. Wręcz uczestnikowi kwestionariusz SUS dla metody z tej sesji (zaznacz na nim metodę i numer sesji) — ok. 2–3 minuty, przed przerwą
 
 ---
 
@@ -381,7 +380,7 @@ Powtórz FAZĘ 1 (Podfazy A-D) z:
 > Dziękuję za ukończenie obu sesji. Teraz proszę o wypełnienie krótkiego kwestionariusza — zajmie to około dziesięć minut.
 
 Wręcz:
-- Kwestionariusz SUS (10 pytań, dot. aplikacji TRIAGE MCI)
+- Kwestionariusz SUS dla metody z sesji 2 (jeśli nie został jeszcze wypełniony)
 - Pytania o preferencje (którą metodę wybrałby/wybrałaby na realnym zdarzeniu i dlaczego)
 - Dane demograficzne i zawodowe
 
@@ -494,12 +493,12 @@ Wręcz:
 
 ## G. Arkusz czasów — szablon
 
-| ID | Sesja | Metoda | Scenariusz | t_A (segregacja) | t_C1 (dyslokacja T1) | t_C2 (dyslokacja T2) | t_D (dokumentacja) | t_suma | Uwagi |
-|---|---|---|---|---|---|---|---|---|---|
-| U__ | 1 |  |  | | | | | | |
-| U__ | 2 |  |  | | | | | | |
+| ID | Sesja | Metoda | Scenariusz | t_A (segregacja) | t_C1 (dyslokacja T1) | t_C2 (dyslokacja T2) | t_D (dokumentacja) | t_B5 (import SMS, tylko aplikacja) | t_suma | Uwagi |
+|---|---|---|---|---|---|---|---|---|---|---|
+| U__ | 1 |  |  | | | | | | | |
+| U__ | 2 |  |  | | | | | | | |
 
-**Pomiar:** Każda faza mierzona osobnym stoperem (start/stop). Wymiany DM (Podfaza B w tym B.5 — import danych SMS, komunikat o powrocie ZRM) NIE są mierzone — to stałe, identyczne dla każdego uczestnika. W sesji z aplikacją dodatkowo działa logger eksperymentalny (tryb REC) rejestrujący akcje z precyzją milisekundową — dane eksportowane po sesji jako JSON (patrz sekcja J).
+**Pomiar:** Każda faza mierzona osobnym stoperem (start/stop). Wymiany DM (Podfaza B, komunikat o powrocie ZRM) nie wchodzą do t_suma — są identyczne dla każdego uczestnika. Krok B.5 (import danych SMS, tylko aplikacja) mierz osobnym stoperem [B5] i wpisz w arkuszu czasów. W sesji z aplikacją dodatkowo działa logger eksperymentalny (tryb REC) rejestrujący akcje z precyzją milisekundową — dane eksportowane po sesji jako JSON (patrz sekcja J).
 
 **Obliczenia:**
 - t_dyslokacja = t_C1 + t_C2
@@ -542,8 +541,7 @@ Losowanie: randomizacja blokowa, bloki po 4 (w każdym bloku każda sekwencja S1
 - [ ] **EKSPORT JSON z loggera eksperymentalnego:** tapnij REC (prawy górny róg) → Export JSON → zapisz plik `exp_[ID]_[scenariusz]_[data].json`
 - [ ] **STOP nagrywania:** w panelu eksportu kliknij „Stop Recording"
 - [ ] Arkusz czasów wypełniony dla obu sesji
-- [ ] Karta ocen wypełniona dla obu sesji
-- [ ] Kwestionariusz SUS + preferencje + dane demograficzne zebrane
+- [ ] Dwa kwestionariusze SUS (po sesji 1 i po sesji 2) + preferencje + dane demograficzne zebrane
 - [ ] Aplikacja zresetowana dla następnego uczestnika: na ekranie startowym `experiment.html` usuń zdarzenie tego uczestnika z listy zapisanych zdarzeń (lista ma być pusta)
 - [ ] Nowy komplet kart pacjentów przygotowany i potasowany
 
