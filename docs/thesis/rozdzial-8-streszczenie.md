@@ -13,7 +13,7 @@
 **Wyniki:** [Uzupełnić po przeprowadzeniu badania — krótkie podsumowanie kluczowych wyników liczbowych dla każdej hipotezy H1-H4 oraz najważniejsze ustalenia z ankiety.]
 
 [Przykładowy szkic:]
-Zastosowanie aplikacji TRIAGE MCI wiązało się z [krótszym / dłuższym / porównywalnym] całkowitym czasem realizacji zadań ([M_app] vs. [M_trad] s, p=[wartość]), [wyższą / porównywalną] trafnością klasyfikacji ([M_app]% vs. [M_trad]%, p=[wartość]) i [wyższą / porównywalną] poprawnością dokumentacji ([M_app]% vs. [M_trad]%, p=[wartość]) w porównaniu z metodą tradycyjną. Aplikacja uzyskała średni wynik [M_SUS] pkt w skali SUS, co odpowiada kategorii [dobrej / wysokiej] użyteczności. W ankiecie ogólnopolskiej [X]% respondentów wyraziło gotowość do korzystania z aplikacji do segregacji na realnym zdarzeniu, a głównymi barierami adopcji były [bariera 1] i [bariera 2].
+Zastosowanie aplikacji TRIAGE MCI wiązało się z [krótszym / dłuższym / porównywalnym] całkowitym czasem realizacji zadań ([M_app] vs. [M_trad] s, p=[wartość]), [wyższą / porównywalną] trafnością klasyfikacji ([M_app]% vs. [M_trad]%, p=[wartość]) i [wyższą / porównywalną] poprawnością dokumentacji ([M_app]% vs. [M_trad]%, p=[wartość]) w porównaniu z metodą tradycyjną. Aplikacja uzyskała średni wynik [M_SUS] pkt w skali SUS, co odpowiada kategorii [dobrej / wysokiej] użyteczności. W ankiecie internetowej [X]% respondentów wyraziło gotowość do korzystania z aplikacji do segregacji na realnym zdarzeniu, a głównymi barierami adopcji były [bariera 1] i [bariera 2].
 
 **Wnioski:** [Uzupełnić — 3-4 kluczowe wnioski.]
 

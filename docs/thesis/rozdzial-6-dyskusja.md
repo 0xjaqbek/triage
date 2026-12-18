@@ -55,11 +55,19 @@ Wynik SUS wynoszący [M_SUS] punktów plasuje aplikację TRIAGE MCI w kategorii 
 
 ### 6.2.1. Doświadczenie ze zdarzeniami masowymi
 
-Wyniki ankiety ogólnopolskiej ujawniają [niepokojący / zróżnicowany] obraz przygotowania polskich ratowników medycznych do działania w zdarzeniach masowych. Fakt, że [jedynie X]% respondentów miało doświadczenie z realnym zdarzeniem masowym, potwierdza obserwacje z literatury — zdarzenia masowe, choć spektakularne, są w praktyce ratowniczej stosunkowo rzadkie, co utrudnia budowanie kompetencji opartych na doświadczeniu [Koenig i Schultz, 2016]. Jednocześnie średnia samoocena przygotowania na poziomie [M]/5 wskazuje na [subiektywne poczucie niedostatecznego przygotowania / umiarkowaną pewność siebie w tym zakresie].
+Wyniki ankiety internetowej ujawniają [niepokojący / zróżnicowany] obraz przygotowania polskich ratowników medycznych do działania w zdarzeniach masowych. Fakt, że [jedynie X]% respondentów miało doświadczenie z realnym zdarzeniem masowym, potwierdza obserwacje z literatury — zdarzenia masowe, choć spektakularne, są w praktyce ratowniczej stosunkowo rzadkie, co utrudnia budowanie kompetencji opartych na doświadczeniu [Koenig i Schultz, 2016]. Jednocześnie średnia samoocena przygotowania na poziomie [M]/5 wskazuje na [subiektywne poczucie niedostatecznego przygotowania / umiarkowaną pewność siebie w tym zakresie].
 
 Te ustalenia wzmacniają argument za stosowaniem narzędzi cyfrowych: skoro doświadczenie z realnymi zdarzeniami masowymi jest z natury ograniczone, a szkolenia — choć wartościowe — nie zawsze prowadzą do trwałego utrwalenia algorytmu, narzędzie cyfrowe prowadzące użytkownika krok po kroku przez algorytm START może stanowić cenną „siatkę bezpieczeństwa" (*safety net*) kompensującą braki w doświadczeniu i pamięci proceduralnej.
 
-### 6.2.2. Gotowość do adopcji i bariery
+### 6.2.2. Procedura MZ v2.3 i dokumentacja papierowa w praktyce (H5)
+
+[X]% respondentów deklarowało dobrą znajomość Procedury MZ v2.3, a [Y]% wypełniało co najmniej jeden z dokumentów zał. nr 12–14, w tym [Z]% podczas realnego zdarzenia. [Komentarz: jeśli większość ratowników nigdy nie wypełniała tych dokumentów, papierowa metoda w eksperymencie była dla uczestników równie nowa jak aplikacja — ma to znaczenie dla interpretacji H1 i H3.]
+
+Według respondentów Tabelę Dyslokacji najczęściej prowadzi [osoba]. [Jeśli nie jest to KAM osobiście: w eksperymencie wszystkie zadania wykonywał jeden uczestnik w roli KAM, co upraszcza rzeczywisty podział pracy; wyniki eksperymentu należy więc odnosić do osoby prowadzącej dokumentację, a nie do KAM w ogóle.]
+
+Najczęściej wskazywane trudności z papierową dokumentacją to [trudność 1] i [trudność 2]. [Komentarz: czy są to trudności, które aplikacja rozwiązuje konstrukcyjnie (np. przepisywanie danych, niezgodność liczb między dokumentami), czy takie, na które nie ma wpływu (np. brak czasu, komunikacja z DM).] Wynik H5 [omówienie: czy doświadczenie z formularzami wiąże się z ich gorszą czy lepszą oceną].
+
+### 6.2.3. Gotowość do adopcji i bariery
 
 [X]% respondentów wyraziło gotowość do korzystania z aplikacji do segregacji na realnym zdarzeniu, co wskazuje na [pozytywny / umiarkowanie pozytywny / zróżnicowany] stosunek środowiska ratowniczego do cyfryzacji tego procesu.
 
@@ -67,7 +75,7 @@ Analiza barier ujawnia interesujące rozbieżności między obawami respondentó
 
 Bariera „brak oficjalnego zatwierdzenia / rekomendacji" wskazuje na kluczową rolę autorytetu instytucjonalnego w procesie wdrażania innowacji w ratownictwie medycznym. Ratownicy medyczni pracują w systemie silnie zhierarchizowanym i zregulowanym, w którym odejście od ustalonych procedur — nawet w celu ich usprawnienia — wymaga sankcji formalnej. Ten wynik ma istotne implikacje praktyczne: nawet doskonałe technologicznie narzędzie cyfrowe może nie zyskać akceptacji bez rekomendacji Konsultanta Krajowego w dziedzinie medycyny ratunkowej lub innego autorytetu instytucjonalnego.
 
-### 6.2.3. Profil respondenta otwartego na cyfryzację
+### 6.2.4. Profil respondenta otwartego na cyfryzację (H6)
 
 [Na podstawie danych — omówienie czynników predykcyjnych pozytywnego stosunku do cyfryzacji, np.:]
 
@@ -75,7 +83,7 @@ Zidentyfikowane zależności między gotowością do adopcji a zmiennymi demogra
 
 ## 6.3. Integracja wyników obu części badania
 
-Zestawienie wyników eksperymentu crossover z wynikami ankiety ogólnopolskiej pozwala na sformułowanie zintegrowanej oceny potencjału cyfryzacji segregacji medycznej w Polsce.
+Zestawienie wyników eksperymentu crossover z wynikami ankiety internetowej pozwala na sformułowanie zintegrowanej oceny potencjału cyfryzacji segregacji medycznej w Polsce.
 
 Z jednej strony, dane eksperymentalne [wskazują na mierzalne korzyści / sugerują potencjalne korzyści] w zakresie [czasu, trafności, poprawności dokumentacji] — są to obiektywne wskaźniki efektywności, trudne do zakwestionowania. Z drugiej strony, dane ankietowe ujawniają, że nawet przy istniejących korzyściach technicznych, wdrożenie wymaga przezwyciężenia barier organizacyjnych, kulturowych i percepcyjnych.
 

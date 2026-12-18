@@ -68,7 +68,7 @@ Badanie zaprojektowano jako dwuczęściowe, z komplementarnymi źródłami danyc
 **Część I — Eksperyment symulacyjny** (dane pierwotne, badanie dynamiczne)
 Badanie eksperymentalne z zastosowaniem schematu crossover (krzyżowego), w którym każdy uczestnik pełnił rolę zarówno grupy eksperymentalnej, jak i kontrolnej. Schemat ten pozwolił na eliminację zmienności międzyosobniczej i uzyskanie istotnych statystycznie wyników przy relatywnie niewielkiej próbie.
 
-**Część II — Ankieta ogólnopolska** (dane pierwotne, badanie przekrojowe)
+**Część II — Ankieta internetowa** (dane pierwotne, badanie przekrojowe)
 Anonimowa ankieta internetowa skierowana do ratowników medycznych w Polsce, mająca na celu zbadanie postaw, doświadczeń i barier związanych z cyfryzacją segregacji medycznej.
 
 Poniższy schemat ilustruje ogólną strukturę badania:
@@ -83,11 +83,11 @@ BADANIE
 │   ├── Pomiar: czas (fazy + t_suma), trafność, poprawność i kompletność dokumentacji
 │   └── Kwestionariusz SUS + preferencje
 │
-└── Część II: Ankieta ogólnopolska (cel: n=100-200+)
-    ├── Doświadczenie z MCI
-    ├── Znajomość algorytmu START
+└── Część II: Ankieta internetowa (cel: n=100-200+)
+    ├── Doświadczenie z MCI i szkolenia
     ├── Stosunek do narzędzi cyfrowych
-    └── Gotowość do adopcji i bariery
+    ├── Bariery i czynniki adopcji
+    └── Procedura MZ v2.3 i dokumentacja papierowa (zał. 12–14)
 ```
 
 ## 3.4. Część I — Eksperyment symulacyjny
@@ -327,13 +327,17 @@ Przyjęto umiarkowany poziom wierności (*moderate fidelity*): DM uczestniczył 
 **Standaryzacja roli DM:**
 Wszystkie wypowiedzi DM były skryptowane — prowadzący odczytywał standaryzowane komunikaty z protokołu eksperymentu. Dla pytań uczestników spoza skryptu opracowano bibliotekę standaryzowanych odpowiedzi. DM nigdy nie udzielał wskazówek dotyczących klasyfikacji segregacyjnej ani dyslokacji — jedynie przekazywał informacje i potwierdzał odbiór raportów. Identyczność komunikatów DM we wszystkich sesjach (niezależnie od metody i scenariusza) zapewniała, że rola DM stanowiła kontrolowaną stałą, a nie zmienną.
 
-## 3.5. Część II — Ankieta ogólnopolska
+## 3.5. Część II — Ankieta internetowa
 
 ### 3.5.1. Cel i charakter ankiety
 
 Ankieta stanowiła komplementarne źródło danych, rozszerzające zakres badania poza grupę eksperymentalną. O ile eksperyment crossover dostarczał obiektywnych danych pomiarowych na temat efektywności aplikacji, ankieta miała na celu zbadanie szerszego kontekstu: postaw, doświadczeń i barier związanych z cyfryzacją segregacji medycznej wśród polskich ratowników.
 
 Ankieta miała charakter badania przekrojowego (*cross-sectional*) — dane zbierano jednorazowo, uzyskując migawkowy obraz badanego zjawiska w określonym punkcie czasowym.
+
+Ankieta łączy się z eksperymentem przez sekcję E, poświęconą Procedurze MZ v2.3 i papierowym dokumentom zdarzenia (zał. nr 12–14). Eksperyment sprawdza, czy aplikacja zmienia czas i poprawność tej dokumentacji w warunkach kontrolowanych, a ankieta pokazuje, jak te same dokumenty wyglądają w praktyce: kto je prowadzi, czy ratownicy je znają i co sprawia im trudność. Dla ankiety sformułowano a priori dwie hipotezy (H5 i H6, podrozdział 1.3), a pozostałe analizy mają charakter opisowy i eksploracyjny.
+
+Ankietę rozpowszechniano przez internet, z wykorzystaniem doboru celowego i metody kuli śnieżnej (podrozdział 3.5.2). Próba nie jest reprezentatywna dla populacji ratowników medycznych w Polsce, dlatego wyniki opisują badaną grupę respondentów i nie są uogólniane na całą populację.
 
 ### 3.5.2. Populacja i próba
 
@@ -345,7 +349,7 @@ Ankieta miała charakter badania przekrojowego (*cross-sectional*) — dane zbie
 - kontakty zawodowe autora w środowisku ratowniczym;
 - prośby o dalsze udostępnianie (efekt kuli śnieżnej).
 
-**Planowana wielkość próby:** Minimum 100 respondentów, cel optymalny 200+. Wielkość próby ustalono na podstawie analizy mocy testu: przy zakładanym średnim rozmiarze efektu (d=0,5), poziomie istotności α=0,05 i mocy testu 0,80, minimalna wielkość próby dla testu chi-kwadrat z dwiema zmiennymi dychotomicznymi wynosi n≈88 [Cohen, 1992].
+**Planowana wielkość próby:** Minimum 100 respondentów, cel optymalny 200+. Wielkość próby ustalono na podstawie analizy mocy testu [Cohen, 1992; Faul i in., 2007]. Dla testu chi-kwadrat w tabeli 2×2, przy średnim rozmiarze efektu w=0,3, α=0,05 i mocy 0,80, potrzeba n≈88. Dla H5 (test U Manna-Whitneya, średni efekt d=0,5, α=0,05, moc 0,80) potrzeba ok. 67 osób w każdej z porównywanych grup, czyli przy nierównych grupach łącznie zwykle 150–200 respondentów. [UWAGA: potwierdzić w G*Power po pilotażu, gdy znany będzie odsetek osób, które wypełniały formularze.]
 
 **Kryteria włączenia:**
 - posiadanie kwalifikacji ratownika medycznego (dyplom licencjata lub magistra ratownictwa medycznego) LUB status studenta ratownictwa medycznego (co najmniej II rok studiów);
@@ -371,16 +375,15 @@ Ankieta została opracowana przez autora na potrzeby niniejszego badania. Kwesti
 11. Czy uczestniczył/a Pan/Pani w ćwiczeniach/symulacjach zdarzenia masowego? (Tak — ile razy? / Nie)
 12. Jak ocenia Pan/Pani swoje przygotowanie do działania w zdarzeniu masowym? (skala Likerta 1-5: 1 — zdecydowanie nieprzygotowany, 5 — w pełni przygotowany)
 
-**Sekcja C: Stosunek do narzędzi cyfrowych (6 pytań)**
+**Sekcja C: Stosunek do narzędzi cyfrowych (5 pytań)**
 13. Czy korzysta Pan/Pani z aplikacji medycznych w pracy zawodowej? (Tak — regularnie / Tak — sporadycznie / Nie)
-14. Jeśli tak, z jakich? (pytanie otwarte)
-15. Czy słyszał/a Pan/Pani o aplikacjach mobilnych do segregacji medycznej w zdarzeniach masowych? (Tak / Nie)
-16. Jak ocenia Pan/Pani przydatność aplikacji mobilnej wspierającej segregację START w zdarzeniu masowym? (skala Likerta 1-5: 1 — zdecydowanie nieprzydatna, 5 — zdecydowanie przydatna)
-17. Czy chciałby/chciałaby Pan/Pani korzystać z takiej aplikacji na realnym zdarzeniu? (Zdecydowanie tak / Raczej tak / Trudno powiedzieć / Raczej nie / Zdecydowanie nie)
-18. Jakie wymagania powinna spełniać taka aplikacja, aby była przydatna w praktyce? (pytanie otwarte)
+14. Czy słyszał/a Pan/Pani o aplikacjach mobilnych do segregacji medycznej w zdarzeniach masowych? (Tak / Nie)
+15. Jak ocenia Pan/Pani przydatność aplikacji mobilnej wspierającej segregację START w zdarzeniu masowym? (skala Likerta 1-5: 1 — zdecydowanie nieprzydatna, 5 — zdecydowanie przydatna)
+16. Czy chciałby/chciałaby Pan/Pani korzystać z takiej aplikacji na realnym zdarzeniu? (Zdecydowanie tak / Raczej tak / Trudno powiedzieć / Raczej nie / Zdecydowanie nie)
+17. Jakie wymagania powinna spełniać taka aplikacja, aby była przydatna w praktyce? (pytanie otwarte)
 
-**Sekcja D: Bariery i obawy (4 pytania)**
-19. Jakie dostrzega Pan/Pani przeszkody w stosowaniu aplikacji mobilnych podczas zdarzeń masowych? (wielokrotny wybór + „inne"):
+**Sekcja D: Bariery i obawy (3 pytania)**
+18. Jakie dostrzega Pan/Pani przeszkody w stosowaniu aplikacji mobilnych podczas zdarzeń masowych? (wielokrotny wybór):
     - Ryzyko awarii/rozładowania telefonu
     - Trudności z obsługą w rękawiczkach
     - Brak czasu na obsługę aplikacji
@@ -388,31 +391,41 @@ Ankieta została opracowana przez autora na potrzeby niniejszego badania. Kwesti
     - Brak zaufania do technologii w sytuacjach krytycznych
     - Brak oficjalnego zatwierdzenia/rekomendacji
     - Przyzwyczajenie do metod tradycyjnych
+    - Obawy dotyczące ochrony danych pacjentów
+    - Brak szkoleń z obsługi takich narzędzi
     - Inne (jakie?)
-20. Które z powyższych barier uważa Pan/Pani za najpoważniejszą? (jedna odpowiedź)
-21. Co mogłoby przekonać Pana/Panią do stosowania takiej aplikacji? (wielokrotny wybór):
-    - Oficjalna rekomendacja KGP/Konsultanta Krajowego
+19. Które z powyższych barier uważa Pan/Pani za najpoważniejszą? (jedna odpowiedź)
+20. Co mogłoby przekonać Pana/Panią do stosowania takiej aplikacji? (wielokrotny wybór):
+    - Oficjalna rekomendacja Konsultanta Krajowego lub KG PSP
     - Szkolenie z obsługi aplikacji
     - Możliwość pracy offline
     - Pozytywne wyniki badań naukowych
     - Rekomendacja kolegów z zespołu
-    - Inne (jakie?)
-22. Czy uważa Pan/Pani, że cyfrowe narzędzia wspomagające segregację staną się standardem w ciągu najbliższych 5-10 lat? (Zdecydowanie tak / Raczej tak / Trudno powiedzieć / Raczej nie / Zdecydowanie nie)
-
-**Sekcja E: Znajomość Procedury MZ v2.3 i narzędzi dokumentacyjnych (5 pytań)**
-23. Czy zna Pan/Pani aktualną *Procedurę postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych* (MZ v2.3, 2024)? (Tak, znam dobrze / Tak, słyszałem/am o niej / Nie znam)
-24. Czy ćwiczył/a Pan/Pani wypełnianie Tabeli Dyslokacji Poszkodowanych [zał. nr 12] z Procedury MZ? (Tak — na szkoleniu / Tak — na realnym zdarzeniu / Nie)
-25. Jak ocenia Pan/Pani praktyczność papierowej Tabeli Dyslokacji Poszkodowanych w warunkach zdarzenia masowego? (skala Likerta 1-5: 1 — zdecydowanie niepraktyczna, 5 — w pełni praktyczna)
-26. Czy uważa Pan/Pani, że cyfrowa wersja Tabeli Dyslokacji Poszkodowanych i Raportu GDM byłaby praktyczna w warunkach zdarzenia? (Zdecydowanie tak / Raczej tak / Trudno powiedzieć / Raczej nie / Zdecydowanie nie)
-27. Jakie elementy Procedury MZ v2.3 najtrudniej realizować w warunkach zdarzenia masowego? (wielokrotny wybór):
-    - Wypełnianie Tabeli Dyslokacji Poszkodowanych
-    - Prowadzenie Tabeli Szpitali
-    - Sporządzenie Raportu GDM
-    - Komunikacja KAM–DM-W
-    - Koordynacja dyslokacji z wieloma szpitalami
+    - Przetestowanie aplikacji na ćwiczeniach
+    - Certyfikacja jako wyrób medyczny
+    - Nic — nie chcę korzystać z takich narzędzi
     - Inne (jakie?)
 
-Łączna liczba pytań: 27. Szacowany czas wypełniania: 10-15 minut.
+**Sekcja E: Procedura MZ v2.3 i dokumentacja papierowa (6 pytań)**
+21. Czy zna Pan/Pani aktualną *Procedurę postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych* (MZ v2.3, 2024)? (Tak, znam ją dobrze / Słyszałem/am o niej, ale nie znam szczegółów / Nie znam)
+22. Czy wypełniał/a Pan/Pani Tabelę Dyslokacji Poszkodowanych (zał. nr 12), Tabelę Szpitali (zał. nr 13) i Raport z przebiegu zdarzenia (zał. nr 14)? (siatka: dla każdego dokumentu — Tak, podczas realnego zdarzenia / Tak, tylko na szkoleniu lub ćwiczeniach / Nie, nigdy)
+23. Kto w Pana/Pani rejonie operacyjnym najczęściej prowadzi Tabelę Dyslokacji Poszkodowanych podczas zdarzenia masowego lub ćwiczeń? (KAM osobiście / członek zespołu wyznaczony przez KAM / Dyspozytor Medyczny / inna osoba / nie wiem)
+24. Jak ocenia Pan/Pani praktyczność papierowych dokumentów z Procedury MZ (zał. nr 12–14) w warunkach zdarzenia masowego? (skala Likerta 1-5: 1 — zdecydowanie niepraktyczne, 5 — w pełni praktyczne)
+25. Co sprawia lub mogłoby sprawiać największą trudność przy prowadzeniu papierowej dokumentacji zdarzenia masowego? (wielokrotny wybór):
+    - Brak czasu na wypełnianie formularzy w trakcie akcji
+    - Przepisywanie tych samych danych do kilku dokumentów
+    - Niezgodność liczby poszkodowanych między dokumentami
+    - Nieczytelne lub niekompletne zapisy
+    - Brak formularzy na miejscu zdarzenia
+    - Warunki atmosferyczne (deszcz, wiatr, ciemność)
+    - Uzgadnianie danych z Dyspozytorem Medycznym
+    - Śledzenie wolnych miejsc w wielu szpitalach
+    - Inne (jakie?)
+26. Jak ocenia Pan/Pani przydatność aplikacji, która z danych zebranych podczas segregacji i dyslokacji automatycznie tworzy zał. nr 12–14? (skala Likerta 1-5: 1 — zdecydowanie nieprzydatna, 5 — zdecydowanie przydatna)
+
+Pytanie 23 dostarcza także informacji kontekstowej dla eksperymentu: pokazuje, czy w praktyce dokumentację prowadzi KAM osobiście, czy inna osoba (por. ograniczenia w podrozdziale 3.9).
+
+Łączna liczba pytań: 26. Szacowany czas wypełniania: 10-12 minut.
 
 ### 3.5.4. Pilotaż ankiety
 
@@ -538,6 +551,12 @@ Dla danych ankietowych zastosowano:
 - **Test U Manna-Whitneya** — dla porównania zmiennych porządkowych (skala Likerta) między dwiema grupami;
 - **Test Kruskala-Wallisa** — dla porównania zmiennych porządkowych między trzema lub więcej grupami;
 - **Korelacja Spearmana** — dla oceny związku między zmiennymi porządkowymi.
+
+Hipotezy ankietowe weryfikowano następująco:
+- **H5:** test U Manna-Whitneya — porównanie oceny praktyczności papierowych dokumentów (pytanie 24) między respondentami, którzy wypełniali co najmniej jeden z dokumentów zał. nr 12–14 (pytanie 22), a pozostałymi; wielkość efektu jako r = Z/√N.
+- **H6:** test Kruskala-Wallisa — porównanie gotowości do użycia aplikacji (pytanie 16) między trzema grupami korzystania z aplikacji medycznych (pytanie 13), z porównaniami post hoc testem Dunna z poprawką Holma; uzupełniająco korelacja Spearmana.
+
+Pozostałe zależności w danych ankietowych (np. z wiekiem, stażem i miejscem pracy) traktowano jako eksploracyjne i raportowano z poprawką Holma na liczbę porównań.
 
 ### 3.7.6. Poziom istotności
 

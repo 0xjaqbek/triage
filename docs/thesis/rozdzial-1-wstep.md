@@ -48,6 +48,16 @@ Uzasadnienie: Aplikacja zapisuje każdą decyzję KAM (kategoria, zespół, szpi
 
 Uzasadnienie: Aplikacja została zaprojektowana z myślą o minimalizmie interfejsu, intuicyjnej nawigacji i szybkości obsługi. Technologia PWA eliminuje barierę instalacji i konfiguracji. Praca offline zapewnia niezawodność w warunkach polowych.
 
+**H5:** Ocena praktyczności papierowych dokumentów z Procedury MZ v2.3 (zał. nr 12–14) różni się istotnie między respondentami, którzy wypełniali co najmniej jeden z tych dokumentów (na realnym zdarzeniu lub na ćwiczeniach), a respondentami, którzy ich nie wypełniali.
+
+Uzasadnienie: Ocena osób, które pracowały z formularzami, opiera się na doświadczeniu, a ocena pozostałych na wyobrażeniu. Kierunek różnicy nie jest oczywisty: praktyka może ujawniać trudności, ale może też budować wprawę. Dlatego hipotezę sformułowano jako niekierunkową.
+
+**H6:** Gotowość do użycia aplikacji do segregacji na realnym zdarzeniu jest istotnie wyższa wśród respondentów regularnie korzystających z aplikacji medycznych niż wśród korzystających sporadycznie lub niekorzystających.
+
+Uzasadnienie: Zgodnie z teorią dyfuzji innowacji wcześniejsze doświadczenie z podobną technologią obniża postrzeganą złożoność nowego narzędzia i zwiększa skłonność do jego przyjęcia [Rogers, 2003].
+
+Hipotezy H1–H4 dotyczą eksperymentu symulacyjnego, a H5 i H6 ankiety.
+
 ## 1.4. Uzasadnienie wyboru tematu
 
 Wybór tematu niniejszej pracy podyktowany był zarówno przesłankami naukowymi, jak i praktycznymi.
@@ -83,7 +93,7 @@ Niniejsza praca ma charakter badawczy i składa się z ośmiu rozdziałów.
 
 **Rozdział 4 (Wyniki — eksperyment crossover)** prezentuje wyniki badania eksperymentalnego: porównanie czasu realizacji zadań KAM, trafności klasyfikacji, poprawności i kompletności dokumentacji oraz oceny użyteczności (SUS) między metodą cyfrową a tradycyjną. Zawiera analizę statystyczną z weryfikacją hipotez H1-H4.
 
-**Rozdział 5 (Wyniki — ankieta ogólnopolska)** prezentuje wyniki ankiety skierowanej do polskich ratowników medycznych: doświadczenie ze zdarzeniami masowymi, stosunek do narzędzi cyfrowych, gotowość do adopcji i zidentyfikowane bariery wdrożeniowe.
+**Rozdział 5 (Wyniki — ankieta internetowa)** prezentuje wyniki ankiety skierowanej do polskich ratowników medycznych: doświadczenie ze zdarzeniami masowymi, stosunek do narzędzi cyfrowych, gotowość do adopcji i zidentyfikowane bariery wdrożeniowe.
 
 **Rozdział 6 (Dyskusja)** interpretuje uzyskane wyniki w kontekście istniejącej literatury, omawia implikacje praktyczne dla polskiego ratownictwa medycznego, analizuje ograniczenia badania oraz proponuje kierunki przyszłych badań.
 

@@ -1,4 +1,4 @@
-# Rozdział 5. Wyniki — ankieta ogólnopolska
+# Rozdział 5. Wyniki — ankieta internetowa
 
 ## 5.1. Charakterystyka respondentów
 
@@ -117,7 +117,7 @@ Korelacja między samooceną przygotowania a stażem pracy (korelacja Spearmana)
 | Tak — sporadycznie | [_] | [_] |
 | Nie | [_] | [_] |
 
-Łącznie [X]% respondentów korzystało z aplikacji medycznych (regularnie lub sporadycznie). Najczęściej wymieniane aplikacje to: [na podstawie odpowiedzi otwartych, np. kalkulatory dawek leków, aplikacje do EKG, przewodniki kliniczne].
+Łącznie [X]% respondentów korzystało z aplikacji medycznych (regularnie lub sporadycznie).
 
 ### 5.3.2. Świadomość istnienia aplikacji do segregacji medycznej
 
@@ -160,7 +160,7 @@ Gotowość do adopcji [różniła się / nie różniła się] istotnie w zależn
 
 ### 5.3.5. Wymagania wobec aplikacji do segregacji
 
-Na podstawie odpowiedzi na pytanie otwarte (pytanie 18) zidentyfikowano następujące najczęściej wymieniane wymagania:
+Na podstawie odpowiedzi na pytanie otwarte (pytanie 17) zidentyfikowano następujące najczęściej wymieniane wymagania:
 
 **Tabela 5.9.** Wymagania wobec aplikacji do segregacji (analiza treści odpowiedzi otwartych, n=[n_odpowiedzi])
 
@@ -228,27 +228,100 @@ Zapytani o jedną najpoważniejszą barierę, respondenci wskazali:
 
 Najczęściej wymienianym czynnikiem sprzyjającym adopcji było [czynnik] ([X]%). Wynik ten wskazuje na [komentarz — np. kluczową rolę autorytetu instytucjonalnego w procesie wdrażania nowych technologii w ratownictwie medycznym].
 
-### 5.4.4. Prognoza przyszłości cyfryzacji segregacji
+## 5.5. Procedura MZ v2.3 i dokumentacja papierowa (sekcja E)
 
-**Tabela 5.13.** Czy cyfrowe narzędzia wspomagające segregację staną się standardem w ciągu 5-10 lat?
+### 5.5.1. Znajomość Procedury MZ v2.3
+
+**Tabela 5.13.** Znajomość Procedury MZ v2.3 (pytanie 21)
 
 | Odpowiedź | n | % |
 |-----------|---|---|
-| Zdecydowanie tak | [_] | [_] |
-| Raczej tak | [_] | [_] |
-| Trudno powiedzieć | [_] | [_] |
-| Raczej nie | [_] | [_] |
-| Zdecydowanie nie | [_] | [_] |
+| Tak, znam ją dobrze | [_] | [_] |
+| Słyszałem/am o niej, ale nie znam szczegółów | [_] | [_] |
+| Nie znam | [_] | [_] |
 
-Łącznie [X]% respondentów oceniło, że narzędzia cyfrowe staną się standardem w segregacji (odpowiedzi „zdecydowanie tak" i „raczej tak"). Odsetek ten [różnił się / nie różnił się] istotnie między grupami wiekowymi (test Kruskala-Wallisa: H=[wartość], p=[wartość]).
+### 5.5.2. Doświadczenie z dokumentami zał. nr 12–14
 
-## 5.5. Analiza zależności między zmiennymi
+**Tabela 5.14.** Wypełnianie dokumentów z Procedury MZ (pytanie 22)
 
-### 5.5.1. Stosunek do cyfryzacji a zmienne demograficzno-zawodowe
+| Dokument | Realne zdarzenie n (%) | Tylko szkolenie/ćwiczenia n (%) | Nigdy n (%) |
+|----------|------------------------|---------------------------------|-------------|
+| Tabela Dyslokacji Poszkodowanych (zał. 12) | [_] | [_] | [_] |
+| Tabela Szpitali (zał. 13) | [_] | [_] | [_] |
+| Raport z przebiegu zdarzenia (zał. 14) | [_] | [_] | [_] |
 
-W celu identyfikacji czynników wpływających na stosunek do cyfrowych narzędzi segregacji przeprowadzono analizę zależności między gotowością do adopcji (pytanie 17) a zmiennymi demograficzno-zawodowymi.
+Co najmniej jeden z dokumentów wypełniało [X]% respondentów ([n] osób).
 
-**Tabela 5.14.** Zależności między gotowością do adopcji a zmiennymi demograficzno-zawodowymi
+### 5.5.3. Kto prowadzi Tabelę Dyslokacji
+
+**Tabela 5.15.** Osoba prowadząca Tabelę Dyslokacji Poszkodowanych w rejonie respondenta (pytanie 23)
+
+| Odpowiedź | n | % |
+|-----------|---|---|
+| KAM osobiście | [_] | [_] |
+| Członek zespołu wyznaczony przez KAM | [_] | [_] |
+| Dyspozytor Medyczny | [_] | [_] |
+| Inna osoba | [_] | [_] |
+| Nie wiem | [_] | [_] |
+
+[Komentarz: czy w praktyce dokumentację prowadzi KAM, tak jak w eksperymencie, czy inna osoba — znaczenie dla interpretacji wyników eksperymentu, por. rozdział 6.]
+
+### 5.5.4. Praktyczność papierowych dokumentów i trudności
+
+**Tabela 5.16.** Ocena praktyczności papierowych dokumentów zał. nr 12–14 (pytanie 24, skala 1-5)
+
+| Ocena | n | % |
+|-------|---|---|
+| 1 — Zdecydowanie niepraktyczne | [_] | [_] |
+| 2 — Raczej niepraktyczne | [_] | [_] |
+| 3 — Trudno powiedzieć | [_] | [_] |
+| 4 — Raczej praktyczne | [_] | [_] |
+| 5 — W pełni praktyczne | [_] | [_] |
+| **M (SD); Me** | [_] | |
+
+**Tabela 5.17.** Trudności w prowadzeniu papierowej dokumentacji (pytanie 25, wielokrotny wybór)
+
+| Trudność | n | % respondentów |
+|----------|---|----------------|
+| Brak czasu na wypełnianie formularzy | [_] | [_] |
+| Przepisywanie tych samych danych do kilku dokumentów | [_] | [_] |
+| Niezgodność liczby poszkodowanych między dokumentami | [_] | [_] |
+| Nieczytelne lub niekompletne zapisy | [_] | [_] |
+| Brak formularzy na miejscu zdarzenia | [_] | [_] |
+| Warunki atmosferyczne | [_] | [_] |
+| Uzgadnianie danych z Dyspozytorem Medycznym | [_] | [_] |
+| Śledzenie wolnych miejsc w wielu szpitalach | [_] | [_] |
+| Inne | [_] | [_] |
+
+**Tabela 5.18.** Ocena przydatności automatycznego tworzenia zał. nr 12–14 (pytanie 26, skala 1-5): M=[_], SD=[_], Me=[_].
+
+### 5.5.5. Weryfikacja hipotezy H5
+
+Ocena praktyczności papierowych dokumentów (pytanie 24) u respondentów, którzy wypełniali co najmniej jeden z dokumentów zał. nr 12–14 (n=[_], Me=[_]), [różniła się / nie różniła się] istotnie od oceny pozostałych respondentów (n=[_], Me=[_]): U=[_], Z=[_], p=[_], r=[_].
+
+**Interpretacja:** Hipoteza H5 [została potwierdzona / nie została potwierdzona]. [Kierunek różnicy i komentarz.]
+
+## 5.6. Analiza zależności między zmiennymi
+
+### 5.6.1. Weryfikacja hipotezy H6
+
+**Tabela 5.19.** Gotowość do użycia aplikacji (pytanie 16) według korzystania z aplikacji medycznych (pytanie 13)
+
+| Korzystanie z aplikacji medycznych | n | Me (IQR) |
+|------------------------------------|---|----------|
+| Regularnie | [_] | [_] |
+| Sporadycznie | [_] | [_] |
+| Nie korzysta | [_] | [_] |
+
+Test Kruskala-Wallisa: H=[_], p=[_]; porównania post hoc (test Dunna z poprawką Holma): [_]. Korelacja Spearmana: r_s=[_], p=[_].
+
+**Interpretacja:** Hipoteza H6 [została potwierdzona / nie została potwierdzona].
+
+### 5.6.2. Stosunek do cyfryzacji a zmienne demograficzno-zawodowe (analiza eksploracyjna)
+
+W celu identyfikacji czynników wpływających na stosunek do cyfrowych narzędzi segregacji przeprowadzono analizę zależności między gotowością do adopcji (pytanie 16) a zmiennymi demograficzno-zawodowymi.
+
+**Tabela 5.20.** Zależności między gotowością do adopcji a zmiennymi demograficzno-zawodowymi
 
 | Zmienna | Test | Statystyka | p | Interpretacja |
 |---------|------|------------|---|---------------|
@@ -256,21 +329,20 @@ W celu identyfikacji czynników wpływających na stosunek do cyfrowych narzędz
 | Staż pracy | Kruskal-Wallis | H=[_] | [_] | [_] |
 | Miejsce pracy | Kruskal-Wallis | H=[_] | [_] | [_] |
 | Wielkość miejscowości | Kruskal-Wallis | H=[_] | [_] | [_] |
-| Korzystanie z aplikacji med. | Mann-Whitney | U=[_] | [_] | [_] |
 | Samoocena przygotowania | Spearman | r_s=[_] | [_] | [_] |
 | Doświadczenie z realnym MCI | Mann-Whitney | U=[_] | [_] | [_] |
 
 [Akapit podsumowujący najważniejsze zidentyfikowane zależności — np.: Istotnym predyktorem pozytywnego stosunku do cyfryzacji okazało się wcześniejsze korzystanie z aplikacji medycznych (p=[wartość]) oraz... ]
 
-### 5.5.2. Profil respondenta otwartego na cyfryzację vs. sceptycznego
+### 5.6.3. Profil respondenta otwartego na cyfryzację vs. sceptycznego
 
 Na podstawie przeprowadzonych analiz można zarysować profil respondenta pozytywnie nastawionego do cyfryzacji segregacji medycznej:
 
 [Na podstawie danych — np.: Respondent otwarty na cyfryzację to najczęściej osoba w wieku [X]-[Y] lat, ze stażem pracy [X]-[Y] lat, pracująca w zespole typu [X], regularnie korzystająca z aplikacji medycznych w pracy zawodowej. Respondent sceptyczny to najczęściej...]
 
-## 5.6. Podsumowanie wyników ankiety
+## 5.7. Podsumowanie wyników ankiety
 
-Przeprowadzona ankieta ogólnopolska (n=[N_final]) pozwoliła na uzyskanie następujących ustaleń:
+Przeprowadzona ankieta internetowa (n=[N_final]) pozwoliła na uzyskanie następujących ustaleń:
 
 1. **Doświadczenie ze zdarzeniami masowymi:** [X]% respondentów uczestniczyło w szkoleniu z zakresu segregacji START, natomiast [Y]% miało doświadczenie z realnym zdarzeniem masowym. Średnia samoocena przygotowania do działania w zdarzeniu masowym wyniosła [M]/5.
 
@@ -280,6 +352,8 @@ Przeprowadzona ankieta ogólnopolska (n=[N_final]) pozwoliła na uzyskanie nast�
 
 4. **Czynniki sprzyjające adopcji:** Najsilniejszymi czynnikami były [czynnik 1] ([X]%) i [czynnik 2] ([Y]%).
 
-5. **Prognoza:** [X]% respondentów oceniło, że narzędzia cyfrowe staną się standardem w segregacji medycznej w ciągu najbliższych 5-10 lat.
+5. **Procedura MZ i dokumentacja papierowa:** [X]% respondentów zna Procedurę MZ v2.3 dobrze, a [Y]% wypełniało co najmniej jeden z dokumentów zał. nr 12–14. Tabelę Dyslokacji najczęściej prowadzi [osoba]. Hipoteza H5 [została / nie została] potwierdzona.
+
+6. **Hipoteza H6:** gotowość do użycia aplikacji [była / nie była] istotnie wyższa u osób regularnie korzystających z aplikacji medycznych.
 
 Szczegółowa dyskusja wyników ankiety w kontekście istniejącej literatury została przedstawiona w rozdziale 6.

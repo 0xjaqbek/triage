@@ -1,4 +1,4 @@
-# Ankieta ogólnopolska — pełna treść do Google Forms
+# Ankieta internetowa wśród ratowników medycznych w Polsce — pełna treść do Google Forms
 
 ---
 
@@ -14,7 +14,7 @@ Zapraszam do udziału w badaniu ankietowym realizowanym w ramach pracy magisters
 
 Ankieta jest w pełni **anonimowa** — nie zbiera adresów e-mail, imion, nazwisk ani żadnych danych umożliwiających identyfikację respondenta. Zebrane dane będą wykorzystane wyłącznie w celach naukowych i zaprezentowane w formie zbiorczej.
 
-Wypełnienie ankiety zajmuje około **8-12 minut**.
+Wypełnienie ankiety zajmuje około **10-12 minut**.
 
 Udział w badaniu jest dobrowolny. Rozpoczęcie wypełniania ankiety jest równoznaczne z wyrażeniem zgody na udział w badaniu i przetwarzanie danych w celach naukowych. Możesz zrezygnować w dowolnym momencie, zamykając formularz — Twoje odpowiedzi nie zostaną zapisane.
 
@@ -211,15 +211,6 @@ Typ: jednokrotny wybór (obowiązkowe)
 ---
 
 ### Pytanie 14
-**Jeśli korzysta Pan/Pani z aplikacji medycznych, proszę podać nazwy najczęściej używanych (maksymalnie 3).**
-
-Typ: odpowiedź tekstowa — krótka (nieobowiązkowe)
-
-*Przykłady: Medycyna Ratunkowa, Kalkulator Medyczny, Empendium, WGKM, inne*
-
----
-
-### Pytanie 15
 **Czy słyszał/a Pan/Pani o aplikacjach mobilnych przeznaczonych do wspomagania segregacji medycznej (triage) w zdarzeniach masowych?**
 
 Typ: jednokrotny wybór (obowiązkowe)
@@ -229,7 +220,7 @@ Typ: jednokrotny wybór (obowiązkowe)
 
 ---
 
-### Pytanie 16
+### Pytanie 15
 **Jak ocenia Pan/Pani potencjalną przydatność aplikacji mobilnej, która prowadziłaby ratownika krok po kroku przez algorytm START i automatycznie generowała raport ze zdarzenia?**
 
 Typ: skala liniowa 1-5 (obowiązkowe)
@@ -242,7 +233,7 @@ Typ: skala liniowa 1-5 (obowiązkowe)
 
 ---
 
-### Pytanie 17
+### Pytanie 16
 **Czy chciałby/chciałaby Pan/Pani korzystać z takiej aplikacji podczas realnego zdarzenia masowego?**
 
 Typ: jednokrotny wybór (obowiązkowe)
@@ -255,7 +246,7 @@ Typ: jednokrotny wybór (obowiązkowe)
 
 ---
 
-### Pytanie 18
+### Pytanie 17
 **Jakie wymagania powinna spełniać aplikacja do segregacji medycznej, aby była przydatna w Pana/Pani praktyce zawodowej?**
 
 Typ: odpowiedź tekstowa — długa (nieobowiązkowe)
@@ -270,7 +261,7 @@ Typ: odpowiedź tekstowa — długa (nieobowiązkowe)
 
 ---
 
-### Pytanie 19
+### Pytanie 18
 **Jakie przeszkody dostrzega Pan/Pani w stosowaniu aplikacji mobilnych podczas zdarzeń masowych?**
 
 Typ: wielokrotny wybór (obowiązkowe, minimum 1 odpowiedź)
@@ -288,7 +279,7 @@ Typ: wielokrotny wybór (obowiązkowe, minimum 1 odpowiedź)
 
 ---
 
-### Pytanie 20
+### Pytanie 19
 **Która z powyższych przeszkód jest Pana/Pani zdaniem NAJPOWAŻNIEJSZA?**
 
 Typ: jednokrotny wybór (obowiązkowe)
@@ -306,7 +297,7 @@ Typ: jednokrotny wybór (obowiązkowe)
 
 ---
 
-### Pytanie 21
+### Pytanie 20
 **Co mogłoby przekonać Pana/Panią do korzystania z aplikacji do segregacji medycznej na zdarzeniu masowym?**
 
 Typ: wielokrotny wybór (obowiązkowe, minimum 1 odpowiedź)
@@ -323,20 +314,97 @@ Typ: wielokrotny wybór (obowiązkowe, minimum 1 odpowiedź)
 
 ---
 
-### Pytanie 22
-**Czy uważa Pan/Pani, że cyfrowe narzędzia wspomagające segregację medyczną (np. aplikacje mobilne) staną się standardem w ratownictwie medycznym w ciągu najbliższych 5-10 lat?**
+## STRONA 6: Sekcja E — Procedura MZ i dokumentacja papierowa
 
-Typ: jednokrotny wybór (obowiązkowe)
-
-- Zdecydowanie tak
-- Raczej tak
-- Trudno powiedzieć
-- Raczej nie
-- Zdecydowanie nie
+*Opis sekcji: Pytania dotyczące obowiązującej Procedury postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych (Ministerstwo Zdrowia, wersja 2.3, 2024) oraz papierowych dokumentów, które ona wprowadza: Tabeli Dyslokacji Poszkodowanych (zał. nr 12), Tabeli Szpitali (zał. nr 13) i Raportu z przebiegu zdarzenia (zał. nr 14).*
 
 ---
 
-## STRONA 6: Podziękowanie
+### Pytanie 21
+**Czy zna Pan/Pani aktualną *Procedurę postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych* (MZ, wersja 2.3, 2024)?**
+
+Typ: jednokrotny wybór (obowiązkowe)
+
+- Tak, znam ją dobrze
+- Słyszałem/am o niej, ale nie znam szczegółów
+- Nie znam
+
+---
+
+### Pytanie 22
+**Czy wypełniał/a Pan/Pani poniższe dokumenty z Procedury MZ?**
+
+Typ: siatka jednokrotnego wyboru (obowiązkowe, jedna odpowiedź w każdym wierszu)
+
+Wiersze:
+- Tabela Dyslokacji Poszkodowanych (zał. nr 12)
+- Tabela Szpitali (zał. nr 13)
+- Raport z przebiegu zdarzenia (zał. nr 14)
+
+Kolumny:
+- Tak — podczas realnego zdarzenia
+- Tak — tylko na szkoleniu lub ćwiczeniach
+- Nie, nigdy
+
+---
+
+### Pytanie 23
+**Kto w Pana/Pani rejonie operacyjnym najczęściej prowadzi Tabelę Dyslokacji Poszkodowanych podczas zdarzenia masowego (lub ćwiczeń)?**
+
+Typ: jednokrotny wybór (obowiązkowe)
+
+- Kierujący Akcją Medyczną (KAM) osobiście
+- Członek zespołu wyznaczony przez KAM
+- Dyspozytor Medyczny
+- Inna osoba (jaka?) → [pole tekstowe]
+- Nie wiem
+
+---
+
+### Pytanie 24
+**Jak ocenia Pan/Pani praktyczność papierowych dokumentów z Procedury MZ (zał. nr 12–14) w warunkach zdarzenia masowego?**
+
+Typ: skala liniowa 1-5 (obowiązkowe)
+
+1 — Zdecydowanie niepraktyczne
+2 — Raczej niepraktyczne
+3 — Trudno powiedzieć
+4 — Raczej praktyczne
+5 — W pełni praktyczne
+
+---
+
+### Pytanie 25
+**Co sprawia lub mogłoby sprawiać największą trudność przy prowadzeniu papierowej dokumentacji zdarzenia masowego?**
+
+Typ: wielokrotny wybór (obowiązkowe, minimum 1 odpowiedź)
+
+- Brak czasu na wypełnianie formularzy w trakcie akcji
+- Przepisywanie tych samych danych do kilku dokumentów
+- Niezgodność liczby poszkodowanych między dokumentami
+- Nieczytelne lub niekompletne zapisy
+- Brak formularzy na miejscu zdarzenia
+- Warunki atmosferyczne (deszcz, wiatr, ciemność)
+- Uzgadnianie danych z Dyspozytorem Medycznym
+- Śledzenie wolnych miejsc w wielu szpitalach
+- Inne (jakie?) → [pole tekstowe]
+
+---
+
+### Pytanie 26
+**Jak ocenia Pan/Pani przydatność aplikacji, która z danych zebranych podczas segregacji i dyslokacji automatycznie tworzy Tabelę Dyslokacji, Tabelę Szpitali i Raport z przebiegu zdarzenia (zał. nr 12–14)?**
+
+Typ: skala liniowa 1-5 (obowiązkowe)
+
+1 — Zdecydowanie nieprzydatna
+2 — Raczej nieprzydatna
+3 — Trudno powiedzieć
+4 — Raczej przydatna
+5 — Zdecydowanie przydatna
+
+---
+
+## STRONA 7: Podziękowanie
 
 ### Tekst końcowy
 
@@ -360,6 +428,6 @@ Dziękuję!
 2. **Ogranicz do jednej odpowiedzi** — włącz opcję „Ogranicz do 1 odpowiedzi" (wymaga logowania Google, ale nie zbiera tożsamości)
    - *Alternatywnie:* wyłącz tę opcję, jeśli chcesz umożliwić wypełnianie bez konta Google (większy zasięg, ale ryzyko duplikatów)
 3. **Pytanie 9 — logika warunkowa:** Wyświetlaj tylko jeśli pytanie 8 = „Tak" (użyj sekcji warunkowej w Google Forms)
-4. **Pytania obowiązkowe:** Wszystkie oprócz pytań 14 i 18 (odpowiedzi otwarte)
-5. **Kolejność odpowiedzi w pytaniach 19-21:** Rozważ losową kolejność opcji, aby uniknąć efektu kolejności
+4. **Pytania obowiązkowe:** Wszystkie oprócz pytania 17 (odpowiedź otwarta)
+5. **Kolejność odpowiedzi w pytaniach 18, 20 i 25:** Rozważ losową kolejność opcji, aby uniknąć efektu kolejności
 6. **Czas trwania:** Ustaw datę zamknięcia formularza na [data + 4-6 tygodni]
