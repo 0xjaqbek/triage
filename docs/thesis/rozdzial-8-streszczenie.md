@@ -2,7 +2,7 @@
 
 ## 8.1. Streszczenie w języku polskim
 
-**Tytuł:** Porównanie efektywności cyfrowego systemu wspomagania segregacji START z metodą tradycyjną w warunkach symulowanego zdarzenia masowego
+**Tytuł:** Aplikacja TRIAGE MCI a papierowa dokumentacja Procedury MZ v2.3. Badanie symulacyjne z elementami ankiety [do zatwierdzenia przez promotora]
 
 **Wstęp:** Segregacja medyczna (triage) w zdarzeniach masowych (MCI) stanowi jedno z największych wyzwań współczesnego ratownictwa medycznego. Algorytm START, choć szeroko stosowany, charakteryzuje się istotnymi wskaźnikami błędów wynikających z czynnika ludzkiego: stresu, zmęczenia i niedostatecznego doświadczenia. Postęp technologiczny — w szczególności rozwój progresywnych aplikacji internetowych (PWA) — otwiera nowe możliwości cyfrowego wspomagania procesu segregacji. W polskiej literaturze naukowej brak było dotychczas badań empirycznych porównujących efektywność cyfrowych narzędzi segregacji z metodą tradycyjną.
 
@@ -28,7 +28,7 @@ Zastosowanie aplikacji TRIAGE MCI wiązało się z [krótszym / dłuższym / por
 
 ## 8.2. Summary (Abstract in English)
 
-**Title:** Comparison of the effectiveness of a digital START triage support system with the traditional method in a simulated mass casualty incident
+**Title:** The TRIAGE MCI application versus paper documentation under the Polish Ministry of Health mass casualty procedure (v2.3): a simulation study with a survey component
 
 **Introduction:** Medical triage in mass casualty incidents (MCI) is one of the greatest challenges in contemporary emergency medical services. The START algorithm, although widely used, is characterized by significant error rates attributable to human factors: stress, fatigue, and insufficient experience. Technological progress — particularly the development of Progressive Web Applications (PWA) — opens new possibilities for digital support of the triage process. No empirical studies comparing the effectiveness of digital triage tools with traditional methods had been conducted in Poland prior to this work.
 
