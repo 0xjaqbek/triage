@@ -218,7 +218,7 @@ Odczytaj:
 
 **Krok B.5 — Import danych od dyspozytora (tylko sesja z aplikacją)**
 
-**⏱ Stoper NIE działa — import danych jest stałą procedurą, nie mierzoną zmienną.**
+**⏱ Uruchom osobny stoper [B5] w chwili wysłania SMS i zatrzymaj go, gdy dane pojawią się w aplikacji. Czas B5 nie wchodzi do t_suma, ale jest raportowany w analizie wrażliwości.**
 
 Odczytaj:
 
@@ -494,12 +494,12 @@ Wręcz:
 
 ## G. Arkusz czasów — szablon
 
-| ID | Sesja | Metoda | Scenariusz | t_A (segregacja) | t_C1 (dyslokacja T1) | t_C2 (dyslokacja T2) | t_D (dokumentacja) | t_suma | Uwagi |
-|---|---|---|---|---|---|---|---|---|---|
-| U__ | 1 |  |  | | | | | | |
-| U__ | 2 |  |  | | | | | | |
+| ID | Sesja | Metoda | Scenariusz | t_A (segregacja) | t_C1 (dyslokacja T1) | t_C2 (dyslokacja T2) | t_D (dokumentacja) | t_B5 (import SMS, tylko aplikacja) | t_suma | Uwagi |
+|---|---|---|---|---|---|---|---|---|---|---|
+| U__ | 1 |  |  | | | | | | | |
+| U__ | 2 |  |  | | | | | | | |
 
-**Pomiar:** Każda faza mierzona osobnym stoperem (start/stop). Wymiany DM (Podfaza B w tym B.5 — import danych SMS, komunikat o powrocie ZRM) NIE są mierzone — to stałe, identyczne dla każdego uczestnika. W sesji z aplikacją dodatkowo działa logger eksperymentalny (tryb REC) rejestrujący akcje z precyzją milisekundową — dane eksportowane po sesji jako JSON (patrz sekcja J).
+**Pomiar:** Każda faza mierzona osobnym stoperem (start/stop). Wymiany DM (Podfaza B, komunikat o powrocie ZRM) nie wchodzą do t_suma — są identyczne dla każdego uczestnika. Krok B.5 (import danych SMS, tylko aplikacja) mierz osobnym stoperem [B5] i wpisz w arkuszu czasów. W sesji z aplikacją dodatkowo działa logger eksperymentalny (tryb REC) rejestrujący akcje z precyzją milisekundową — dane eksportowane po sesji jako JSON (patrz sekcja J).
 
 **Obliczenia:**
 - t_dyslokacja = t_C1 + t_C2

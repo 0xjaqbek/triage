@@ -80,6 +80,8 @@ Zastosowano test Wilcoxona dla prób zależnych. Wynik testu: Z=[wartość], p=[
 
 Uzupełniająco, na podstawie loggera eksperymentalnego (wyłącznie sesje z aplikacją), średni czas segregacji jednego poszkodowanego (t_pacjent) wynosił [M] s (SD=[SD]); czas ten [malał / nie zmieniał się] wraz z kolejnym pacjentem (korelacja Spearmana z numerem pacjenta: rho=[_], p=[_]), co [wskazuje / nie wskazuje] na szybkie uczenie się obsługi aplikacji w trakcie sesji.
 
+**Analiza wrażliwości.** Średni czas importu danych z SMS w sesjach z aplikacją (t_B5) wynosił [M] s (SD=[SD]). Po doliczeniu t_B5 do t_suma w sesjach z aplikacją różnica między metodami wynosiła [_] s (p=[_]), co [nie zmienia / zmienia] wniosku dla H1.
+
 ### 4.2.5. Analiza czasu w podziale na podgrupy
 
 W celu pogłębienia analizy porównano różnice czasu między metodami w podziale na podgrupy ze względu na status zawodowy (studenci vs. ratownicy).

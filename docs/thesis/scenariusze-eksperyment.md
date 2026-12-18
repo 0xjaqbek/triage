@@ -718,10 +718,10 @@ Formularz obserwatora zaadaptowany z Procedury MZ v2.3 Karty ocen.
 
 ## Arkusz czasów — szablon dla prowadzącego
 
-| Uczestnik | Sesja | Metoda | Scenariusz | t_A (segregacja) | t_C1 (dyslokacja T1) | t_C2 (dyslokacja T2) | t_D (raport) | t_suma | Uwagi |
-|---|---|---|---|---|---|---|---|---|---|
-| U01 | 1 | Tradycyjna | S1 | | | | | | |
-| U01 | 2 | Aplikacja | S2 | | | | | | |
+| Uczestnik | Sesja | Metoda | Scenariusz | t_A (segregacja) | t_C1 (dyslokacja T1) | t_C2 (dyslokacja T2) | t_D (raport) | t_B5 (import SMS, tylko aplikacja) | t_suma | Uwagi |
+|---|---|---|---|---|---|---|---|---|---|---|
+| U01 | 1 | Tradycyjna | S1 | | | | | | | |
+| U01 | 2 | Aplikacja | S2 | | | | | | | |
 
 **Pomiar:** Każda podfaza mierzona osobnym stoperem (start/stop). Wymiany DM (Podfaza B — w tym B.5 import danych z SMS-a w sesji z aplikacją / informacja słowna w sesji tradycyjnej, komunikat o powrocie ZRM) NIE są mierzone — to stałe, identyczne dla każdego uczestnika.
 

@@ -184,7 +184,9 @@ W obu metodach uczestnik przekazywał DM ustnie każdą decyzję dyslokacyjną (
 
 Metoda realizacji zależała od przypisanej sekwencji: tradycyjnie (papierowe formularze zał. 12–14) lub z aplikacją TRIAGE MCI.
 
-Czas sesji mierzono w podziale na podfazy (A, C1, C2, D) za pomocą timera z funkcją międzyczasów, co umożliwiało analizę, w której fazie metoda cyfrowa lub papierowa wykazuje przewagę. Wymiany DM (podfaza B, komunikat o powrocie ZRM) oraz krok B.5 (wprowadzenie danych do aplikacji) nie były mierzone — stanowiły kontrolowane stałe eksperymentu.
+Czas sesji mierzono w podziale na podfazy (A, C1, C2, D) za pomocą timera z funkcją międzyczasów, co umożliwiało analizę, w której fazie metoda cyfrowa lub papierowa wykazuje przewagę. Wymiany DM (podfaza B, komunikat o powrocie ZRM) nie wchodziły do t_suma, ponieważ ich treść i długość były identyczne w obu metodach (skrypt DM). Krok B.5 (import danych z SMS do aplikacji) występuje tylko w sesji z aplikacją, dlatego mierzono go osobnym stoperem jako t_B5 i raportowano w analizie wrażliwości (t_suma + t_B5), aby wykazać, że wyłączenie tego kroku nie zmienia wniosku dla H1. Odpowiednikiem importu w sesji tradycyjnej jest wręczenie wydrukowanej Karty informacyjnej szpitali; oba sposoby przekazania danych są uproszczeniem względem realnej łączności radiowej (podrozdział 3.9).
+
+Zakres zadań w podfazie A był w obu metodach taki sam: uczestnik oznaczał obrażenia na diagramie ciała (interaktywnym lub papierowym) oraz płeć i wiek. Elementy te wykraczają poza minimum wymagane przez Procedurę MZ v2.3, ale ponieważ występują w obu metodach, nie zaburzają porównania; wydłużają natomiast t_A, co uwzględniono przy interpretacji czasów faz.
 
 **Faza 3: Przerwa (15 minut)**
 Czas na odpoczynek i neutralizację efektu zmęczenia.
@@ -211,7 +213,8 @@ Metoda segregacji (dwa poziomy: tradycyjna vs. aplikacja TRIAGE MCI).
 | t_C1 — czas dyslokacji Tura 1 | Ilościowa ciągła | Sekundy | Stoper [C1] + logger*: od polecenia dyslokacji (B.6) do zadysponowania 4 poszkodowanych |
 | t_C2 — czas dyslokacji Tura 2 | Ilościowa ciągła | Sekundy | Stoper [C2] + logger*: od komunikatu DM o powrocie ZRM do deklaracji zakończenia dyslokacji |
 | t_D — czas dokumentacji | Ilościowa ciągła | Sekundy | Stoper [D] + logger*: od polecenia DM do deklaracji ukończenia dokumentacji (zał. 12–14) |
-| **t_suma — czas łączny (miara główna H1)** | Ilościowa ciągła | Sekundy | t_A + t_C1 + t_C2 + t_D (wymiany DM i krok importu wyłączone — stałe) |
+| **t_suma — czas łączny (miara główna H1)** | Ilościowa ciągła | Sekundy | t_A + t_C1 + t_C2 + t_D (wymiany DM wyłączone — identyczne w obu metodach) |
+| t_B5 — czas importu danych z SMS | Ilościowa ciągła | Sekundy | Stoper [B5]: od wysłania SMS do potwierdzenia importu (tylko sesja z aplikacją; analiza wrażliwości t_suma + t_B5) |
 | t_pacjent — czas per pacjent | Ilościowa ciągła | Sekundy | Logger*: od rozpoczęcia kreatora START do potwierdzenia pacjenta (dostępne wyłącznie w sesji z aplikacją) |
 | Trafność klasyfikacji | Ilościowa dyskretna | Odsetek (0-100%) | Zgodność z kluczem: liczba prawidłowych / 12 × 100% |
 | Ścieżka decyzyjna | Jakościowa | Sekwencja kroków | Logger*: pełna sekwencja odpowiedzi TAK/NIE w kreatorze START per pacjent (dostępne wyłącznie w sesji z aplikacją) |
