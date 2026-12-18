@@ -170,7 +170,7 @@ Eksperyment przeprowadzono według następującego protokołu:
 - Wyjaśnienie zasad oceny i dokumentacji wyników.
 
 **Faza 2: Sesja 1 (bez limitu czasu)**
-Każdy uczestnik indywidualnie realizował uproszczony zakres zadań Kierującego Akcją Medyczną (KAM) zgodnie z Procedurą MZ v2.3, w interakcji z prowadzącym pełniącym rolę Dyspozytora Medycznego (DM). Sesja składała się z czterech podfaz:
+Każdy uczestnik indywidualnie realizował uproszczony zakres zadań Kierującego Akcją Medyczną (KAM) zgodnie z Procedurą MZ v2.3, w interakcji z prowadzącym pełniącym rolę Dyspozytora Medycznego (DM). Model ten odpowiada początkowej fazie akcji, w której kierownik pierwszego zespołu na miejscu zdarzenia pełni funkcję KAM i sam prowadzi rozpoznanie, segregację oraz pierwszą dokumentację do czasu przybycia kolejnych sił [Ministerstwo Zdrowia, 2024; UWAGA: wskazać rozdział Procedury]. W dalszej fazie akcji zadania te są rozdzielane między kilka osób, czego badanie nie odtwarza (podrozdział 3.9). Sesja składała się z czterech podfaz:
 
 **Podfaza A: Segregacja pierwotna.** Uczestnik samodzielnie przeprowadzał segregację 12 poszkodowanych (na kartach) algorytmem START. W sesji z aplikacją uczestnik najpierw wpisywał nazwę zdarzenia i swoje dane jako KAM na ekranie startowym, a przy każdym pacjencie oznaczał płeć (M/K/?), wiek oraz obrażenia na interaktywnym diagramie ciała (wybierając strefy anatomiczne i typy obrażeń). W sesji tradycyjnej uczestnik zaznaczał obrażenia na papierowym diagramie ciała i wpisywał opis tekstowy. Prowadzący (DM) nie inicjował kontaktu w tej podfazie. Czas mierzony od momentu otwarcia koperty z kartami.
 
@@ -670,6 +670,8 @@ Zaprojektowane badanie obarczone jest następującymi ograniczeniami, które nal
 
 7. **Automatyzacja części mierzonych elementów.** Część elementów dokumentacji (zwłaszcza spójność liczebności między dokumentami i kompletność pól) jest w aplikacji zapewniona automatycznie. Dlatego miarą główną H3 jest poprawność danych, a dodatkowo raportowany jest WPD-ręczny, obejmujący wyłącznie elementy zależne od uczestnika (podrozdział 3.4.6). Przewagi aplikacji w kompletności nie należy interpretować jako lepszej pracy uczestnika, lecz jako cechę narzędzia.
 
-8. **Konflikt interesów.** Autor jest twórcą badanego narzędzia, co stanowi potencjalne źródło stronniczości. Zastosowane mechanizmy mitygacji (klucz referencyjny, standaryzowane narzędzia pomiarowe, schemat crossover, transparentne raportowanie) ograniczają, ale nie eliminują tego ryzyka (patrz 3.8.4).
+8. **Jednoosobowa realizacja zadań i jedno urządzenie.** W badaniu jeden uczestnik segregował, dysponował i dokumentował zdarzenie na jednym urządzeniu. W realnej akcji zadania te są rozłożone na kilka osób, a jedną z zalet aplikacji mógłby być wspólny obraz sytuacji dla KAM i Dyspozytora Medycznego. Ta funkcja nie była przedmiotem badania. Wyniki dotyczą więc osoby prowadzącej segregację i dokumentację w początkowej fazie akcji. Informację, kto w praktyce prowadzi dokumentację, dostarcza ankieta (pytanie 23).
+
+9. **Konflikt interesów.** Autor jest twórcą badanego narzędzia, co stanowi potencjalne źródło stronniczości. Zastosowane mechanizmy mitygacji (klucz referencyjny, standaryzowane narzędzia pomiarowe, schemat crossover, transparentne raportowanie) ograniczają, ale nie eliminują tego ryzyka (patrz 3.8.4).
 
 Powyższe ograniczenia zostały szczegółowo omówione w rozdziale 6 (Dyskusja).

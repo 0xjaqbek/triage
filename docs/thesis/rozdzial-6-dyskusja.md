@@ -133,9 +133,11 @@ Niniejsze badanie obarczone jest ograniczeniami, które należy uwzględnić prz
 
 5. **Specyficzność narzędzia.** Wyniki dotyczą konkretnej aplikacji (TRIAGE MCI) i nie mogą być automatycznie uogólniane na inne rozwiązania cyfrowe do segregacji medycznej.
 
-6. **Zakres testowanych funkcji.** Badanie obejmowało główny przepływ pracy KAM: segregację, dyslokację i raport. Aplikacja TRIAGE MCI v2.4.0 zawiera również funkcje nieobjęte formalną oceną eksperymentalną: retriaż z potwierdzeniem i historią zmian, zmianę szpitala docelowego w trakcie transportu, moduł strony dyspozytora do przygotowywania danych, dymki pomocy kontekstowej oraz wielojęzyczność interfejsu. Ewaluacja tych funkcji stanowi potencjalny kierunek przyszłych badań.
+6. **Zakres testowanych funkcji.** Badanie obejmowało główny przepływ pracy KAM: segregację, dyslokację i raport. Aplikacja TRIAGE MCI v2.6.0 zawiera również funkcje nieobjęte formalną oceną eksperymentalną: retriaż z potwierdzeniem i historią zmian, zmianę szpitala docelowego w trakcie transportu, moduł strony dyspozytora do przygotowywania danych, dymki pomocy kontekstowej oraz wielojęzyczność interfejsu. Ewaluacja tych funkcji stanowi potencjalny kierunek przyszłych badań.
 
 7. **Asymetria narzędzi pomiarowych.** W sesjach z aplikacją dostępny był wbudowany logger eksperymentalny rejestrujący akcje z precyzją milisekundową (czas per pacjent, pełna ścieżka decyzyjna). Dane te nie mają odpowiednika w sesjach tradycyjnych, w których pomiar ograniczony był do stopera i analizy wytworzonej dokumentacji. Dane z loggera wykorzystano wyłącznie jako uzupełniającą analizę eksploracyjną, a nie jako podstawowe narzędzie porównawcze.
+
+8. **Jednoosobowa realizacja zadań.** Uczestnik wykonywał w pojedynkę zadania, które w realnej akcji są rozdzielane między kilka osób, a aplikacja działała na jednym urządzeniu. Nie badano więc współdzielenia danych między KAM a Dyspozytorem Medycznym ani pracy kilku zespołów na wspólnych danych. [Odnieść do wyników pytania 23 ankiety: kto w praktyce prowadzi Tabelę Dyslokacji.]
 
 ### 6.5.2. Ograniczenia ankiety
 
