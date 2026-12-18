@@ -24,7 +24,7 @@ Cele szczegółowe obejmują:
 
 3. Porównanie jakości dokumentacji zdarzenia (Tabela Dyslokacji Poszkodowanych, Tabela Szpitali, Raport z przebiegu zdarzenia — zał. nr 12–14 Procedury MZ v2.3), mierzonej przede wszystkim poprawnością danych, czyli ich zgodnością z rzeczywistym przebiegiem sesji, a uzupełniająco kompletnością, przy zastosowaniu aplikacji i metody papierowej.
 
-4. Ocenę użyteczności aplikacji TRIAGE MCI z perspektywy użytkowników (ratowników medycznych i studentów ratownictwa) z wykorzystaniem standaryzowanego kwestionariusza SUS.
+4. Porównanie użyteczności aplikacji TRIAGE MCI i metody papierowej z perspektywy użytkowników (ratowników medycznych i studentów ratownictwa) z wykorzystaniem standaryzowanego kwestionariusza SUS, wypełnianego po każdej sesji.
 
 5. Zbadanie postaw, doświadczeń i barier polskich ratowników medycznych wobec cyfryzacji narzędzi dokumentacyjnych zdefiniowanych w Procedurze MZ v2.3, w tym znajomości obowiązującej procedury i doświadczeń z papierowymi narzędziami dokumentacyjnymi.
 
@@ -44,9 +44,9 @@ Uzasadnienie: Algorytm w aplikacji jest realizowany zawsze w pełnej, prawidłow
 
 Uzasadnienie: Aplikacja zapisuje każdą decyzję KAM (kategoria, zespół, szpital, czas) w chwili jej podjęcia i z tych samych danych tworzy wszystkie trzy dokumenty, co eliminuje błędy przepisywania i rozbieżności między dokumentami. Przy metodzie tradycyjnej dane są zapisywane ręcznie w kilku miejscach, co sprzyja pominięciom, pomyłkom i niespójnościom. Autor ma świadomość, że sama kompletność dokumentu wygenerowanego przez aplikację jest w dużej mierze zapewniona konstrukcyjnie (większość pól dokumentów wypełniana jest automatycznie), dlatego miarą główną dla H3 nie jest kompletność, lecz poprawność danych, czyli to, czy dokumentacja wiernie odzwierciedla decyzje faktycznie podjęte i przekazane Dyspozytorowi Medycznemu. Kompletność (lista kontrolna Raportu z przebiegu zdarzenia, zał. nr 14) raportowana jest jako miara uzupełniająca.
 
-**H4:** Uczestnicy badania oceniają aplikację TRIAGE MCI jako narzędzie o wysokiej użyteczności, osiągając wynik powyżej 68 punktów w skali SUS (średni wynik SUS w bazach porównawczych, przyjmowany jako próg dobrej użyteczności [Bangor i in., 2008; Lewis i Sauro, 2018]).
+**H4:** Użyteczność aplikacji TRIAGE MCI oceniana kwestionariuszem SUS jest istotnie wyższa niż użyteczność metody papierowej (formularze zał. nr 12–14) ocenianej tym samym kwestionariuszem przez tych samych uczestników.
 
-Uzasadnienie: Aplikacja została zaprojektowana z myślą o minimalizmie interfejsu, intuicyjnej nawigacji i szybkości obsługi. Technologia PWA eliminuje barierę instalacji i konfiguracji. Praca offline zapewnia niezawodność w warunkach polowych.
+Uzasadnienie: Aplikacja została zaprojektowana z myślą o prostym interfejsie i prowadzeniu użytkownika krok po kroku, a dokumenty zdarzenia tworzy automatycznie. Sam wynik SUS aplikacji, oceniany bez punktu odniesienia, mówi niewiele: po krótkim użyciu nowe narzędzia często uzyskują wyniki powyżej średniej. Dlatego hipoteza porównuje obie metody ocenione przez tych samych uczestników. Uzupełniająco wynik aplikacji odniesiono do średniej wartości SUS w bazach porównawczych, wynoszącej ok. 68 punktów [Bangor i in., 2008; Lewis i Sauro, 2018].
 
 **H5:** Ocena praktyczności papierowych dokumentów z Procedury MZ v2.3 (zał. nr 12–14) różni się istotnie między respondentami, którzy wypełniali co najmniej jeden z tych dokumentów (na realnym zdarzeniu lub na ćwiczeniach), a respondentami, którzy ich nie wypełniali.
 

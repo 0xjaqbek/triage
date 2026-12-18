@@ -11,7 +11,7 @@
 ### A.1. Rola prowadzącego
 
 Prowadzący pełni jednocześnie dwie funkcje:
-1. **Obserwator** — mierzy czas, ocenia wyniki, wypełnia Kartę ocen
+1. **Obserwator** — mierzy czas, ocenia wyniki, prowadzi Kartę przebiegu sesji
 2. **Dyspozytor Medyczny (DM)** — symuluje uproszczoną rolę DM-W/GDM z Procedury MZ v2.3
 
 ### A.2. Zasady standaryzacji
@@ -350,7 +350,7 @@ Jeśli uczestnik pyta:
 2. Sesja z aplikacją: Zachowaj pobrany plik dokumentów MZ (`dokumenty-mci-[data].html`, zmień nazwę na `dok_[ID]_[scenariusz].html`) + eksport JSON z loggera. Zbierz karty pacjentów (z oznaczonymi kategoriami).
 3. Dołącz Kartę przebiegu sesji do materiałów tej sesji
 4. Wpisz czasy na Arkusz czasów
-5. Wypełnij Kartę ocen (obserwatora) dla tej sesji
+5. Wręcz uczestnikowi kwestionariusz SUS dla metody z tej sesji (zaznacz na nim metodę i numer sesji) — ok. 2–3 minuty, przed przerwą
 
 ---
 
@@ -380,7 +380,7 @@ Powtórz FAZĘ 1 (Podfazy A-D) z:
 > Dziękuję za ukończenie obu sesji. Teraz proszę o wypełnienie krótkiego kwestionariusza — zajmie to około dziesięć minut.
 
 Wręcz:
-- Kwestionariusz SUS (10 pytań, dot. aplikacji TRIAGE MCI)
+- Kwestionariusz SUS dla metody z sesji 2 (jeśli nie został jeszcze wypełniony)
 - Pytania o preferencje (którą metodę wybrałby/wybrałaby na realnym zdarzeniu i dlaczego)
 - Dane demograficzne i zawodowe
 
@@ -541,7 +541,7 @@ Losowanie: randomizacja blokowa, bloki po 4 (w każdym bloku każda sekwencja S1
 - [ ] **EKSPORT JSON z loggera eksperymentalnego:** tapnij REC (prawy górny róg) → Export JSON → zapisz plik `exp_[ID]_[scenariusz]_[data].json`
 - [ ] **STOP nagrywania:** w panelu eksportu kliknij „Stop Recording"
 - [ ] Arkusz czasów wypełniony dla obu sesji
-- [ ] Kwestionariusz SUS + preferencje + dane demograficzne zebrane
+- [ ] Dwa kwestionariusze SUS (po sesji 1 i po sesji 2) + preferencje + dane demograficzne zebrane
 - [ ] Aplikacja zresetowana dla następnego uczestnika: na ekranie startowym `experiment.html` usuń zdarzenie tego uczestnika z listy zapisanych zdarzeń (lista ma być pusta)
 - [ ] Nowy komplet kart pacjentów przygotowany i potasowany
 

@@ -47,7 +47,7 @@ Kompletność dokumentacji (lista kontrolna zał. 14) była w sesjach z aplikacj
 
 ### 6.1.4. Użyteczność — wynik SUS (H4)
 
-Wynik SUS wynoszący [M_SUS] punktów plasuje aplikację TRIAGE MCI w kategorii [dobrej / wysokiej] użyteczności według przyjętej klasyfikacji [Bangor i in., 2008; Lewis i Sauro, 2018]. Wynik ten jest [porównywalny z / wyższy niż] średnią wartością SUS w bazach porównawczych, wynoszącą ok. 68 punktów [Lewis i Sauro, 2018]. Przegląd systematyczny Zapaty i in. [2015] wskazuje przy tym, że kwestionariusze, w tym SUS, są najczęściej stosowaną metodą oceny użyteczności aplikacji mobilnych w ochronie zdrowia.
+Uczestnicy ocenili użyteczność aplikacji na [M_SUS] pkt, a metody papierowej na [M_SUS_T] pkt (różnica [_] pkt, p=[_]). [Komentarz: czy przewaga aplikacji utrzymuje się po uwzględnieniu efektu okresu; czy ocena papieru zmieniała się w zależności od tego, czy uczestnik znał już aplikację.] Wynik aplikacji plasuje ją w kategorii [dobrej / wysokiej] użyteczności według przyjętej klasyfikacji [Bangor i in., 2008; Lewis i Sauro, 2018]. Wynik ten jest [porównywalny z / wyższy niż] średnią wartością SUS w bazach porównawczych, wynoszącą ok. 68 punktów [Lewis i Sauro, 2018]. Przegląd systematyczny Zapaty i in. [2015] wskazuje przy tym, że kwestionariusze, w tym SUS, są najczęściej stosowaną metodą oceny użyteczności aplikacji mobilnych w ochronie zdrowia.
 
 [Wysoki wynik SUS jest szczególnie obiecujący, biorąc pod uwagę, że:] uczestnicy korzystali z aplikacji po raz pierwszy, po zaledwie 5-minutowym instruktażu. Sugeruje to, że interfejs aplikacji jest na tyle intuicyjny, że minimalizuje barierę wejścia — cecha kluczowa dla narzędzia przeznaczonego do użycia w warunkach stresu i deficytu czasu.
 

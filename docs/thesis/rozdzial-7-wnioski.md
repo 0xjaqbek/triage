@@ -10,7 +10,7 @@ Na podstawie przeprowadzonego badania — obejmującego eksperyment symulacyjny 
 
 3. Poprawność danych w dokumentacji zdarzenia (zał. 12–14) [była istotnie wyższa / nie różniła się istotnie] przy zastosowaniu aplikacji w porównaniu z metodą tradycyjną (WPD: [M_app]% vs. [M_trad]%, p=[wartość]). Hipoteza H3 [została potwierdzona / nie została potwierdzona]. [Przewaga [utrzymywała się / nie utrzymywała się] w elementach zależnych wyłącznie od uczestnika (WPD-ręczny), co wskazuje, że wynika ona [z rzetelniejszej rejestracji decyzji / głównie z automatycznej spójności dokumentów].] Kompletność dokumentacji w aplikacji była zgodnie z oczekiwaniem bliska maksimum.
 
-4. Aplikacja TRIAGE MCI uzyskała średni wynik [M_SUS] punktów w skali SUS, co odpowiada kategorii [dobrej / wysokiej] użyteczności. Hipoteza H4 [została potwierdzona / nie została potwierdzona].
+4. Użyteczność aplikacji TRIAGE MCI w skali SUS ([M_SUS] pkt) była [istotnie wyższa niż / porównywalna z] użytecznością metody papierowej ([M_SUS_T] pkt). Hipoteza H4 [została potwierdzona / nie została potwierdzona].
 
 5. [X]% uczestników eksperymentu zadeklarowało, że na realnym zdarzeniu masowym wybrałoby metodę cyfrową zamiast tradycyjnej.
 

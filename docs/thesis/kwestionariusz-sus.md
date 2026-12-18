@@ -1,8 +1,10 @@
 # Kwestionariusz SUS (System Usability Scale) — wersja polska
 
-## Kwestionariusz oceny użyteczności aplikacji TRIAGE MCI
+## Kwestionariusz oceny użyteczności — wypełniany po każdej sesji
 
-**Instrukcja:** Proszę odnieść się do każdego z poniższych stwierdzeń, zaznaczając odpowiedź najlepiej oddającą Pana/Pani opinię na temat aplikacji TRIAGE MCI, z której Pan/Pani właśnie korzystał/a. Proszę odpowiadać spontanicznie — nie ma odpowiedzi dobrych ani złych.
+**Oceniane narzędzie (zaznacza prowadzący):** ☐ Aplikacja TRIAGE MCI ☐ Formularze papierowe (zał. nr 12–14)     **Sesja:** ☐ 1 ☐ 2
+
+**Instrukcja:** Proszę odnieść się do każdego z poniższych stwierdzeń, zaznaczając odpowiedź najlepiej oddającą Pana/Pani opinię na temat narzędzia zaznaczonego powyżej, z którego Pan/Pani właśnie korzystał/a w tej sesji. Proszę odpowiadać spontanicznie — nie ma odpowiedzi dobrych ani złych.
 
 **Skala:** 1 — Zdecydowanie się nie zgadzam | 2 — Nie zgadzam się | 3 — Nie mam zdania | 4 — Zgadzam się | 5 — Zdecydowanie się zgadzam
 
@@ -23,7 +25,7 @@
 
 ---
 
-## Pytania dodatkowe
+## Pytania dodatkowe (wypełniane raz, po obu sesjach)
 
 ### 11. Którą metodę segregacji wybrałby/wybrałaby Pan/Pani na realnym zdarzeniu masowym?
 

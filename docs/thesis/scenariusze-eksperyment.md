@@ -39,7 +39,7 @@ Przydział: randomizacja blokowa (bloki po 4), osobno dla studentów i czynnych 
 - Lista audytu WPD i lista kontrolna kompletności zał. 14 (10 pkt)
 - Karta informacyjna do pól ręcznych dokumentacji (dyspozytornia, WKRM, typy ZRM) — identyczna w obu metodach
 - Arkusz zbiorczy wyników
-- Kwestionariusz SUS (po obu sesjach)
+- Kwestionariusz SUS — dwa egzemplarze na uczestnika (po każdej sesji, dla jej metody)
 
 ### Instrukcja dla uczestnika (odczytać przed każdą sesją)
 

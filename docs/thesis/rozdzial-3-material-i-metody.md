@@ -47,9 +47,9 @@ Na podstawie przesłanek z przeglądu literatury sformułowano następujące hip
 
 **H3:** Poprawność danych w dokumentacji zdarzenia (Wskaźnik Poprawności Dokumentacji, WPD — podrozdział 3.4.6) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej. Kompletność dokumentacji (lista kontrolna zał. 14) stanowi miarę uzupełniającą.
 
-**H4:** Uczestnicy badania oceniają aplikację TRIAGE MCI jako narzędzie o wysokiej użyteczności (wynik powyżej 68 punktów w skali SUS).
+**H4:** Wynik SUS aplikacji TRIAGE MCI jest istotnie wyższy niż wynik SUS metody papierowej, przy ocenie obu metod przez tych samych uczestników (SUS wypełniany po każdej sesji). Analizą uzupełniającą jest porównanie wyniku SUS aplikacji z wartością 68 punktów.
 
-**Hipoteza zerowa (H0)** dla hipotez H1-H3: Nie istnieje statystycznie istotna różnica między metodą cyfrową a tradycyjną w zakresie badanej zmiennej. Wszystkie testy dla H1-H3 przeprowadzane są jako dwustronne, także tam, gdzie hipoteza badawcza wskazuje oczekiwany kierunek różnicy.
+**Hipoteza zerowa (H0)** dla hipotez H1-H4: Nie istnieje statystycznie istotna różnica między metodą cyfrową a tradycyjną w zakresie badanej zmiennej. Wszystkie testy dla H1-H4 przeprowadzane są jako dwustronne, także tam, gdzie hipoteza badawcza wskazuje oczekiwany kierunek różnicy.
 
 ### 3.2.4. Ocena pytania badawczego według kryteriów FINER
 
@@ -81,7 +81,7 @@ BADANIE
 │   ├── Sekwencja 3: Tradycyjna / Scenariusz 2 → Aplikacja / Scenariusz 1
 │   ├── Sekwencja 4: Aplikacja / Scenariusz 2 → Tradycyjna / Scenariusz 1
 │   ├── Pomiar: czas (fazy + t_suma), trafność, poprawność i kompletność dokumentacji
-│   └── Kwestionariusz SUS + preferencje
+│   └── SUS po każdej sesji (dla jej metody) + preferencje
 │
 └── Część II: Ankieta internetowa (cel: n=100-200+)
     ├── Doświadczenie z MCI i szkolenia
@@ -194,9 +194,10 @@ Czas na odpoczynek i neutralizację efektu zmęczenia.
 **Faza 4: Sesja 2 (bez limitu czasu)**
 Analogicznie do sesji 1, ale z drugim scenariuszem i drugą metodą (zgodnie z przypisaną sekwencją).
 
+Bezpośrednio po zakończeniu każdej sesji (przed przerwą lub przed fazą 5) uczestnik wypełniał kwestionariusz SUS dotyczący metody, którą właśnie stosował (ok. 2–3 minuty).
+
 **Faza 5: Kwestionariusz (10 minut)**
 Po zakończeniu obu sesji każdy uczestnik wypełniał kwestionariusz obejmujący:
-- skalę SUS (System Usability Scale) dla aplikacji TRIAGE MCI;
 - pytania o preferencje (którą metodę wybrałby na realnym zdarzeniu i dlaczego);
 - dane demograficzne i zawodowe.
 
@@ -221,7 +222,7 @@ Metoda segregacji (dwa poziomy: tradycyjna vs. aplikacja TRIAGE MCI).
 | **WPD — poprawność dokumentacji (miara główna H3)** | Ilościowa | Odsetek (0-100%) | Audyt dokumentacji względem Karty przebiegu sesji (podrozdział 3.4.6) |
 | Kompletność dokumentacji (miara uzupełniająca H3) | Ilościowa dyskretna | Punkty (0-10) | Standaryzowana lista kontrolna Raportu z przebiegu zdarzenia [zał. 14] |
 | Jakość dyslokacji | Ilościowa dyskretna | Punkty (0-12) | Kompletność (0-6 pkt) + zgodność z pojemnością szpitali (0-6 pkt) |
-| Ocena użyteczności (SUS) | Ilościowa ciągła | Punkty (0-100) | Kwestionariusz SUS |
+| Ocena użyteczności (SUS, miara H4) | Ilościowa ciągła | Punkty (0-100) | Kwestionariusz SUS wypełniany po każdej sesji dla jej metody (aplikacja / formularze papierowe) |
 | Preferencja metody | Jakościowa nominalna | Tradycyjna / Cyfrowa | Pytanie zamknięte |
 
 **Zmienne kontrolowane:**
@@ -285,7 +286,7 @@ Maksymalny wynik: 10 punktów. Lista została opracowana bezpośrednio na podsta
 
 ### 3.4.7. Kwestionariusz SUS (System Usability Scale)
 
-Do oceny użyteczności aplikacji TRIAGE MCI zastosowano kwestionariusz SUS (*System Usability Scale*) opracowany przez Brooke'a [1996]. SUS jest jednym z najszerzej stosowanych standaryzowanych narzędzi oceny użyteczności systemów informatycznych, o dobrze udokumentowanej rzetelności i trafności [Bangor i in., 2008; Lewis i Sauro, 2018].
+Do oceny i porównania użyteczności obu metod zastosowano kwestionariusz SUS (*System Usability Scale*) opracowany przez Brooke'a [1996]. SUS jest jednym z najszerzej stosowanych standaryzowanych narzędzi oceny użyteczności systemów informatycznych, o dobrze udokumentowanej rzetelności i trafności [Bangor i in., 2008; Lewis i Sauro, 2018].
 
 Kwestionariusz składa się z 10 stwierdzeń ocenianych na pięciostopniowej skali Likerta (1 — zdecydowanie się nie zgadzam, 5 — zdecydowanie się zgadzam). Stwierdzenia naprzemiennie sformułowane są pozytywnie i negatywnie, co zapobiega tendencji do automatycznego zaznaczania skrajnych odpowiedzi.
 
@@ -295,7 +296,7 @@ Wynik SUS mieści się w zakresie 0-100 punktów i interpretowany jest następuj
 - 68-80: dobra użyteczność (powyżej średniej, która w bazach porównawczych wynosi ok. 68 punktów);
 - powyżej 80: wysoka użyteczność (górne ok. 10% wyników).
 
-Na potrzeby badania kwestionariusz SUS przetłumaczono na język polski, zachowując oryginalną strukturę 10 stwierdzeń.
+Na potrzeby badania kwestionariusz SUS przetłumaczono na język polski, zachowując oryginalną strukturę 10 stwierdzeń. Stwierdzenia sformułowano neutralnie („to narzędzie”), tak aby ten sam kwestionariusz mógł ocenić zarówno aplikację, jak i papierowe formularze. Uczestnik wypełniał SUS po każdej sesji, dla metody właśnie zastosowanej. Ocena metody w drugiej sesji następuje już po doświadczeniu z drugą metodą, co może wpływać na wynik; ten efekt okresu uwzględnia model mieszany (podrozdział 3.7.4).
 
 ### 3.4.8. Rola Dyspozytora Medycznego (DM) w eksperymencie
 
@@ -517,13 +518,15 @@ Dla porównania wyników między metodami (w schemacie crossover) zastosowano:
 - **Test t-Studenta dla prób zależnych** (*paired t-test*) — w przypadku spełnienia założenia o normalności rozkładu różnic. Test ten porównuje średnie wartości dwóch pomiarów wykonanych na tych samych uczestnikach, co odpowiada schematowi crossover.
 - **Test Wilcoxona** (*Wilcoxon signed-rank test*) — nieparametryczny odpowiednik testu t, stosowany w przypadku niespełnienia założenia normalności.
 
+Wynik SUS (H4) porównywano tymi samymi testami dla prób zależnych. Uzupełniająco wynik SUS aplikacji porównano z wartością 68 punktów testem t dla jednej próby.
+
 Trafność klasyfikacji (H2) i poprawność dokumentacji (H3, WPD) wyrażone są jako odsetek na uczestnika w każdej sesji, dlatego porównywano je tymi samymi testami dla prób zależnych (test t lub Wilcoxona), a nie testem McNemara, który dotyczy pojedynczej dychotomicznej obserwacji na osobę. Uzupełniająco, dla analizy błędów na poziomie pojedynczych przypadków, zastosowano uogólniony liniowy model mieszany (regresja logistyczna z losowym efektem uczestnika), uwzględniający to, że 12 przypadków od jednej osoby nie jest niezależnych.
 
 Dodatkowo obliczono:
 - **Rozmiar efektu** (d Cohena dla prób zależnych, d_z; dla testu Wilcoxona r = Z/√N) — w celu oceny praktycznego znaczenia różnic;
 - **95% przedział ufności** dla różnicy średnich.
 
-**Analiza wrażliwości.** Dla miar głównych (t_suma, trafność, WPD) wyniki testu dla prób zależnych potwierdzono liniowym modelem mieszanym z efektami stałymi metody, okresu (sesja 1 / sesja 2) i scenariusza (1 / 2) oraz losowym efektem uczestnika. Model ten wykorzystuje zrównoważenie czterech sekwencji (podrozdział 3.4.2) i pozwala oszacować efekt metody po uwzględnieniu efektu uczenia się i różnicy trudności scenariuszy.
+**Analiza wrażliwości.** Dla miar głównych (t_suma, trafność, WPD, SUS) wyniki testu dla prób zależnych potwierdzono liniowym modelem mieszanym z efektami stałymi metody, okresu (sesja 1 / sesja 2) i scenariusza (1 / 2) oraz losowym efektem uczestnika. Model ten wykorzystuje zrównoważenie czterech sekwencji (podrozdział 3.4.2) i pozwala oszacować efekt metody po uwzględnieniu efektu uczenia się i różnicy trudności scenariuszy.
 
 **Miary drugorzędowe.** Czasy poszczególnych faz (t_A, t_C1, t_C2, t_D), WPD-ręczny i kompletność dokumentacji analizowano jako miary drugorzędowe. Aby ograniczyć ryzyko fałszywie dodatnich wyników przy wielu porównaniach, w obrębie rodziny czasów faz zastosowano poprawkę Holma.
 
