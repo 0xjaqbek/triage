@@ -4,7 +4,7 @@
 
 ### 2.1.1. Pojęcie zdarzenia masowego
 
-Zdarzenie masowe (ang. *mass casualty incident*, MCI) definiowane jest jako sytuacja, w której liczba poszkodowanych przekracza bieżące możliwości ratownicze dostępnych sił i środków systemu ochrony zdrowia [Koenig i Schultz, 2010]. Kluczowym elementem tej definicji jest nie tyle bezwzględna liczba ofiar, ile dysproporcja między zapotrzebowaniem na pomoc medyczną a zdolnością systemu do jej udzielenia. Zdarzenie, w którym poszkodowanych jest pięciu pacjentów, może zostać zakwalifikowane jako masowe, jeśli na miejscu obecny jest tylko jeden zespół ratownictwa medycznego, podczas gdy zdarzenie z dwudziestoma poszkodowanymi w dużym ośrodku miejskim może zostać obsłużone w ramach standardowych procedur [Auf der Heide, 2006].
+Zdarzenie masowe (ang. *mass casualty incident*, MCI) definiowane jest jako sytuacja, w której liczba poszkodowanych przekracza bieżące możliwości ratownicze dostępnych sił i środków systemu ochrony zdrowia [Koenig i Schultz, 2016]. Kluczowym elementem tej definicji jest nie tyle bezwzględna liczba ofiar, ile dysproporcja między zapotrzebowaniem na pomoc medyczną a zdolnością systemu do jej udzielenia. Zdarzenie, w którym poszkodowanych jest pięciu pacjentów, może zostać zakwalifikowane jako masowe, jeśli na miejscu obecny jest tylko jeden zespół ratownictwa medycznego, podczas gdy zdarzenie z dwudziestoma poszkodowanymi w dużym ośrodku miejskim może zostać obsłużone w ramach standardowych procedur [Auf der Heide, 2006].
 
 W polskim systemie ratownictwa medycznego pojęcie zdarzenia masowego zostało zdefiniowane w ustawie z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz.U. 2006 Nr 191, poz. 1410 z późn. zm.) oraz w wytycznych Ministerstwa Zdrowia dotyczących organizacji działań ratowniczych. Zgodnie z polskimi regulacjami zdarzenie masowe to sytuacja, w której liczba osób poszkodowanych lub zagrożonych jest większa niż możliwości pomocy ze strony podmiotów działających na co dzień w systemie Państwowego Ratownictwa Medycznego na danym terenie.
 
@@ -20,7 +20,7 @@ Zdarzenia masowe klasyfikuje się według kilku kryteriów. Ze względu na przyc
 
 **Zdarzenia intencjonalne** — ataki terrorystyczne, strzelaniny masowe, zamachy bombowe. Choć w Polsce incydenty tego typu są relatywnie rzadkie, zagrożenie terrorystyczne pozostaje realne, a systemy ratownicze muszą być przygotowane na tego rodzaju scenariusze.
 
-Ze względu na skalę zdarzenia masowe dzieli się na [Koenig i Schultz, 2010]:
+Ze względu na skalę zdarzenia masowe dzieli się na [Koenig i Schultz, 2016]:
 
 - **Zdarzenia małe** (5-25 poszkodowanych) — najczęstsze, możliwe do obsłużenia siłami regionalnego systemu ratownictwa;
 - **Zdarzenia średnie** (25-100 poszkodowanych) — wymagające uruchomienia rezerw i wzajemnej pomocy sąsiednich jednostek;
@@ -28,7 +28,7 @@ Ze względu na skalę zdarzenia masowe dzieli się na [Koenig i Schultz, 2010]:
 
 ### 2.1.3. Epidemiologia zdarzeń masowych w Polsce i na świecie
 
-Dane epidemiologiczne dotyczące zdarzeń masowych są fragmentaryczne, co wynika z braku jednolitego systemu rejestracji na poziomie globalnym. Baza danych EM-DAT (Emergency Events Database) prowadzona przez Centre for Research on the Epidemiology of Disasters (CRED) rejestruje zdarzenia o co najmniej 10 ofiarach śmiertelnych lub 100 poszkodowanych. Według tych danych w latach 2000-2023 odnotowano na świecie ponad 9000 znaczących katastrof, w których zginęło łącznie ponad 1,2 miliona osób [CRED, 2024].
+Dane epidemiologiczne dotyczące zdarzeń masowych są fragmentaryczne, co wynika z braku jednolitego systemu rejestracji na poziomie globalnym. Baza danych EM-DAT (Emergency Events Database) prowadzona przez Centre for Research on the Epidemiology of Disasters (CRED) rejestruje zdarzenia spełniające co najmniej jedno z kryteriów: co najmniej 10 ofiar śmiertelnych, co najmniej 100 osób poszkodowanych, ogłoszenie stanu nadzwyczajnego lub wezwanie pomocy międzynarodowej [Delforge i in., 2025].
 
 W kontekście europejskim szczególne znaczenie mają zdarzenia komunikacyjne i terrorystyczne. Ataki w Madrycie (2004, 191 zabitych, ponad 1800 rannych), Londynie (2005, 56 zabitych, ponad 700 rannych), Paryżu (2015, 130 zabitych, ponad 400 rannych) oraz Nicei (2016, 86 zabitych, ponad 400 rannych) stanowiły bezprecedensowe wyzwania dla systemów ratownictwa medycznego i ujawniły zarówno mocne strony, jak i słabości istniejących procedur segregacji [Aylwin i in., 2006; Lagadec, 2009].
 
@@ -73,22 +73,22 @@ W większości współczesnych systemów triage stosowany jest czterokolorowy sy
 | T3 | Zielony | Minimalny | Poszkodowani z niewielkimi obrażeniami, mogący oczekiwać na pomoc lub nawet pomagać innym (*walking wounded*) |
 | T4 | Czarny | Oczekujący/Zgon | Poszkodowani, u których rokowanie jest złe mimo leczenia, lub u których stwierdzono zgon |
 
-Podział ten, choć uniwersalny w swoich podstawach, różni się w szczegółach w zależności od zastosowanego systemu i tradycji danego kraju. W niektórych systemach stosuje się dodatkową piątą kategorię (niebieską) dla poszkodowanych, którzy mogą być ewakuowani bez opieki medycznej [Jenkins i in., 2008].
+Podział ten, choć uniwersalny w swoich podstawach, różni się w szczegółach w zależności od zastosowanego systemu i tradycji danego kraju. W niektórych systemach stosuje się dodatkową piątą kategorię (niebieską) dla poszkodowanych z obrażeniami, przy których przeżycie jest mało prawdopodobne przy dostępnych zasobach (ang. *expectant*); taką odrębną kategorię przewiduje m.in. system SALT [SALT Mass Casualty Triage, 2008].
 
 ## 2.3. Algorytm START i jego warianty
 
 ### 2.3.1. Geneza algorytmu START
 
-Algorytm START (*Simple Triage and Rapid Treatment*) został opracowany w 1983 roku przez personel Hoag Hospital i Newport Beach Fire Department w Kalifornii (USA). Jego twórcami byli dr Michael Villaire i Jim Benson [Benson i in., 1996]. Algorytm powstał w odpowiedzi na potrzebę prostego, powtarzalnego narzędzia segregacyjnego, które mogłoby być stosowane nie tylko przez lekarzy, ale również przez ratowników medycznych, strażaków i inny personel pierwszego reagowania.
+Algorytm START (*Simple Triage and Rapid Treatment*) został opracowany w 1983 roku przez personel Hoag Hospital i Newport Beach Fire Department w Kalifornii (USA). [Benson i in., 1996]. Algorytm powstał w odpowiedzi na potrzebę prostego, powtarzalnego narzędzia segregacyjnego, które mogłoby być stosowane nie tylko przez lekarzy, ale również przez ratowników medycznych, strażaków i inny personel pierwszego reagowania.
 
-Głównym założeniem START było stworzenie systemu, w którym decyzje segregacyjne podejmowane są na podstawie obiektywnych, łatwych do oceny parametrów fizjologicznych, a nie na podstawie rozpoznania czy subiektywnej oceny ciężkości obrażeń. Algorytm miał być na tyle prosty, aby mógł być stosowany w warunkach ekstremalnego stresu i chaosu, typowych dla zdarzeń masowych [Super, 1984].
+Głównym założeniem START było stworzenie systemu, w którym decyzje segregacyjne podejmowane są na podstawie obiektywnych, łatwych do oceny parametrów fizjologicznych, a nie na podstawie rozpoznania czy subiektywnej oceny ciężkości obrażeń. Algorytm miał być na tyle prosty, aby mógł być stosowany w warunkach ekstremalnego stresu i chaosu, typowych dla zdarzeń masowych [Benson i in., 1996].
 
 ### 2.3.2. Opis algorytmu START
 
 Algorytm START opiera się na sekwencyjnej ocenie czterech parametrów fizjologicznych:
 
 **Krok 1: Zdolność poruszania się (chodzenia)**
-Pierwszym krokiem jest identyfikacja poszkodowanych zdolnych do samodzielnego chodzenia. Ratownik wydaje głośne polecenie: „Kto może chodzić, proszę podejść do [wskazanego miejsca]". Osoby, które są w stanie wstać i przemieszczać się samodzielnie, klasyfikowane są jako T3 (zielone, minimalne obrażenia). Ten prosty krok pozwala na szybką segregację często znacznej części poszkodowanych — w typowych zdarzeniach masowych osoby z kategorii T3 stanowią 40-60% ogółu poszkodowanych [Super, 1984].
+Pierwszym krokiem jest identyfikacja poszkodowanych zdolnych do samodzielnego chodzenia. Ratownik wydaje głośne polecenie: „Kto może chodzić, proszę podejść do [wskazanego miejsca]". Osoby, które są w stanie wstać i przemieszczać się samodzielnie, klasyfikowane są jako T3 (zielone, minimalne obrażenia). Ten prosty krok pozwala szybko wyodrębnić często znaczną część poszkodowanych i skierować uwagę ratowników na osoby, które nie mogą się poruszać [Benson i in., 1996].
 
 **Krok 2: Ocena oddechu**
 U pacjentów niechodzących oceniany jest oddech. Jeśli pacjent nie oddycha, ratownik podejmuje jednorazową próbę udrożnienia dróg oddechowych (odchylenie głowy, uniesienie żuchwy). Jeśli po udrożnieniu pacjent zaczyna oddychać — klasyfikowany jest jako T1 (czerwony). Jeśli mimo udrożnienia nie oddycha — klasyfikowany jest jako T4 (czarny, zgon). Jeśli pacjent oddycha spontanicznie, oceniana jest częstość oddechów. Częstość powyżej 30 oddechów na minutę kwalifikuje pacjenta jako T1 (czerwony).
@@ -105,13 +105,13 @@ Algorytm START jest najszerzej stosowanym i najlepiej przebadanym systemem segre
 
 Kluczowe wyniki badań walidacyjnych:
 
-**Czułość i swoistość.** Garner i współpracownicy [2001] w retrospektywnej analizie danych z australijskiego rejestru urazów wykazali, że algorytm START osiąga czułość 85% i swoistość 86% w identyfikacji pacjentów wymagających natychmiastowej interwencji. Badanie Bhalla i współpracowników [2015] na danych z ponad 100 tysięcy pacjentów urazowych wykazało czułość 84% przy swoistości 91%.
+**Czułość i swoistość.** Garner i współpracownicy [2001] w retrospektywnej analizie 1144 dorosłych pacjentów przywiezionych do dwóch australijskich centrów urazowych wykazali, że algorytm START osiąga czułość 85% i swoistość 86% w identyfikacji pacjentów w stanie krytycznym (dla porównania CareFlight: 82% i 96%). Bhalla i współpracownicy [2015] w retrospektywnej analizie dokumentacji 100 pacjentów urazowych stwierdzili, że START przypisał właściwą kategorię 55 pacjentom (12 przypadków overtriage, 33 undertriage), a SALT 65 pacjentom; czułość i swoistość dla poszczególnych kategorii wahały się odpowiednio od 0% do 92% i od 55% do 100%, a autorzy uznali, że żadna z metod nie przewidywała dobrze wyniku klinicznego.
 
-**Overtriage i undertriage.** Jednym z głównych problemów algorytmu START jest tendencja do overtriage (nadklasyfikacji), czyli przypisywania pacjentom wyższego priorytetu niż wymagałby tego ich rzeczywisty stan. Wskaźnik overtriage szacowany jest na 30-50% [Jenkins i in., 2008]. Choć overtriage jest generalnie bezpieczniejszy niż undertriage (niedoklasyfikacja), prowadzi do nieefektywnego wykorzystania ograniczonych zasobów. Wskaźnik undertriage jest niższy i wynosi 5-15%, ale jego konsekwencje są poważniejsze — pacjent zakwalifikowany zbyt nisko może nie otrzymać pomocy na czas.
+**Overtriage i undertriage.** Jednym z głównych problemów algorytmu START jest tendencja do overtriage (nadklasyfikacji), czyli przypisywania pacjentom wyższego priorytetu niż wymagałby tego ich rzeczywisty stan. Kahn i współpracownicy [2009] porównali segregację START przeprowadzoną w terenie po katastrofie kolejowej z 2003 roku z kategoriami wynikającymi z rzeczywistego przebiegu leczenia (148 poszkodowanych): 79 osób (53%) zostało nadklasyfikowanych, a 3 (2%) niedoklasyfikowane; żadna kategoria nie osiągnęła jednocześnie 90% czułości i 90% swoistości. W badaniu Honga i współpracowników [2017] 71,0% poszkodowanych przypisano do właściwej kategorii, overtriage wyniósł łącznie 23,3% (17,9% o jedną kategorię i 5,4% o dwie), a undertriage 5,8%. Choć overtriage jest generalnie bezpieczniejszy niż undertriage (niedoklasyfikacja), prowadzi do nieefektywnego wykorzystania ograniczonych zasobów. Undertriage występuje rzadziej, ale jego konsekwencje są poważniejsze — pacjent zakwalifikowany zbyt nisko może nie otrzymać pomocy na czas.
 
 ### 2.3.4. Algorytm JumpSTART
 
-Algorytm JumpSTART został opracowany przez dr Lou Romig w 2002 roku jako modyfikacja algorytmu START dostosowana do populacji pediatrycznej (dzieci do 8. roku życia). Główne różnice w stosunku do START obejmują [Romig, 2002]:
+Algorytm JumpSTART został opracowany przez dr Lou Romig w 1995 roku jako modyfikacja algorytmu START dostosowana do populacji pediatrycznej (dzieci do 8. roku życia). Główne różnice w stosunku do START obejmują [Romig, 2002]:
 
 - odmienny próg częstości oddechów (15-45/min jako norma dla dzieci);
 - dodanie kroku polegającego na wykonaniu 5 oddechów ratunkowych u dziecka bezdechu przed klasyfikacją jako T4;
@@ -250,11 +250,11 @@ Jednocześnie cyfryzacja segregacji napotyka istotne bariery:
 
 Na rynku i w literaturze naukowej zidentyfikowano szereg rozwiązań cyfrowych wspierających segregację medyczną w zdarzeniach masowych. Poniżej przedstawiono przegląd najistotniejszych z nich.
 
-**WIISARD (Wireless Internet Information System for Medical Response in Disasters)** — system opracowany na University of California, San Diego, łączący elektroniczne karty triage z bezprzewodową siecią komunikacji. System wykorzystuje znaczniki RFID przypisane poszkodowanym i umożliwia śledzenie ich lokalizacji i statusu w czasie rzeczywistym [Lenert i in., 2005]. Jest to rozwiązanie zaawansowane technologicznie, ale wymaga dedykowanej infrastruktury (czytniki RFID, serwer), co ogranicza jego zastosowanie w warunkach polowych.
+**WIISARD (Wireless Internet Information System for Medical Response in Disasters)** — system opracowany na University of California, San Diego, łączący elektroniczne karty triage z bezprzewodową siecią komunikacji. System wykorzystuje elektroniczne znaczniki przypisane poszkodowanym i umożliwia śledzenie ich lokalizacji i statusu w czasie rzeczywistym [Lenert i in., 2011]. Jest to rozwiązanie zaawansowane technologicznie, ale wymaga dedykowanej infrastruktury (czytniki RFID, serwer), co ogranicza jego zastosowanie w warunkach polowych.
 
 **Elektroniczny kreator START — badanie Bolduc i współpracowników [2018]** — w badaniu symulacyjnym z udziałem ratowników medycznych, lekarzy i pielęgniarek porównano segregację START wykonywaną za pomocą narzędzia elektronicznego i metodą ręczną. Trafność obu metod była zbliżona (83% vs 80%, różnica nieistotna statystycznie), a ratownicy medyczni segregowali metodą ręczną średnio o 8,4 s szybciej. Autorzy sugerują, że szybkość zależy bardziej od wprawy w posługiwaniu się daną metodą niż od samej metody. Większość uczestników preferowała jednak metodę elektroniczną. Jest to jedno z nielicznych badań bezpośrednio porównujących cyfrową i papierową segregację START i stanowi istotny punkt odniesienia dla niniejszej pracy.
 
-**CESIRA (Centro Situacional de Respuesta a Accidentes)** — hiszpański system zarządzania zdarzeniami masowymi, integrujący moduł segregacji z GPS, komunikacją i koordynacją zasobów [Castro Delgado i in., 2016]. Rozwiązanie o charakterze systemowym, wymagające wdrożenia na poziomie instytucjonalnym.
+**META (Modelo Extrahospitalario de Triaje Avanzado)** — hiszpańska metoda zaawansowanej segregacji przedszpitalnej w zdarzeniach masowych, opracowana przez zespół ekspertów jako rozwinięcie segregacji podstawowej o kryteria anatomiczne i decyzje dotyczące stabilizacji oraz ewakuacji [Arcos González i in., 2016]. Jest to metoda organizacyjna, a nie narzędzie cyfrowe, ale pokazuje kierunek ujednolicania dokumentacji i decyzji na poziomie krajowym.
 
 **iTriage** — jedna z pierwszych komercyjnych aplikacji mobilnych do segregacji medycznej, dostępna w USA. Aplikacja nie była jednak dedykowana zdarzeniom masowym, lecz segregacji na szpitalnych oddziałach ratunkowych.
 
@@ -304,29 +304,6 @@ Powyższe przesłanki uzasadniają postawienie pytania badawczego: *Czy cyfrowa 
 
 **Uwaga dla autora:** Bibliografia wymaga uzupełnienia i weryfikacji na podstawie pełnotekstowego dostępu do cytowanych źródeł. Zalecane bazy: PubMed, Google Scholar, Polska Bibliografia Lekarska, BazTech. Poniżej zestawiono sugerowane pozycje bibliograficzne do weryfikacji.
 
-### Sugerowana bibliografia do rozdziału 2
+### Bibliografia
 
-1. Auf der Heide, E. (2006). The importance of evidence-based disaster planning. *Annals of Emergency Medicine*, 47(1), 34-49.
-2. Aylwin, C.J. i in. (2006). Reduction in critical mortality in urban mass casualty incidents: analysis of triage, surge, and resource use after the London bombings on July 7, 2005. *The Lancet*, 368(9554), 2219-2225.
-3. Benson, M., Koenig, K.L., Schultz, C.H. (1996). Disaster triage: START, then SAVE — a new method of dynamic triage for victims of a catastrophic earthquake. *Prehospital and Disaster Medicine*, 11(2), 117-124.
-4. Bhalla, M.C. i in. (2015). Prehospital mass casualty triage training: a comparison of two programs. *American Journal of Disaster Medicine*, 10(2), 117-121.
-5. Bolduc, C., Maghraby, N., Fok, P., Luong, T.M., Homier, V. (2018). Comparison of electronic versus manual mass-casualty incident triage. *Prehospital and Disaster Medicine*, 33(3), 273-278. https://doi.org/10.1017/S1049023X1800033X
-6. Boulos, M.N.K. i in. (2011). How smartphones are changing the face of mobile and participatory healthcare: an overview, with example from eCAALYX. *BioMedical Engineering OnLine*, 10(1), 24.
-7. Castro Delgado, R. i in. (2016). A new approach to mass casualty triage management. *Prehospital and Disaster Medicine*, 31(S1), S52.
-8. Ciottone, G.R. (Red.). (2016). *Ciottone's Disaster Medicine* (wyd. 2). Elsevier.
-9. CRED (2024). *EM-DAT: The International Disaster Database*. Centre for Research on the Epidemiology of Disasters.
-10. Garner, A. i in. (2001). Comparative analysis of multiple-casualty incident triage algorithms. *Annals of Emergency Medicine*, 38(5), 541-548.
-11. Hodgetts, T.J., Mackway-Jones, K. (2002). *Major Incident Medical Management and Support*. BMJ Books.
-12. Iserson, K.V., Moskop, J.C. (2007). Triage in medicine, part I: concept, history, and types. *Annals of Emergency Medicine*, 49(3), 275-281.
-13. Jenkins, J.L. i in. (2008). Mass-casualty triage: time for an evidence-based approach. *Prehospital and Disaster Medicine*, 23(1), 3-8.
-14. Kennedy, K. i in. (1996). Triage: techniques and applications in decision making. *Annals of Emergency Medicine*, 28(2), 136-144.
-15. Koenig, K.L., Schultz, C.H. (Red.). (2010). *Koenig and Schultz's Disaster Medicine: Comprehensive Principles and Practices*. Cambridge University Press.
-16. Lagadec, P. (2009). A new cosmology of risks and crises: time for a radical shift in paradigm and practice. *Review of Policy Research*, 26(4), 473-486.
-17. Lenert, L.A. i in. (2005). Design and evaluation of a wireless electronic health records system for field care in mass casualty settings. *Journal of the American Medical Informatics Association*, 12(6), 678-685.
-18. Lerner, E.B. i in. (2008). Mass casualty triage: an evaluation of the data and development of a proposed national guideline. *Disaster Medicine and Public Health Preparedness*, 2(S1), S25-S34.
-19. Risavi, B.L. i in. (2001). A two-hour intervention using START improves prehospital triage of mass casualty incidents. *Prehospital Emergency Care*, 5(2), 197-199.
-20. Romig, L.E. (2002). Pediatric triage: a system to JumpSTART your triage of young patients at MCIs. *JEMS*, 27(7), 52-63.
-21. Super, G. (1984). *START: Simple Triage and Rapid Treatment Plan*. Hoag Hospital/Newport Beach Fire Department.
-22. Ministerstwo Zdrowia (2024). *Procedura postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych*, wersja 2.3. Warszawa, 15 czerwca 2024 r. Zatwierdzona przez Marka Kosa, Podsekretarza Stanu.
-23. WHO (2007). *Mass Casualty Management Systems: Strategies and Guidelines for Building Health Sector Capacity*. World Health Organization.
-24. WHO (2016). *Global diffusion of eHealth: making universal health coverage achievable*. World Health Organization.
+Pełna, zweryfikowana lista źródeł całej pracy (z DOI) znajduje się w pliku [bibliografia.md](bibliografia.md).

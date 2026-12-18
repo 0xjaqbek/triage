@@ -6,7 +6,7 @@ Celem niniejszej pracy było porównanie efektywności cyfrowego systemu wspomag
 
 Uzasadnienie podjęcia badania wynika z przesłanek zidentyfikowanych w przeglądzie literatury (rozdział 2):
 
-1. Algorytm START, choć ugruntowany w praktyce, charakteryzuje się znaczącymi wskaźnikami overtriage (30-50%) i undertriage (5-15%), których jednym ze źródeł jest błąd ludzki wynikający ze stresu, zmęczenia i niedostatecznego doświadczenia [Jenkins i in., 2008].
+1. Algorytm START, choć ugruntowany w praktyce, charakteryzuje się znaczącymi wskaźnikami overtriage (w badaniach ok. 23–53%) i undertriage (ok. 2–6%) [Kahn i in., 2009; Hong i in., 2017], których jednym ze źródeł jest błąd ludzki wynikający ze stresu, zmęczenia i niedostatecznego doświadczenia [Risavi i in., 2001].
 2. Obowiązująca *Procedura postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych* (MZ v2.3, 2024) definiuje obowiązkowe narzędzia dokumentacyjne — Tabelę Dyslokacji Poszkodowanych, Tabelę Szpitali i Raport GDM — które funkcjonują wyłącznie w formie papierowej, co stanowi potencjalne ograniczenie operacyjne.
 3. Cyfryzacja procesu segregacji i dokumentacji ma potencjał do standaryzacji, automatyzacji i usprawnienia raportowania, lecz brakuje badań porównawczych oceniających ten potencjał w kontekście polskiego systemu ratownictwa medycznego i obowiązujących regulacji.
 4. Istniejące rozwiązania cyfrowe nie spełniają łącznie wszystkich wymagań praktyki polowej (kompletność funkcjonalna, praca offline, dostępność w języku polskim, bezpłatność) ani nie realizują funkcjonalności odpowiadającej narzędziom z Procedury MZ v2.3.
@@ -280,15 +280,15 @@ Maksymalny wynik: 10 punktów. Lista została opracowana bezpośrednio na podsta
 
 ### 3.4.7. Kwestionariusz SUS (System Usability Scale)
 
-Do oceny użyteczności aplikacji TRIAGE MCI zastosowano kwestionariusz SUS (*System Usability Scale*) opracowany przez Brooke'a [1996]. SUS jest jednym z najszerzej stosowanych standaryzowanych narzędzi oceny użyteczności systemów informatycznych, walidowanym w ponad 1300 badaniach [Bangor i in., 2009].
+Do oceny użyteczności aplikacji TRIAGE MCI zastosowano kwestionariusz SUS (*System Usability Scale*) opracowany przez Brooke'a [1996]. SUS jest jednym z najszerzej stosowanych standaryzowanych narzędzi oceny użyteczności systemów informatycznych, o dobrze udokumentowanej rzetelności i trafności [Bangor i in., 2008; Lewis i Sauro, 2018].
 
 Kwestionariusz składa się z 10 stwierdzeń ocenianych na pięciostopniowej skali Likerta (1 — zdecydowanie się nie zgadzam, 5 — zdecydowanie się zgadzam). Stwierdzenia naprzemiennie sformułowane są pozytywnie i negatywnie, co zapobiega tendencji do automatycznego zaznaczania skrajnych odpowiedzi.
 
-Wynik SUS mieści się w zakresie 0-100 punktów i interpretowany jest następująco [Bangor i in., 2009]:
+Wynik SUS mieści się w zakresie 0-100 punktów i interpretowany jest następująco [Bangor i in., 2008; Lewis i Sauro, 2018]:
 - poniżej 50: niska użyteczność (nieakceptowalna);
-- 50-68: marginalna użyteczność;
-- 68-80: dobra użyteczność;
-- powyżej 80: wysoka użyteczność (doskonała).
+- 50-68: marginalna użyteczność (poniżej średniej);
+- 68-80: dobra użyteczność (powyżej średniej, która w bazach porównawczych wynosi ok. 68 punktów);
+- powyżej 80: wysoka użyteczność (górne ok. 10% wyników).
 
 Na potrzeby badania kwestionariusz SUS przetłumaczono na język polski, zachowując oryginalną strukturę 10 stwierdzeń.
 

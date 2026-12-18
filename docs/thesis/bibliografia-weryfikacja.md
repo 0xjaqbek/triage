@@ -90,3 +90,26 @@ Super 1984 (START), Hodgetts i Mackway-Jones 2002, Ciottone 2016, WHO 2007, WHO 
 2. Przepisać zdania oparte na nieistniejących źródłach, zwłaszcza rozdz. 6.1.1 (Cone/Killeen) i uzasadnienie H1 w rozdz. 1.3 (Kirsch).
 3. Sprawdzić w pełnych tekstach liczby: overtriage 30–50% i undertriage 5–15% (Jenkins 2008).
 4. Ujednolicić listę bibliografii: usunąć nagłówek „Sugerowana”, dopisać brakujące pozycje, przy każdej podać DOI.
+
+## 6. Stan po poprawkach — część 2 (18.12.2026)
+
+Wszystkie poniższe zmiany są już w tekście. Pełna lista źródeł jest teraz w [bibliografia.md](bibliografia.md) (34 pozycje z DOI, 6 bez DOI). W rozdziale 2 zamiast „Sugerowanej bibliografii” jest odnośnik do tego pliku.
+
+**Liczby „Jenkinsa”.** Praca Jenkinsa i in. (2008) nie podaje odsetków overtriage ani undertriage. Zastąpiono je danymi z Kahn i in. (2009): overtriage 53%, undertriage 2% po katastrofie kolejowej, oraz Hong i in. (2017): overtriage 23,3%, undertriage 5,8%. Zdanie o „niebieskiej kategorii” (też przypisane Jenkinsowi) zastąpiono opisem kategorii *expectant* w SALT.
+
+**Książki i dokumenty — znalezione DOI.** MIMMS (wyd. 2, BMJ Books/Wiley), Koenig i Schultz (wyd. 2, 2016), Ciottone 2016 (rozdział wprowadzający), Nielsen 1993 (rozdział „What is usability?”), Brooke 1996 (rozdział SUS), EM-DAT (artykuł Delforge i in., 2025, zamiast samej bazy).
+
+**Bez DOI (decyzja promotora):** ACS 2014, Procedura MZ v2.3 (URL), Rogers 2003 (ISBN), Romig 2002 (PMID), WHO 2007 i WHO 2016 (ISBN + URL). Super 1984 usunięto: cytaty zastąpiono Bensonem i in. (1996).
+
+**Poprawione opisy i zdania.**
+- Bhalla 2015: to przegląd 100 kart pacjentów (nie 100 tys.); podano rzeczywiste wyniki (START 55/100, SALT 65/100).
+- Garner 2001: dopisano liczbę pacjentów (1144) i wyniki CareFlight.
+- Lenert: rok 2011, JAMIA 18(6); „znaczniki RFID” zmienione na „elektroniczne znaczniki”.
+- Castro Delgado 2016 („CESIRA”): nie znaleziono takiego systemu. Zastąpiono metodą META (Arcos González i in., 2016).
+- ACS 2014: progi to undertriage <5% i overtriage 25–35% (nie „do 50%”), i dotyczą segregacji urazowej, nie zdarzeń masowych.
+- Zapata 2015: przegląd nie podaje „zakresu SUS 65–78”; zdanie przepisano na to, co przegląd faktycznie mówi.
+- SUS: Bangor 2009 (bez DOI) zastąpiony przez Bangor 2008 i Lewis i Sauro 2018; próg 68 to średni wynik SUS w bazach porównawczych.
+- EM-DAT: usunięto niezweryfikowane liczby (9000 katastrof, 1,2 mln ofiar), zostały kryteria rejestracji.
+- START: usunięto niezweryfikowany odsetek T3 „40–60%”; JumpSTART opracowano w 1995 r. (artykuł Romig z 2002 r. go opisuje).
+
+- START: usunięto niepotwierdzone zdanie, że twórcami byli „dr Michael Villaire i Jim Benson”; zostało, że algorytm opracowały Hoag Hospital i straż pożarna Newport Beach.
