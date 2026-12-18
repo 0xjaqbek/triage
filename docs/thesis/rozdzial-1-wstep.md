@@ -18,11 +18,11 @@ Głównym celem niniejszej pracy jest porównanie efektywności cyfrowego system
 
 Cele szczegółowe obejmują:
 
-1. Porównanie czasu potrzebnego do przeprowadzenia segregacji, dyslokacji i sporządzenia raportu ze zdarzenia przy zastosowaniu aplikacji TRIAGE MCI i metody papierowej.
+1. Porównanie całkowitego czasu realizacji zadań KAM (segregacja, dyslokacja i sporządzenie dokumentacji zdarzenia) oraz czasu poszczególnych faz przy zastosowaniu aplikacji TRIAGE MCI i metody papierowej.
 
 2. Porównanie trafności klasyfikacji segregacyjnej (zgodności z kluczem referencyjnym) między obiema metodami.
 
-3. Porównanie kompletności raportu ze zdarzenia z wymaganiami Raportu GDM [zał. nr 14 Procedury MZ v2.3] przy zastosowaniu aplikacji i metody papierowej.
+3. Porównanie jakości dokumentacji zdarzenia (Tabela Dyslokacji Poszkodowanych, Tabela Szpitali, Raport z przebiegu zdarzenia — zał. nr 12–14 Procedury MZ v2.3), mierzonej przede wszystkim poprawnością danych, czyli ich zgodnością z rzeczywistym przebiegiem sesji, a uzupełniająco kompletnością, przy zastosowaniu aplikacji i metody papierowej.
 
 4. Ocenę użyteczności aplikacji TRIAGE MCI z perspektywy użytkowników (ratowników medycznych i studentów ratownictwa) z wykorzystaniem standaryzowanego kwestionariusza SUS.
 
@@ -32,17 +32,17 @@ Cele szczegółowe obejmują:
 
 Na podstawie przesłanek wynikających z przeglądu literatury sformułowano następujące hipotezy:
 
-**H1 (hipoteza główna):** Zastosowanie aplikacji TRIAGE MCI istotnie skraca średni czas segregacji poszkodowanych w porównaniu z metodą tradycyjną.
+**H1 (hipoteza główna):** Całkowity czas realizacji zadań KAM (t_suma: segregacja, dyslokacja i sporządzenie dokumentacji zdarzenia) różni się istotnie między aplikacją TRIAGE MCI a metodą papierową.
 
-Uzasadnienie: Algorytm zaimplementowany w aplikacji prowadzi użytkownika krok po kroku, eliminując czas potrzebny na przypominanie sobie kolejności kroków i kryteriów. Automatyczna klasyfikacja po udzieleniu odpowiedzi TAK/NIE jest szybsza niż ręczne przypisywanie kategorii. Ponadto automatyczne generowanie raportu eliminuje czasochłonny etap ręcznego dokumentowania wyników [Kirsch i in., 2012].
+Uzasadnienie: Na czas pracy z aplikacją działają dwa przeciwne mechanizmy. Z jednej strony kreator START prowadzi użytkownika krok po kroku, klasyfikacja następuje automatycznie, a dokumenty zdarzenia (zał. nr 12–14) są generowane z danych zebranych w trakcie akcji, co eliminuje ręczne przepisywanie [Kirsch i in., 2012]. Z drugiej strony uczestnicy używają aplikacji po raz pierwszy, po krótkim instruktażu, a obsługa ekranu dotykowego i bardziej szczegółowa dokumentacja pacjenta (diagram obrażeń, płeć, wiek) mogą wydłużać fazę segregacji. Ponieważ kierunek wypadkowego efektu nie jest oczywisty, hipotezę sformułowano jako niekierunkową. Miarą główną jest czas całkowity, a czasy poszczególnych faz (segregacja, dyslokacja, dokumentacja) analizowane są jako miary drugorzędowe, co pozwala ustalić, w której fazie każda z metod ma przewagę.
 
 **H2:** Trafność klasyfikacji segregacyjnej jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
 
 Uzasadnienie: Algorytm w aplikacji jest realizowany zawsze w pełnej, prawidłowej sekwencji, co eliminuje ryzyko pominięcia kroków, błędnej interpretacji kryteriów i subiektywnych odstępstw od procedury. Badania wskazują, że nawet przeszkolony personel popełnia błędy segregacyjne pod wpływem stresu [Risavi i in., 2001], a standaryzacja procesu cyfrowego ma potencjał do redukcji tych błędów.
 
-**H3:** Kompletność raportu ze zdarzenia jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
+**H3:** Poprawność danych w dokumentacji zdarzenia (zgodność Tabeli Dyslokacji, Tabeli Szpitali i Raportu z przebiegu zdarzenia z rzeczywistym przebiegiem sesji) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
 
-Uzasadnienie: Aplikacja automatycznie gromadzi dane o każdym pacjencie (kategoria, czas, ścieżka decyzyjna, przypisany zespół, szpital docelowy, status transportu) i generuje kompletny raport jednym kliknięciem. Przy metodzie tradycyjnej raport wymaga ręcznego zestawiania informacji z notatek, kart i pamięci, co sprzyja pominięciom i błędom.
+Uzasadnienie: Aplikacja zapisuje każdą decyzję KAM (kategoria, zespół, szpital, czas) w chwili jej podjęcia i z tych samych danych tworzy wszystkie trzy dokumenty, co eliminuje błędy przepisywania i rozbieżności między dokumentami. Przy metodzie tradycyjnej dane są zapisywane ręcznie w kilku miejscach, co sprzyja pominięciom, pomyłkom i niespójnościom. Autor ma świadomość, że sama kompletność dokumentu wygenerowanego przez aplikację jest w dużej mierze zapewniona konstrukcyjnie (większość pól dokumentów wypełniana jest automatycznie), dlatego miarą główną dla H3 nie jest kompletność, lecz poprawność danych, czyli to, czy dokumentacja wiernie odzwierciedla decyzje faktycznie podjęte i przekazane Dyspozytorowi Medycznemu. Kompletność (lista kontrolna Raportu z przebiegu zdarzenia, zał. nr 14) raportowana jest jako miara uzupełniająca.
 
 **H4:** Uczestnicy badania oceniają aplikację TRIAGE MCI jako narzędzie o wysokiej użyteczności, osiągając wynik powyżej 68 punktów w skali SUS (próg dobrej użyteczności według Bangora i in. [2009]).
 
@@ -81,7 +81,7 @@ Niniejsza praca ma charakter badawczy i składa się z ośmiu rozdziałów.
 
 **Rozdział 3 (Materiał i metody)** opisuje schemat badania, w tym eksperyment crossover (grupa badana, randomizacja, scenariusze symulacyjne, zmienne, protokół) oraz ankietę ogólnopolską (narzędzie badawcze, dystrybucja, próba). Przedstawia również opis techniczny aplikacji TRIAGE MCI, plan analizy statystycznej oraz aspekty etyczne.
 
-**Rozdział 4 (Wyniki — eksperyment crossover)** prezentuje wyniki badania eksperymentalnego: porównanie czasu segregacji, trafności klasyfikacji, kompletności raportów oraz oceny użyteczności (SUS) między metodą cyfrową a tradycyjną. Zawiera analizę statystyczną z weryfikacją hipotez H1-H4.
+**Rozdział 4 (Wyniki — eksperyment crossover)** prezentuje wyniki badania eksperymentalnego: porównanie czasu realizacji zadań KAM, trafności klasyfikacji, poprawności i kompletności dokumentacji oraz oceny użyteczności (SUS) między metodą cyfrową a tradycyjną. Zawiera analizę statystyczną z weryfikacją hipotez H1-H4.
 
 **Rozdział 5 (Wyniki — ankieta ogólnopolska)** prezentuje wyniki ankiety skierowanej do polskich ratowników medycznych: doświadczenie ze zdarzeniami masowymi, stosunek do narzędzi cyfrowych, gotowość do adopcji i zidentyfikowane bariery wdrożeniowe.
 
@@ -93,4 +93,4 @@ Niniejsza praca ma charakter badawczy i składa się z ośmiu rozdziałów.
 
 Pracę uzupełniają: bibliografia, spis tabel, spis rycin oraz aneksy (kwestionariusz ankiety, scenariusze symulacyjne, formularz zgody, kwestionariusz SUS w wersji polskiej).
 
-**Zakres funkcjonalny badania eksperymentalnego:** Badanie obejmuje ocenę głównego przepływu pracy KAM: segregacja algorytmem START (z dokumentacją obrażeń na diagramie ciała, oznaczeniem płci i wieku) → dyslokacja poszkodowanych (z wykorzystaniem importu danych od dyspozytora przez SMS) → raport ze zdarzenia. Aplikacja TRIAGE MCI w wersji v2.4.0 zawiera również funkcje nieobjęte oceną eksperymentalną: moduł strony dyspozytora, retriaż z potwierdzeniem i historią zmian, zmiana szpitala docelowego w trakcie transportu, dymki pomocy kontekstowej, wielojęzyczność interfejsu (7 języków) oraz wbudowana instrukcja obsługi. Funkcje te stanowią kompletne narzędzie operacyjne, lecz ich formalna ewaluacja wykracza poza zakres niniejszej pracy i została wskazana jako kierunek przyszłych badań (rozdział 6).
+**Zakres funkcjonalny badania eksperymentalnego:** Badanie obejmuje ocenę głównego przepływu pracy KAM: segregacja algorytmem START (z dokumentacją obrażeń na diagramie ciała, oznaczeniem płci i wieku) → dyslokacja poszkodowanych (z wykorzystaniem importu danych od dyspozytora przez SMS) → dokumentacja zdarzenia (raport w aplikacji oraz wygenerowanie dokumentów odpowiadających zał. nr 12, 13 i 14 Procedury MZ v2.3). W badaniu użyto aplikacji TRIAGE MCI w wersji v2.6.0, zamrożonej na cały okres zbierania danych. Aplikacja zawiera również funkcje nieobjęte oceną eksperymentalną: moduł strony dyspozytora, retriaż z potwierdzeniem i historią zmian, zmiana szpitala docelowego w trakcie transportu, automatyczny zapis i lista zapisanych zdarzeń, dymki pomocy kontekstowej, wielojęzyczność interfejsu (7 języków) oraz wbudowana instrukcja obsługi. Funkcje te stanowią kompletne narzędzie operacyjne, lecz ich formalna ewaluacja wykracza poza zakres niniejszej pracy i została wskazana jako kierunek przyszłych badań (rozdział 6).

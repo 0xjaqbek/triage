@@ -43,7 +43,7 @@ _______________________________________________________________
 
 **Kod uczestnika:** U________
 
-**Sekwencja:** ☐ AB (tradycyjna → aplikacja) | ☐ BA (aplikacja → tradycyjna)
+**Sekwencja:** ☐ S1 (trad./scen. 1 → apl./scen. 2) | ☐ S2 (apl./scen. 1 → trad./scen. 2) | ☐ S3 (trad./scen. 2 → apl./scen. 1) | ☐ S4 (apl./scen. 2 → trad./scen. 1)
 
 **Status:** ☐ Student ratownictwa | ☐ Czynny ratownik medyczny
 

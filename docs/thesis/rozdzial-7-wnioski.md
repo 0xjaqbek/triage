@@ -4,11 +4,11 @@ Na podstawie przeprowadzonego badania — obejmującego eksperyment symulacyjny 
 
 ## 7.1. Wnioski z eksperymentu crossover
 
-1. [Zastosowanie aplikacji TRIAGE MCI istotnie skróciło / Nie wykazano istotnej różnicy w] średni[m] czas[ie] segregacji grupy 12 poszkodowanych w porównaniu z metodą tradycyjną ([M_app] vs. [M_trad] s, p=[wartość]). Hipoteza H1 [została potwierdzona / nie została potwierdzona].
+1. Całkowity czas realizacji zadań KAM (segregacja, dyslokacja i dokumentacja zdarzenia 12 poszkodowanych) [był istotnie krótszy / był istotnie dłuższy / nie różnił się istotnie] przy zastosowaniu aplikacji TRIAGE MCI w porównaniu z metodą tradycyjną ([M_app] vs. [M_trad] s, p=[wartość]). Hipoteza H1 [została potwierdzona / nie została potwierdzona]. [Największa różnica dotyczyła fazy …]
 
 2. Trafność klasyfikacji segregacyjnej (zgodność z kluczem referencyjnym) [była istotnie wyższa / nie różniła się istotnie] przy zastosowaniu aplikacji w porównaniu z metodą tradycyjną ([M_app]% vs. [M_trad]%, p=[wartość]). Hipoteza H2 [została potwierdzona / nie została potwierdzona].
 
-3. Kompletność raportu ze zdarzenia [była istotnie wyższa / nie różniła się istotnie] przy zastosowaniu aplikacji w porównaniu z metodą tradycyjną ([M_app] vs. [M_trad] pkt, p=[wartość]). Hipoteza H3 [została potwierdzona / nie została potwierdzona]. [Automatyzacja dokumentacji i raportowania stanowi jedną z najważniejszych wartości dodanych narzędzi cyfrowych w segregacji medycznej.]
+3. Poprawność danych w dokumentacji zdarzenia (zał. 12–14) [była istotnie wyższa / nie różniła się istotnie] przy zastosowaniu aplikacji w porównaniu z metodą tradycyjną (WPD: [M_app]% vs. [M_trad]%, p=[wartość]). Hipoteza H3 [została potwierdzona / nie została potwierdzona]. [Przewaga [utrzymywała się / nie utrzymywała się] w elementach zależnych wyłącznie od uczestnika (WPD-ręczny), co wskazuje, że wynika ona [z rzetelniejszej rejestracji decyzji / głównie z automatycznej spójności dokumentów].] Kompletność dokumentacji w aplikacji była zgodnie z oczekiwaniem bliska maksimum.
 
 4. Aplikacja TRIAGE MCI uzyskała średni wynik [M_SUS] punktów w skali SUS, co odpowiada kategorii [dobrej / wysokiej] użyteczności. Hipoteza H4 [została potwierdzona / nie została potwierdzona].
 
@@ -26,7 +26,7 @@ Na podstawie przeprowadzonego badania — obejmującego eksperyment symulacyjny 
 
 ## 7.3. Wnioski ogólne
 
-10. Cyfrowe narzędzia wspomagające segregację medyczną mają potencjał do poprawy efektywności procesu segregacji w zdarzeniach masowych, szczególnie w zakresie [kompletności dokumentacji / standaryzacji procesu decyzyjnego / redukcji błędów proceduralnych]. Powinny być jednak traktowane jako uzupełnienie, a nie substytut wiedzy i kompetencji ratownika medycznego.
+10. Cyfrowe narzędzia wspomagające segregację medyczną mają potencjał do poprawy efektywności procesu segregacji w zdarzeniach masowych, szczególnie w zakresie [poprawności i spójności dokumentacji / standaryzacji procesu decyzyjnego / redukcji błędów proceduralnych]. Powinny być jednak traktowane jako uzupełnienie, a nie substytut wiedzy i kompetencji ratownika medycznego.
 
 11. Technologia progresywnych aplikacji internetowych (PWA) stanowi obiecującą platformę do budowy narzędzi ratowniczych, łącząc niezależność od platformy, pełną funkcjonalność offline, brak konieczności instalacji ze sklepu z aplikacjami i prywatność danych (brak transmisji na zewnętrzne serwery).
 

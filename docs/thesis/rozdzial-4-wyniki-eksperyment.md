@@ -2,7 +2,7 @@
 
 ## 4.1. Charakterystyka grupy badanej
 
-W eksperymencie wzięło udział [N] uczestników, z czego [n₁] stanowili studenci ratownictwa medycznego, a [n₂] — czynni ratownicy medyczni. Do sekwencji AB (tradycyjna → aplikacja) losowo przydzielono [nAB] uczestników, a do sekwencji BA (aplikacja → tradycyjna) — [nBA] uczestników. Żaden uczestnik nie wycofał się z badania w trakcie jego trwania [lub: Z badania wycofało się [x] uczestników z powodu...].
+W eksperymencie wzięło udział [N] uczestników, z czego [n₁] stanowili studenci ratownictwa medycznego, a [n₂] — czynni ratownicy medyczni. Do sekwencji S1 (tradycyjna/scen. 1 → aplikacja/scen. 2) losowo przydzielono [nS1] uczestników, do S2 (aplikacja/scen. 1 → tradycyjna/scen. 2) — [nS2], do S3 (tradycyjna/scen. 2 → aplikacja/scen. 1) — [nS3], a do S4 (aplikacja/scen. 2 → tradycyjna/scen. 1) — [nS4] uczestników. Żaden uczestnik nie wycofał się z badania w trakcie jego trwania [lub: Z badania wycofało się [x] uczestników z powodu...].
 
 Szczegółową charakterystykę demograficzną i zawodową grupy badanej przedstawiono w tabeli 4.1.
 
@@ -29,15 +29,15 @@ Szczegółową charakterystykę demograficzną i zawodową grupy badanej przedst
 
 Średni wiek uczestników wynosił [M] lat (SD=[SD]). [X]% uczestników deklarowało wcześniejsze uczestnictwo w szkoleniu z zakresu segregacji medycznej START, natomiast [Y]% miało doświadczenie z realnym zdarzeniem masowym.
 
-Porównanie grup AB i BA pod względem zmiennych demograficznych i zawodowych nie wykazało istotnych statystycznie różnic (test chi-kwadrat / test U Manna-Whitneya, wszystkie p>[wartość]), co potwierdza skuteczność randomizacji.
+Porównanie uczestników rozpoczynających od metody tradycyjnej (S1+S3) i od aplikacji (S2+S4) pod względem zmiennych demograficznych i zawodowych nie wykazało istotnych statystycznie różnic (test chi-kwadrat / test U Manna-Whitneya, wszystkie p>[wartość]), co potwierdza skuteczność randomizacji.
 
-## 4.2. Weryfikacja hipotezy H1 — czas segregacji
+## 4.2. Weryfikacja hipotezy H1 — całkowity czas realizacji zadań KAM
 
 ### 4.2.1. Statystyki opisowe
 
-Średni czas segregacji 12 poszkodowanych przy zastosowaniu metody tradycyjnej wynosił [M_trad] sekund (SD=[SD_trad], Me=[Me_trad]), natomiast przy zastosowaniu aplikacji TRIAGE MCI — [M_app] sekund (SD=[SD_app], Me=[Me_app]).
+Miarą główną H1 jest całkowity czas realizacji zadań KAM (t_suma = t_A + t_C1 + t_C2 + t_D), bez czasu standaryzowanych wymian z DM. Średni czas całkowity przy zastosowaniu metody tradycyjnej wynosił [M_trad] sekund (SD=[SD_trad], Me=[Me_trad]), natomiast przy zastosowaniu aplikacji TRIAGE MCI — [M_app] sekund (SD=[SD_app], Me=[Me_app]).
 
-**Tabela 4.2.** Czas segregacji (w sekundach) — statystyki opisowe
+**Tabela 4.2.** Całkowity czas realizacji zadań KAM, t_suma (w sekundach) — statystyki opisowe
 
 | Metoda | n | M | SD | Me | Min | Max | Q1 | Q3 |
 |--------|---|---|----|----|-----|-----|----|----|
@@ -61,13 +61,30 @@ Zastosowano test t-Studenta dla prób zależnych. Wynik testu: t([df])=[wartoś�
 
 Zastosowano test Wilcoxona dla prób zależnych. Wynik testu: Z=[wartość], p=[wartość]. Mediana różnic wyniosła [Me_diff] sekund. Rozmiar efektu r=[wartość] (r = Z/√N), co odpowiada [małemu / średniemu / dużemu] efektowi.
 
-**Interpretacja:** Wynik testu [pozwala / nie pozwala] na odrzucenie hipotezy zerowej na poziomie istotności α=0,05. Hipoteza H1, zakładająca istotnie krótszy czas segregacji przy zastosowaniu aplikacji, [została potwierdzona / nie została potwierdzona].
+**Analiza wrażliwości (model mieszany).** W liniowym modelu mieszanym z efektami stałymi metody, okresu i scenariusza oraz losowym efektem uczestnika oszacowany efekt metody wyniósł [b] s (95% CI: [_] – [_]; p=[wartość]). Efekt okresu: [b] s (p=[_]); efekt scenariusza: [b] s (p=[_]). Wynik modelu [jest zgodny / nie jest zgodny] z wynikiem testu dla prób zależnych.
 
-### 4.2.4. Analiza czasu w podziale na podgrupy
+**Interpretacja:** Wynik testu [pozwala / nie pozwala] na odrzucenie hipotezy zerowej na poziomie istotności α=0,05. Hipoteza H1, zakładająca istotną różnicę całkowitego czasu realizacji zadań KAM między metodami, [została potwierdzona / nie została potwierdzona]. Kierunek różnicy: [aplikacja szybsza / metoda tradycyjna szybsza] o średnio [M_diff] s.
+
+### 4.2.4. Czas poszczególnych faz (miary drugorzędowe)
+
+**Tabela 4.3.** Czas faz wg metody (w sekundach)
+
+| Faza | Metoda tradycyjna M (SD) | Aplikacja M (SD) | Różnica M (95% CI) | p | p (Holm) |
+|------|--------------------------|-------------------|--------------------|---|----------|
+| A — segregacja (t_A) | [_] ([_]) | [_] ([_]) | [_] ([_]–[_]) | [_] | [_] |
+| C1 — dyslokacja, tura 1 (t_C1) | [_] ([_]) | [_] ([_]) | [_] ([_]–[_]) | [_] | [_] |
+| C2 — dyslokacja, tura 2 (t_C2) | [_] ([_]) | [_] ([_]) | [_] ([_]–[_]) | [_] | [_] |
+| D — dokumentacja (t_D) | [_] ([_]) | [_] ([_]) | [_] ([_]–[_]) | [_] | [_] |
+
+[Komentarz — w której fazie każda z metod ma przewagę; np. czy ewentualnie dłuższa segregacja w aplikacji (diagram obrażeń, płeć, wiek) jest równoważona krótszą fazą dokumentacji.]
+
+Uzupełniająco, na podstawie loggera eksperymentalnego (wyłącznie sesje z aplikacją), średni czas segregacji jednego poszkodowanego (t_pacjent) wynosił [M] s (SD=[SD]); czas ten [malał / nie zmieniał się] wraz z kolejnym pacjentem (korelacja Spearmana z numerem pacjenta: rho=[_], p=[_]), co [wskazuje / nie wskazuje] na szybkie uczenie się obsługi aplikacji w trakcie sesji.
+
+### 4.2.5. Analiza czasu w podziale na podgrupy
 
 W celu pogłębienia analizy porównano różnice czasu między metodami w podziale na podgrupy ze względu na status zawodowy (studenci vs. ratownicy).
 
-**Tabela 4.3.** Czas segregacji wg metody i statusu zawodowego (w sekundach)
+**Tabela 4.4.** Całkowity czas (t_suma) wg metody i statusu zawodowego (w sekundach)
 
 | Podgrupa | Metoda tradycyjna M (SD) | Aplikacja M (SD) | Różnica M | p |
 |----------|--------------------------|-------------------|-----------|---|
@@ -82,7 +99,7 @@ W celu pogłębienia analizy porównano różnice czasu między metodami w podzi
 
 Średnia trafność klasyfikacji (odsetek prawidłowo przypisanych kategorii spośród 12 poszkodowanych) wynosiła [M_trad]% (SD=[SD_trad]) dla metody tradycyjnej i [M_app]% (SD=[SD_app]) dla aplikacji TRIAGE MCI.
 
-**Tabela 4.4.** Trafność klasyfikacji (%) — statystyki opisowe
+**Tabela 4.5.** Trafność klasyfikacji (%) — statystyki opisowe
 
 | Metoda | n | M | SD | Me | Min | Max |
 |--------|---|---|----|----|-----|-----|
@@ -91,9 +108,9 @@ W celu pogłębienia analizy porównano różnice czasu między metodami w podzi
 
 ### 4.3.2. Rozkład błędów segregacyjnych
 
-Łącznie przeprowadzono [N×12] klasyfikacji poszkodowanych przy każdej metodzie. Szczegółowy rozkład błędów przedstawiono w tabeli 4.5.
+Łącznie przeprowadzono [N×12] klasyfikacji poszkodowanych przy każdej metodzie. Szczegółowy rozkład błędów przedstawiono w tabeli 4.6.
 
-**Tabela 4.5.** Rozkład błędów segregacyjnych wg typu
+**Tabela 4.6.** Rozkład błędów segregacyjnych wg typu
 
 | Typ błędu | Metoda tradycyjna | Aplikacja TRIAGE MCI |
 |-----------|-------------------|----------------------|
@@ -107,7 +124,7 @@ W celu pogłębienia analizy porównano różnice czasu między metodami w podzi
 
 Aby szczegółowo zobrazować charakter błędów, sporządzono macierze pomyłek dla obu metod.
 
-**Tabela 4.6a.** Macierz pomyłek — metoda tradycyjna
+**Tabela 4.7.** Macierz pomyłek — metoda tradycyjna
 
 | Przypisana ↓ / Referencyjna → | T1 | T2 | T3 | T4 |
 |-------------------------------|----|----|----|----|
@@ -116,7 +133,7 @@ Aby szczegółowo zobrazować charakter błędów, sporządzono macierze pomyłe
 | T3 | [_] | [_] | [_] | [_] |
 | T4 | [_] | [_] | [_] | [_] |
 
-**Tabela 4.6b.** Macierz pomyłek — aplikacja TRIAGE MCI
+**Tabela 4.8.** Macierz pomyłek — aplikacja TRIAGE MCI
 
 | Przypisana ↓ / Referencyjna → | T1 | T2 | T3 | T4 |
 |-------------------------------|----|----|----|----|
@@ -131,13 +148,13 @@ Do porównania trafności zastosowano [test t-Studenta dla prób zależnych / te
 
 Wynik testu: [t/Z]=[wartość], p=[wartość]. Rozmiar efektu: d=[wartość] / r=[wartość].
 
-Dodatkowo, do porównania ogólnego odsetka błędów między metodami (na poziomie pojedynczych klasyfikacji) zastosowano test McNemara: chi-kwadrat=[wartość], p=[wartość].
+Dodatkowo, na poziomie pojedynczych klasyfikacji (12 przypadków × 2 sesje na uczestnika), zastosowano uogólniony liniowy model mieszany (regresja logistyczna z losowym efektem uczestnika oraz efektami stałymi metody, okresu i scenariusza). Iloraz szans prawidłowej klasyfikacji dla aplikacji względem metody tradycyjnej wyniósł OR=[_] (95% CI: [_] – [_]; p=[_]).
 
 **Interpretacja:** Hipoteza H2, zakładająca istotnie wyższą trafność klasyfikacji przy zastosowaniu aplikacji, [została potwierdzona / nie została potwierdzona].
 
 ### 4.3.5. Analiza trafności w podziale na kategorie
 
-**Tabela 4.7.** Odsetek prawidłowych klasyfikacji wg kategorii segregacyjnej
+**Tabela 4.9.** Odsetek prawidłowych klasyfikacji wg kategorii segregacyjnej
 
 | Kategoria | Metoda tradycyjna (%) | Aplikacja (%) | Różnica (p.p.) |
 |-----------|-----------------------|---------------|----------------|
@@ -148,43 +165,66 @@ Dodatkowo, do porównania ogólnego odsetka błędów między metodami (na pozio
 
 [Komentarz — np. czy różnice są większe w kategoriach granicznych T1/T2.]
 
-## 4.4. Weryfikacja hipotezy H3 — kompletność raportu
+## 4.4. Weryfikacja hipotezy H3 — poprawność dokumentacji zdarzenia
 
-### 4.4.1. Statystyki opisowe
+### 4.4.1. Zgodność między oceniającymi
 
-Kompletność raportu oceniono za pomocą 10-elementowej listy kontrolnej (zakres: 0-10 punktów). Średni wynik kompletności raportu wynosił [M_trad] pkt (SD=[SD_trad]) dla metody tradycyjnej i [M_app] pkt (SD=[SD_app]) dla aplikacji TRIAGE MCI.
+Dokumentację wszystkich sesji oceniało dwóch niezależnych oceniających. Zgodność ocen dla elementów audytu WPD wyniosła kappa=[_] (95% CI: [_] – [_]), a dla wyniku WPD na poziomie sesji ICC=[_]. Dla listy kontrolnej kompletności: kappa=[_]. Rozbieżności ([x] elementów, [y]%) rozstrzygnięto przez konsensus.
 
-**Tabela 4.8.** Kompletność raportu (punkty, skala 0-10) — statystyki opisowe
+### 4.4.2. Wskaźnik Poprawności Dokumentacji (WPD) — miara główna
 
-| Metoda | n | M | SD | Me | Min | Max |
-|--------|---|---|----|----|-----|-----|
-| Tradycyjna | [_] | [_] | [_] | [_] | [_] | [_] |
-| Aplikacja TRIAGE MCI | [_] | [_] | [_] | [_] | [_] | [_] |
+Średni WPD wynosił [M_trad]% (SD=[SD_trad]) dla metody tradycyjnej i [M_app]% (SD=[SD_app]) dla aplikacji TRIAGE MCI.
 
-### 4.4.2. Odsetek spełnienia poszczególnych kryteriów
+**Tabela 4.10.** Wskaźnik Poprawności Dokumentacji (%) — statystyki opisowe
 
-**Tabela 4.9.** Odsetek uczestników spełniających poszczególne kryteria kompletności raportu
+| Miara | Metoda | n | M | SD | Me | Min | Max |
+|-------|--------|---|---|----|----|-----|-----|
+| WPD (wszystkie elementy) | Tradycyjna | [_] | [_] | [_] | [_] | [_] | [_] |
+| | Aplikacja TRIAGE MCI | [_] | [_] | [_] | [_] | [_] | [_] |
+| WPD-ręczny (elementy 2–4) | Tradycyjna | [_] | [_] | [_] | [_] | [_] | [_] |
+| | Aplikacja TRIAGE MCI | [_] | [_] | [_] | [_] | [_] | [_] |
 
-| Kryterium | Metoda tradycyjna (%) | Aplikacja (%) |
-|-----------|-----------------------|---------------|
-| 1. Nazwa/opis zdarzenia | [_] | [_] |
-| 2. Czas rozpoczęcia działań | [_] | [_] |
-| 3. Całkowita liczba poszkodowanych | [_] | [_] |
-| 4. Podział na kategorie T1-T4 z liczbami | [_] | [_] |
-| 5. Lista pacjentów z kategoriami | [_] | [_] |
-| 6. Informacja o transportach | [_] | [_] |
-| 7. Szpitale docelowe | [_] | [_] |
-| 8. Przypisanie zespołów ZRM | [_] | [_] |
-| 9. Status transportów | [_] | [_] |
-| 10. Czas sporządzenia raportu | [_] | [_] |
+**Tabela 4.11.** Rodzaje niezgodności w dokumentacji (liczba sesji z co najmniej jedną niezgodnością danego typu)
+
+| Typ niezgodności | Metoda tradycyjna n (%) | Aplikacja n (%) |
+|------------------|-------------------------|-----------------|
+| Poszkodowany pominięty lub ujęty podwójnie | [_] | [_] |
+| Kategoria w dokumentacji inna niż na karcie | [_] | [_] |
+| ZRM niezgodny z decyzją przekazaną DM | [_] | [_] |
+| Szpital niezgodny z decyzją przekazaną DM | [_] | [_] |
+| Liczebności grup w Raporcie niespójne z Tabelą Dyslokacji | [_] | [_] |
+| Tabela Szpitali niespójna z Tabelą Dyslokacji | [_] | [_] |
+| Błędna liczba lub oznaczenie ZRM | [_] | [_] |
+| Błędny czas rozpoczęcia / zakończenia akcji | [_] | [_] |
 
 ### 4.4.3. Test hipotezy H3
 
-Do weryfikacji hipotezy H3 zastosowano [test Wilcoxona] (ze względu na dyskretny charakter zmiennej i [nie]spełnienie warunku normalności). Wynik testu: Z=[wartość], p=[wartość]. Rozmiar efektu: r=[wartość].
+Do weryfikacji hipotezy H3 zastosowano [test t-Studenta dla prób zależnych / test Wilcoxona] (Shapiro-Wilk dla różnic: W=[_], p=[_]). Wynik testu dla WPD: [t/Z]=[wartość], p=[wartość]; rozmiar efektu: [d/r]=[wartość]. Model mieszany z efektami okresu i scenariusza: efekt metody [b] punktów procentowych (95% CI: [_] – [_]; p=[_]).
 
-**Interpretacja:** Hipoteza H3, zakładająca istotnie wyższą kompletność raportu przy zastosowaniu aplikacji, [została potwierdzona / nie została potwierdzona].
+Dla WPD-ręcznego (miara drugorzędowa): [t/Z]=[wartość], p=[wartość]; [d/r]=[wartość].
 
-[Oczekiwany komentarz: Aplikacja automatycznie generowała raport zawierający elementy 3-10 listy kontrolnej, co tłumaczy [przewidywaną] istotną przewagę nad metodą tradycyjną, w której uczestnik musiał samodzielnie odtworzyć i spisać wszystkie informacje.]
+**Interpretacja:** Hipoteza H3, zakładająca istotnie wyższą poprawność dokumentacji przy zastosowaniu aplikacji, [została potwierdzona / nie została potwierdzona]. [Komentarz: czy przewaga utrzymuje się w WPD-ręcznym, tj. w elementach zależnych od uczestnika, czy wynika wyłącznie z automatycznej spójności dokumentów generowanych przez aplikację.]
+
+### 4.4.4. Kompletność dokumentacji (miara uzupełniająca)
+
+Kompletność oceniono za pomocą 10-elementowej listy kontrolnej opartej na zał. nr 14 (zakres: 0-10 punktów). Średni wynik wynosił [M_trad] pkt (SD=[SD_trad]) dla metody tradycyjnej i [M_app] pkt (SD=[SD_app]) dla aplikacji (Wilcoxon: Z=[_], p=[_]; r=[_]). Zgodnie z oczekiwaniem (podrozdział 3.4.6) wynik w sesjach z aplikacją [był / nie był] bliski maksimum.
+
+**Tabela 4.12.** Odsetek sesji spełniających poszczególne kryteria kompletności (zał. 14)
+
+| Kryterium | Metoda tradycyjna (%) | Aplikacja (%) |
+|-----------|-----------------------|---------------|
+| 1. Oznaczenie dyspozytorni / identyfikacja zdarzenia | [_] | [_] |
+| 2. Data i godzina rozpoczęcia akcji | [_] | [_] |
+| 3. Data i godzina zakończenia akcji | [_] | [_] |
+| 4. Dane KAM | [_] | [_] |
+| 5. Liczba, rodzaj i oznaczenie ZRM | [_] | [_] |
+| 6. Liczba poszkodowanych wg grup segregacyjnych | [_] | [_] |
+| 7. Zestawienie danych poszkodowanych | [_] | [_] |
+| 8. Przypisanie ZRM do poszkodowanych | [_] | [_] |
+| 9. Szpitale docelowe z przypisanymi poszkodowanymi | [_] | [_] |
+| 10. Dane osoby sporządzającej / czas sporządzenia | [_] | [_] |
+
+[Komentarz: elementy wypełniane automatycznie przez aplikację vs. elementy wymagające ręcznego uzupełnienia w oknie dokumentów MZ (np. dysponent, typy ZRM, autor raportu) — czy uczestnicy uzupełniali je w obu metodach.]
 
 ## 4.5. Weryfikacja hipotezy H4 — ocena użyteczności (SUS)
 
@@ -192,7 +232,7 @@ Do weryfikacji hipotezy H3 zastosowano [test Wilcoxona] (ze względu na dyskretn
 
 Średni wynik w skali SUS dla aplikacji TRIAGE MCI wynosił [M_SUS] punktów (SD=[SD_SUS], Me=[Me_SUS], zakres: [Min]-[Max]).
 
-**Tabela 4.10.** Wynik SUS — statystyki opisowe
+**Tabela 4.13.** Wynik SUS — statystyki opisowe
 
 | Statystyka | Wartość |
 |------------|---------|
@@ -215,7 +255,7 @@ Do weryfikacji hipotezy H4 (wynik SUS > 68 punktów) zastosowano jednostronny te
 
 ### 4.5.3. Rozkład odpowiedzi na poszczególne stwierdzenia SUS
 
-**Tabela 4.11.** Średnie oceny poszczególnych stwierdzeń SUS (skala 1-5)
+**Tabela 4.14.** Średnie oceny poszczególnych stwierdzeń SUS (skala 1-5)
 
 | Nr | Stwierdzenie | M | SD |
 |----|-------------|---|-----|
@@ -232,7 +272,7 @@ Do weryfikacji hipotezy H4 (wynik SUS > 68 punktów) zastosowano jednostronny te
 
 ### 4.5.4. Wynik SUS w podziale na podgrupy
 
-**Tabela 4.12.** Wynik SUS wg statusu zawodowego
+**Tabela 4.15.** Wynik SUS wg statusu zawodowego
 
 | Podgrupa | n | M | SD | Me | p* |
 |----------|---|---|----|----|-----|
@@ -245,7 +285,7 @@ Do weryfikacji hipotezy H4 (wynik SUS > 68 punktów) zastosowano jednostronny te
 
 Po zakończeniu eksperymentu uczestników zapytano, którą metodę wybraliby do segregacji na realnym zdarzeniu masowym.
 
-**Tabela 4.13.** Preferowana metoda segregacji
+**Tabela 4.16.** Preferowana metoda segregacji
 
 | Preferowana metoda | n | % |
 |--------------------|---|---|
@@ -256,47 +296,46 @@ Po zakończeniu eksperymentu uczestników zapytano, którą metodę wybraliby do
 
 Najczęściej wymieniane uzasadnienia wyboru aplikacji to: [wymienić na podstawie danych, np. szybkość, automatyzacja raportu, pewność prawidłowości algorytmu]. Uczestnicy preferujący metodę tradycyjną wskazywali na: [np. przyzwyczajenie, obawa o awarię telefonu, dyskomfort z urządzeniem w rękawiczkach].
 
-## 4.7. Analiza efektu kolejności (carry-over)
+## 4.7. Analiza efektu kolejności (carry-over), okresu i scenariusza
 
-W celu weryfikacji, czy kolejność stosowania metod wpłynęła na wyniki, przeprowadzono analizę efektu przenoszenia.
+W celu weryfikacji, czy kolejność stosowania metod lub trudność scenariuszy wpłynęły na wyniki, przeprowadzono analizy opisane w podrozdziale 3.7.7.
 
-### 4.7.1. Porównanie sesji 1 między sekwencjami
+### 4.7.1. Test efektu sekwencji
 
-Porównano wyniki pierwszej sesji między grupami AB (metoda tradycyjna w sesji 1) i BA (aplikacja w sesji 1), aby zweryfikować skuteczność randomizacji.
+Porównano sumę wyników z obu sesji między uczestnikami rozpoczynającymi od metody tradycyjnej (S1+S3) i od aplikacji (S2+S4). Istotna różnica (przy α=0,10) wskazywałaby na efekt przenoszenia.
 
-**Tabela 4.14.** Porównanie wyników sesji 1 między sekwencjami AB i BA
+**Tabela 4.17.** Test efektu sekwencji
 
-| Zmienna | Sekwencja AB (sesja 1: trad.) M (SD) | Sekwencja BA (sesja 1: apka) M (SD) | p* |
-|---------|--------------------------------------|--------------------------------------|-----|
-| Czas (s) | [_] ([_]) | [_] ([_]) | [_] |
+| Zmienna | Start: tradycyjna (S1+S3) M (SD) | Start: aplikacja (S2+S4) M (SD) | p* |
+|---------|----------------------------------|----------------------------------|-----|
+| t_suma (s) | [_] ([_]) | [_] ([_]) | [_] |
 | Trafność (%) | [_] ([_]) | [_] ([_]) | [_] |
-| Kompletność raportu (pkt) | [_] ([_]) | [_] ([_]) | [_] |
+| WPD (%) | [_] ([_]) | [_] ([_]) | [_] |
 
 *Test t dla prób niezależnych lub test U Manna-Whitneya
 
-### 4.7.2. Analiza interakcji metoda x kolejność
+### 4.7.2. Efekty okresu, scenariusza i interakcja metoda × okres
 
-Przeprowadzono dwuczynnikową analizę wariancji (ANOVA) dla pomiarów powtarzanych z czynnikami: metoda (tradycyjna vs. aplikacja) × sekwencja (AB vs. BA).
+**Tabela 4.18.** Model mieszany — efekty okresu, scenariusza i interakcji metoda × okres
 
-**Tabela 4.15.** ANOVA dla pomiarów powtarzanych — efekt interakcji (carry-over)
+| Zmienna | Efekt metody b (p) | Efekt okresu b (p) | Efekt scenariusza b (p) | Interakcja metoda × okres b (p) |
+|---------|--------------------|--------------------|-------------------------|----------------------------------|
+| t_suma | [_] ([_]) | [_] ([_]) | [_] ([_]) | [_] ([_]) |
+| Trafność | [_] ([_]) | [_] ([_]) | [_] ([_]) | [_] ([_]) |
+| WPD | [_] ([_]) | [_] ([_]) | [_] ([_]) | [_] ([_]) |
 
-| Zmienna | Efekt metody F (p) | Efekt sekwencji F (p) | Interakcja metoda × sekwencja F (p) |
-|---------|--------------------|-----------------------|--------------------------------------|
-| Czas | [_] ([_]) | [_] ([_]) | [_] ([_]) |
-| Trafność | [_] ([_]) | [_] ([_]) | [_] ([_]) |
-| Kompletność | [_] ([_]) | [_] ([_]) | [_] ([_]) |
-
-Efekt interakcji metoda × sekwencja [był / nie był] istotny statystycznie dla żadnej z analizowanych zmiennych (wszystkie p>[wartość]), co wskazuje na [brak istotnego efektu przenoszenia / konieczność ostrożnej interpretacji wyników z uwagi na efekt carry-over].
+Efekt interakcji metoda × okres [był / nie był] istotny statystycznie (wszystkie p>[wartość]), co wskazuje na [brak istotnego efektu przenoszenia / konieczność ostrożnej interpretacji wyników]. Scenariusze [różniły się / nie różniły się] istotnie trudnością (efekt scenariusza: [_]). [Jeśli efekt przenoszenia był istotny: porównanie metod wyłącznie na danych z sesji 1 — dodatkowa tabela.]
 
 ## 4.8. Podsumowanie wyników eksperymentu
 
-**Tabela 4.16.** Zestawienie wyników weryfikacji hipotez
+**Tabela 4.19.** Zestawienie wyników weryfikacji hipotez
 
 | Hipoteza | Zmienna | Metoda tradycyjna M (SD) | Aplikacja M (SD) | Test | p | Efekt | Wynik |
 |----------|---------|--------------------------|-------------------|------|---|-------|-------|
-| H1 | Czas (s) | [_] ([_]) | [_] ([_]) | [_] | [_] | d=[_] | [Potwierdzona / Niepotwierdzona] |
+| H1 | Czas całkowity t_suma (s) | [_] ([_]) | [_] ([_]) | [_] | [_] | d=[_] | [Potwierdzona / Niepotwierdzona] |
 | H2 | Trafność (%) | [_] ([_]) | [_] ([_]) | [_] | [_] | d=[_] | [Potwierdzona / Niepotwierdzona] |
-| H3 | Kompletność (pkt) | [_] ([_]) | [_] ([_]) | [_] | [_] | d=[_] | [Potwierdzona / Niepotwierdzona] |
+| H3 | Poprawność dokumentacji WPD (%) | [_] ([_]) | [_] ([_]) | [_] | [_] | d=[_] | [Potwierdzona / Niepotwierdzona] |
+| H3 (uzup.) | Kompletność, zał. 14 (pkt) | [_] ([_]) | [_] ([_]) | [_] | [_] | r=[_] | — |
 | H4 | SUS (pkt) | — | [_] ([_]) | t-test (vs. 68) | [_] | — | [Potwierdzona / Niepotwierdzona] |
 
-[Krótki akapit podsumowujący najważniejsze ustalenia — np.: Wyniki eksperymentu wskazują, że zastosowanie aplikacji TRIAGE MCI wiązało się z [krótszym/porównywalnym] czasem segregacji, [wyższą/porównywalną] trafnością klasyfikacji i [istotnie wyższą] kompletnością raportu w porównaniu z metodą tradycyjną. Aplikacja uzyskała wynik SUS wynoszący [M_SUS] punktów, co odpowiada kategorii [dobrej/wysokiej] użyteczności. Szczegółowa dyskusja wyników w kontekście istniejącej literatury została przedstawiona w rozdziale 6.]
+[Krótki akapit podsumowujący najważniejsze ustalenia — np.: Wyniki eksperymentu wskazują, że zastosowanie aplikacji TRIAGE MCI wiązało się z [krótszym/dłuższym/porównywalnym] całkowitym czasem realizacji zadań KAM, [wyższą/porównywalną] trafnością klasyfikacji i [wyższą/porównywalną] poprawnością dokumentacji w porównaniu z metodą tradycyjną. Aplikacja uzyskała wynik SUS wynoszący [M_SUS] punktów, co odpowiada kategorii [dobrej/wysokiej] użyteczności. Szczegółowa dyskusja wyników w kontekście istniejącej literatury została przedstawiona w rozdziale 6.]
