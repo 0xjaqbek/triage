@@ -604,6 +604,18 @@ body {
 
 .btn-start:active { transform: scale(0.97); }
 
+/* SAVED SESSIONS LIST */
+.saved-sessions { margin-top: 20px; width: 340px; max-width: 90vw; text-align: left; }
+.sessions-title { color: var(--yellow-light); font-weight: 700; font-size: 13px; margin-bottom: 8px; }
+.session-item { display: flex; gap: 6px; margin-bottom: 6px; }
+.session-open { flex: 1; min-width: 0; text-align: left; padding: 10px 12px; background: var(--surface); border: 1px solid var(--border2); border-radius: 8px; color: var(--text); font-family: var(--font); cursor: pointer; }
+.session-open:active { transform: scale(0.98); }
+.session-name { font-weight: 700; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.session-meta { color: var(--text2); font-size: 11px; margin-top: 3px; }
+.session-ended { color: var(--text3); font-weight: 600; font-size: 10px; text-transform: uppercase; border: 1px solid var(--border2); border-radius: 4px; padding: 0 4px; }
+.session-delete { flex: none; width: 44px; background: var(--surface); border: 1px solid var(--border2); border-radius: 8px; color: var(--text2); font-size: 16px; cursor: pointer; }
+.session-delete:hover { border-color: var(--red); }
+
 /* HELP BUBBLES */
 .help-bubble {
   display: none;
@@ -1562,6 +1574,60 @@ body.help-on .help-bubble:not(.dismissed) {
   text-overflow: ellipsis; min-height: 32px;
 }
 .btn-injury-mini.has-data { border-color: var(--red); color: var(--white); background: rgba(220,38,38,0.15); }
+/* ===== MZ DOCUMENT GENERATION ===== */
+.btn-generate-mz {
+  display: block; width: 100%; padding: 14px 20px; margin-top: 4px;
+  background: rgba(37,99,235,0.12); border: 2px solid #3b82f6;
+  border-radius: 10px; color: #93c5fd; font-size: 13px; font-weight: 700;
+  font-family: var(--font); letter-spacing: 0.05em; cursor: pointer;
+  text-transform: uppercase; transition: all 0.2s;
+}
+.btn-generate-mz:hover { background: rgba(37,99,235,0.28); color: #fff; }
+.mz-section { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 10px; overflow: hidden; }
+.mz-section-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 14px; background: var(--bg);
+}
+.mz-section-title { font-size: 11px; font-weight: 700; color: var(--white); text-transform: uppercase; letter-spacing: 0.04em; }
+.mz-skip-btn {
+  font-size: 11px; padding: 3px 10px; border-radius: 5px; border: 1px solid var(--border2);
+  background: transparent; color: var(--text2); font-family: var(--font); cursor: pointer; transition: all 0.15s;
+}
+.mz-skip-btn:hover { border-color: var(--yellow); color: var(--yellow); }
+.mz-section.mz-skipped .mz-skip-btn { background: var(--yellow); color: #000; border-color: var(--yellow); font-weight: 700; }
+.mz-section.mz-skipped .mz-section-body { display: none; }
+.mz-section-body { padding: 10px 14px; }
+.mz-field-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+.mz-field-row label { font-size: 11px; color: var(--text2); min-width: 190px; flex-shrink: 0; }
+.mz-field-input {
+  flex: 1; min-width: 0; background: var(--bg); border: 1px solid var(--border2); border-radius: 6px;
+  color: var(--white); padding: 5px 8px; font-size: 12px; font-family: var(--font);
+}
+.mz-field-input:focus { outline: none; border-color: var(--blue); }
+.mz-field-input.mz-number { max-width: 80px; flex: none; }
+.mz-field-readonly .mz-auto-value { font-size: 12px; color: var(--white); font-weight: 700; }
+.mz-select {
+  background: var(--bg); border: 1px solid var(--border2); border-radius: 6px;
+  color: var(--white); padding: 5px 8px; font-size: 12px; font-family: var(--font); cursor: pointer;
+}
+.mz-table { width: 100%; border-collapse: collapse; font-size: 11px; margin-top: 6px; }
+.mz-table th, .mz-table td { border: 1px solid var(--border); padding: 4px 8px; text-align: left; }
+.mz-table th { background: var(--bg); color: var(--text2); font-weight: 600; }
+.mz-table td .mz-field-input { width: 64px; }
+.mz-hospital-card { border: 1px solid var(--border); border-radius: 6px; margin-bottom: 8px; overflow: hidden; }
+.mz-hospital-card-header {
+  padding: 8px 12px; background: var(--bg); cursor: pointer; display: flex;
+  align-items: center; justify-content: space-between; font-size: 12px; color: var(--white); font-weight: 600;
+}
+.mz-hospital-card-header:hover { background: var(--border); }
+.mz-hospital-card.mz-collapsed .mz-hospital-card-body { display: none; }
+.mz-hospital-card-body { padding: 10px 12px; }
+.mz-generate-btn {
+  padding: 9px 22px; font-size: 12px; background: var(--red); border: none; border-radius: 8px;
+  color: var(--white); font-family: var(--font); font-weight: 700; cursor: pointer; letter-spacing: 0.05em;
+  transition: opacity 0.15s;
+}
+.mz-generate-btn:hover { opacity: 0.85; }
 </style>
 </head>
 <body>
@@ -1638,6 +1704,7 @@ body.help-on .help-bubble:not(.dismissed) {
       <span data-i18n="help_toggle_info">Włącza lub wyłącza dymki z podpowiedziami.</span>
     </div>
   </div>
+  <div id="savedSessions" class="saved-sessions hidden"></div>
   <div class="setup-footer"><a href="./dyspozytor/" style="color:var(--blue);text-decoration:none;font-size:13px" data-i18n="setup_dispatcher_link">Tryb dyspozytora →</a></div>
 </div>
 
@@ -1654,7 +1721,7 @@ body.help-on .help-bubble:not(.dismissed) {
       <h2 style="margin:0">TRIAGE MCI</h2>
       <button class="btn-changelog" onclick="openChangelog()" data-i18n="btn_changelog">Changelog</button>
     </div>
-    <div class="info-version">v2.4.0</div>
+    <div class="info-version">v2.6.0</div>
 
     <a href="./instrukcja/" style="display:inline-block;margin:10px 0;padding:8px 18px;background:rgba(96,165,250,0.12);border:2px solid var(--blue);color:var(--white);border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;font-family:var(--font)" data-i18n="btn_instructions">📖 Instrukcje</a>
     <br>
@@ -1703,6 +1770,22 @@ body.help-on .help-bubble:not(.dismissed) {
 <div id="changelogModal" class="info-overlay hidden" onclick="if(event.target===this)closeChangelog()">
   <div class="info-box">
     <h2 data-i18n="changelog_title">Changelog</h2>
+    <div class="info-section">
+      <h3>v2.6.0</h3>
+      <ul class="changelog-list">
+        <li data-i18n="cl_260_1">Automatyczny zapis wszystkich zdarzeń — dane nie giną po zamknięciu aplikacji ani rozpoczęciu nowego zdarzenia</li>
+        <li data-i18n="cl_260_2">Lista zapisanych zdarzeń na ekranie startowym (nazwa, data i godzina ostatniej zmiany)</li>
+        <li data-i18n="cl_260_3">Usuwanie zdarzenia z listy wymaga potwierdzenia</li>
+      </ul>
+    </div>
+    <div class="info-section">
+      <h3>v2.5.0</h3>
+      <ul class="changelog-list">
+        <li data-i18n="cl_250_1">Generowanie dokumentów MZ po zdarzeniu (Zał. 12 Tabela Dyslokacji, Zał. 13 Tabela Szpitali, Zał. 14 Raport GDM)</li>
+        <li data-i18n="cl_250_2">Modal uzupełnienia brakujących danych z opcją pominięcia do ręcznego uzupełnienia</li>
+        <li data-i18n="cl_250_3">Pobieranie gotowego pliku HTML z 3 dokumentami MZ gotowymi do wydruku jako PDF</li>
+      </ul>
+    </div>
     <div class="info-section">
       <h3>v2.4.0</h3>
       <ul class="changelog-list">
@@ -2001,6 +2084,26 @@ body.help-on .help-bubble:not(.dismissed) {
         <span data-i18n="help_report">Automatycznie generowany raport ze zdarzenia. Możesz skopiować tekst lub wysłać przez SMS/e-mail.</span>
       </div>
       <div id="reportContent"></div>
+      <div id="btnGenerateMzWrap" style="display:none;padding:0 0 24px">
+        <button class="btn-generate-mz" onclick="openMzModal()">📄 Generuj dokumenty MZ — Zał. 12, 13, 14</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MZ DOCUMENTS MODAL -->
+<div class="modal-overlay" id="mzModal">
+  <div class="modal" style="max-width:520px">
+    <div class="modal-header">
+      <div class="modal-title">📄 Generuj dokumenty MZ — Zał. 12 / 13 / 14</div>
+      <button class="modal-close" onclick="closeMzModal()">&times;</button>
+    </div>
+    <div class="modal-body" id="mzModalBody" style="padding:14px 16px">
+      <!-- rendered dynamically by renderMzModalBody() -->
+    </div>
+    <div class="modal-footer" style="justify-content:space-between;align-items:center;padding:12px 16px">
+      <span style="font-size:11px;color:var(--text3)">Plik HTML gotowy do druku jako PDF</span>
+      <button class="mz-generate-btn" onclick="downloadMzDocs()">⬇ Generuj i pobierz</button>
     </div>
   </div>
 </div>
@@ -2308,6 +2411,12 @@ const TRANSLATIONS = {
     resume_started: 'rozpoczęte',
     resume_continue: 'KONTYNUUJ',
     resume_new: 'NOWE ZDARZENIE',
+    sessions_title: 'Zapisane zdarzenia',
+    sessions_last_change: 'ostatnia zmiana',
+    sessions_patients: 'poszkodowanych',
+    sessions_ended: 'zakończone',
+    sessions_delete: 'Usuń',
+    confirm_delete_session: 'Usunąć zapisane zdarzenie „{name}”? Wszystkie jego dane zostaną trwale usunięte z tego urządzenia.',
     default_teams: ['S-01 (specjalistyczny)','S-02 (specjalistyczny)','P-01 (podstawowy)','P-02 (podstawowy)','P-03 (podstawowy)','LPR (śmigłowiec)'],
     default_hospitals: ['SOR Szpital Wojewódzki','SOR Szpital Miejski','SOR Szpital Kliniczny','CU Szpital Powiatowy'],
     help_toggle_label: 'Pokaż podpowiedzi',
@@ -2431,6 +2540,12 @@ const TRANSLATIONS = {
     cl_220_6: 'Pojemność szpitali w jednym wierszu z nazwą',
     cl_220_7: 'Wycentrowane elementy wyniku segregacji',
     cl_220_8: 'Próg dwukolumnowego widoku zarządzania zmieniony na ~750px',
+    cl_250_1: 'Generowanie dokumentów MZ po zdarzeniu (Zał. 12 Tabela Dyslokacji, Zał. 13 Tabela Szpitali, Zał. 14 Raport GDM)',
+    cl_250_2: 'Modal uzupełnienia brakujących danych z opcją pominięcia do ręcznego uzupełnienia',
+    cl_250_3: 'Pobieranie gotowego pliku HTML z 3 dokumentami MZ gotowymi do wydruku jako PDF',
+    cl_260_1: 'Automatyczny zapis wszystkich zdarzeń — dane nie giną po zamknięciu aplikacji ani rozpoczęciu nowego zdarzenia',
+    cl_260_2: 'Lista zapisanych zdarzeń na ekranie startowym (nazwa, data i godzina ostatniej zmiany)',
+    cl_260_3: 'Usuwanie zdarzenia z listy wymaga potwierdzenia',
     cl_240_1: 'Strona instrukcji dostępna z panelu informacyjnego',
     cl_240_2: 'Instrukcje w 7 językach (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Język instrukcji ustawiany automatycznie z ekranu startowego',
@@ -2585,6 +2700,12 @@ const TRANSLATIONS = {
     resume_started: 'started',
     resume_continue: 'CONTINUE',
     resume_new: 'NEW EVENT',
+    sessions_title: 'Saved events',
+    sessions_last_change: 'last change',
+    sessions_patients: 'casualties',
+    sessions_ended: 'ended',
+    sessions_delete: 'Delete',
+    confirm_delete_session: 'Delete saved event "{name}"? All its data will be permanently removed from this device.',
     default_teams: ['ALS-01 (Advanced)','ALS-02 (Advanced)','BLS-01 (Basic)','BLS-02 (Basic)','BLS-03 (Basic)','HEMS (Helicopter)'],
     default_hospitals: ['ER Regional Hospital','ER City Hospital','ER University Hospital','UC County Hospital'],
     help_toggle_label: 'Show hints',
@@ -2708,6 +2829,12 @@ const TRANSLATIONS = {
     cl_220_6: 'Hospital capacity in single row with name',
     cl_220_7: 'Centered triage result elements',
     cl_220_8: 'Two-column manage panel breakpoint changed to ~750px',
+    cl_250_1: 'MZ document generation after incident (Annex 12 Deployment Table, Annex 13 Hospitals Table, Annex 14 GDM Report)',
+    cl_250_2: 'Supplement modal for missing data with skip option for manual completion',
+    cl_250_3: 'Download ready-made HTML file with 3 MZ documents ready to print as PDF',
+    cl_260_1: 'Automatic saving of all events — data is kept after closing the app or starting a new event',
+    cl_260_2: 'List of saved events on the start screen (name, date and time of last change)',
+    cl_260_3: 'Deleting an event from the list requires confirmation',
     cl_240_1: 'Instruction page accessible from the info panel',
     cl_240_2: 'Instructions in 7 languages (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Instruction language set automatically from the start screen',
@@ -2862,6 +2989,12 @@ const TRANSLATIONS = {
     resume_started: 'iniziato',
     resume_continue: 'CONTINUA',
     resume_new: 'NUOVO EVENTO',
+    sessions_title: 'Eventi salvati',
+    sessions_last_change: 'ultima modifica',
+    sessions_patients: 'feriti',
+    sessions_ended: 'concluso',
+    sessions_delete: 'Elimina',
+    confirm_delete_session: 'Eliminare l\'evento salvato "{name}"? Tutti i suoi dati verranno rimossi definitivamente da questo dispositivo.',
     default_teams: ['MSA-01 (avanzato)','MSA-02 (avanzato)','MSB-01 (base)','MSB-02 (base)','MSB-03 (base)','HEMS (elicottero)'],
     default_hospitals: ['PS Ospedale Regionale','PS Ospedale Civile','PS Ospedale Universitario','PS Ospedale di Zona'],
     help_toggle_label: 'Mostra suggerimenti',
@@ -2985,6 +3118,12 @@ const TRANSLATIONS = {
     cl_220_6: 'Capacità ospedaliera in riga singola con il nome',
     cl_220_7: 'Elementi risultato triage centrati',
     cl_220_8: 'Soglia pannello gestione a due colonne cambiata a ~750px',
+    cl_250_1: 'Generazione documenti MZ dopo l\'incidente (All. 12 Tabella Dislocatione, All. 13 Tabella Ospedali, All. 14 Rapporto GDM)',
+    cl_250_2: 'Finestra supplemento per i dati mancanti con opzione di salto per completamento manuale',
+    cl_250_3: 'Scarica il file HTML con 3 documenti MZ pronti per la stampa come PDF',
+    cl_260_1: 'Salvataggio automatico di tutti gli eventi — i dati restano dopo la chiusura dell\'app o l\'avvio di un nuovo evento',
+    cl_260_2: 'Elenco degli eventi salvati nella schermata iniziale (nome, data e ora dell\'ultima modifica)',
+    cl_260_3: 'L\'eliminazione di un evento dall\'elenco richiede conferma',
     cl_240_1: 'Pagina istruzioni accessibile dal pannello informativo',
     cl_240_2: 'Istruzioni in 7 lingue (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Lingua delle istruzioni impostata automaticamente dalla schermata iniziale',
@@ -3139,6 +3278,12 @@ const TRANSLATIONS = {
     resume_started: 'commencé',
     resume_continue: 'CONTINUER',
     resume_new: 'NOUVEL ÉVÉNEMENT',
+    sessions_title: 'Événements sauvegardés',
+    sessions_last_change: 'dernière modification',
+    sessions_patients: 'victimes',
+    sessions_ended: 'terminé',
+    sessions_delete: 'Supprimer',
+    confirm_delete_session: 'Supprimer l\'événement sauvegardé « {name} » ? Toutes ses données seront définitivement supprimées de cet appareil.',
     default_teams: ['SMUR-01 (médicalisé)','SMUR-02 (médicalisé)','VSAV-01 (secours)','VSAV-02 (secours)','VSAV-03 (secours)','HéliSMUR (hélicoptère)'],
     default_hospitals: ['SAU Hôpital Régional','SAU Hôpital Municipal','SAU CHU','SAU Hôpital de Zone'],
     help_toggle_label: 'Afficher les indices',
@@ -3262,6 +3407,12 @@ const TRANSLATIONS = {
     cl_220_6: 'Capacité hospitalière sur une seule ligne avec le nom',
     cl_220_7: 'Éléments du résultat de triage centrés',
     cl_220_8: 'Seuil du panneau de gestion à deux colonnes changé à ~750px',
+    cl_250_1: 'Génération de documents MZ après l\'incident (Ann. 12 Tableau de déploiement, Ann. 13 Tableau des hôpitaux, Ann. 14 Rapport GDM)',
+    cl_250_2: 'Fenêtre de supplément pour les données manquantes avec option de saut pour remplissage manuel',
+    cl_250_3: 'Télécharger le fichier HTML avec 3 documents MZ prêts à imprimer en PDF',
+    cl_260_1: 'Sauvegarde automatique de tous les événements — les données sont conservées après la fermeture de l\'application ou le début d\'un nouvel événement',
+    cl_260_2: 'Liste des événements sauvegardés sur l\'écran d\'accueil (nom, date et heure de la dernière modification)',
+    cl_260_3: 'La suppression d\'un événement de la liste nécessite une confirmation',
     cl_240_1: 'Page d\'instructions accessible depuis le panneau d\'information',
     cl_240_2: 'Instructions en 7 langues (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Langue des instructions définie automatiquement depuis l\'écran d\'accueil',
@@ -3416,6 +3567,12 @@ const TRANSLATIONS = {
     resume_started: 'begonnen',
     resume_continue: 'FORTSETZEN',
     resume_new: 'NEUES EREIGNIS',
+    sessions_title: 'Gespeicherte Ereignisse',
+    sessions_last_change: 'letzte Änderung',
+    sessions_patients: 'Verletzte',
+    sessions_ended: 'beendet',
+    sessions_delete: 'Löschen',
+    confirm_delete_session: 'Gespeichertes Ereignis „{name}“ löschen? Alle Daten werden dauerhaft von diesem Gerät entfernt.',
     default_teams: ['RTW-01 (Rettungswagen)','RTW-02 (Rettungswagen)','NEF-01 (Notarzt)','NEF-02 (Notarzt)','KTW-01 (Krankentransport)','RTH (Hubschrauber)'],
     default_hospitals: ['ZNA Kreiskrankenhaus','ZNA Städtisches Klinikum','ZNA Universitätsklinikum','ZNA Bezirkskrankenhaus'],
     help_toggle_label: 'Hinweise anzeigen',
@@ -3539,6 +3696,12 @@ const TRANSLATIONS = {
     cl_220_6: 'Krankenhauskapazität in einer Zeile mit dem Namen',
     cl_220_7: 'Triage-Ergebniselemente zentriert',
     cl_220_8: 'Zweispaltige Verwaltungsansicht-Schwelle auf ~750px geändert',
+    cl_250_1: 'Generierung von MZ-Dokumenten nach dem Ereignis (Anl. 12 Einsatztabelle, Anl. 13 Krankenhaustabelle, Anl. 14 GDM-Bericht)',
+    cl_250_2: 'Ergänzungsformular für fehlende Daten mit Überspringen-Option zur manuellen Vervollständigung',
+    cl_250_3: 'HTML-Datei mit 3 MZ-Dokumenten zum PDF-Druck herunterladen',
+    cl_260_1: 'Automatisches Speichern aller Ereignisse — Daten bleiben nach dem Schließen der App oder dem Start eines neuen Ereignisses erhalten',
+    cl_260_2: 'Liste gespeicherter Ereignisse auf dem Startbildschirm (Name, Datum und Uhrzeit der letzten Änderung)',
+    cl_260_3: 'Das Löschen eines Ereignisses aus der Liste erfordert eine Bestätigung',
     cl_240_1: 'Anleitungsseite über das Info-Panel erreichbar',
     cl_240_2: 'Anleitung in 7 Sprachen (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Anleitungssprache wird automatisch vom Startbildschirm übernommen',
@@ -3693,6 +3856,12 @@ const TRANSLATIONS = {
     resume_started: 'zahájena',
     resume_continue: 'POKRAČOVAT',
     resume_new: 'NOVÁ UDÁLOST',
+    sessions_title: 'Uložené události',
+    sessions_last_change: 'poslední změna',
+    sessions_patients: 'zraněných',
+    sessions_ended: 'ukončena',
+    sessions_delete: 'Smazat',
+    confirm_delete_session: 'Smazat uloženou událost „{name}“? Všechna její data budou z tohoto zařízení trvale odstraněna.',
     default_teams: ['RZP-01 (rychlá)','RZP-02 (rychlá)','RLP-01 (lékařská)','RLP-02 (lékařská)','RZP-03 (rychlá)','LZS (vrtulník)'],
     default_hospitals: ['ÚPS Krajská nemocnice','ÚPS Městská nemocnice','ÚPS Fakultní nemocnice','ÚPS Okresní nemocnice'],
     help_toggle_label: 'Zobrazit nápovědu',
@@ -3816,6 +3985,12 @@ const TRANSLATIONS = {
     cl_220_6: 'Kapacita nemocnice v jednom řádku s názvem',
     cl_220_7: 'Vycentrované prvky výsledku třídění',
     cl_220_8: 'Práh dvousloupcového panelu správy změněn na ~750px',
+    cl_250_1: 'Generování dokumentů MZ po události (Příl. 12 Tabulka přemístění, Příl. 13 Tabulka nemocnic, Příl. 14 Zpráva GDM)',
+    cl_250_2: 'Doplňkový formulář pro chybějící data s možností přeskočení pro ruční vyplnění',
+    cl_250_3: 'Stáhnout HTML soubor s 3 dokumenty MZ připravenými k tisku jako PDF',
+    cl_260_1: 'Automatické ukládání všech událostí — data zůstanou zachována i po zavření aplikace nebo zahájení nové události',
+    cl_260_2: 'Seznam uložených událostí na úvodní obrazovce (název, datum a čas poslední změny)',
+    cl_260_3: 'Smazání události ze seznamu vyžaduje potvrzení',
     cl_240_1: 'Stránka s návodem přístupná z informačního panelu',
     cl_240_2: 'Návod v 7 jazycích (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Jazyk návodu nastaven automaticky z úvodní obrazovky',
@@ -3970,6 +4145,12 @@ const TRANSLATIONS = {
     resume_started: 'iniciado',
     resume_continue: 'CONTINUAR',
     resume_new: 'NOVO EVENTO',
+    sessions_title: 'Eventos guardados',
+    sessions_last_change: 'última alteração',
+    sessions_patients: 'vítimas',
+    sessions_ended: 'terminado',
+    sessions_delete: 'Eliminar',
+    confirm_delete_session: 'Eliminar o evento guardado "{name}"? Todos os seus dados serão removidos permanentemente deste dispositivo.',
     default_teams: ['VMER-01 (médica)','VMER-02 (médica)','SIV-01 (imediata)','SIV-02 (imediata)','SIV-03 (imediata)','Heli-INEM (helicóptero)'],
     default_hospitals: ['SU Hospital Regional','SU Hospital Municipal','SU Hospital Universitário','SU Hospital Distrital'],
     help_toggle_label: 'Mostrar dicas',
@@ -4093,6 +4274,12 @@ const TRANSLATIONS = {
     cl_220_6: 'Capacidade hospitalar em linha única com o nome',
     cl_220_7: 'Elementos do resultado de triagem centralizados',
     cl_220_8: 'Limiar do painel de gestão de duas colunas alterado para ~750px',
+    cl_250_1: 'Geração de documentos MZ após o incidente (Anx. 12 Tabela de implantação, Anx. 13 Tabela de hospitais, Anx. 14 Relatório GDM)',
+    cl_250_2: 'Janela suplementar para dados em falta com opção de saltar para preenchimento manual',
+    cl_250_3: 'Descarregar ficheiro HTML com 3 documentos MZ prontos para imprimir como PDF',
+    cl_260_1: 'Gravação automática de todos os eventos — os dados mantêm-se após fechar a aplicação ou iniciar um novo evento',
+    cl_260_2: 'Lista de eventos guardados no ecrã inicial (nome, data e hora da última alteração)',
+    cl_260_3: 'Eliminar um evento da lista requer confirmação',
     cl_240_1: 'Página de instruções acessível a partir do painel de informação',
     cl_240_2: 'Instruções em 7 idiomas (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Idioma das instruções definido automaticamente a partir do ecrã inicial',
@@ -4135,6 +4322,7 @@ function setLanguage(lang) {
   document.documentElement.lang = lang;
   applyStaticTranslations();
   if (typeof renderAll === 'function') renderAll();
+  if (typeof renderSessionsList === 'function') renderSessionsList();
 }
 
 function applyStaticTranslations() {
@@ -4261,40 +4449,93 @@ function expShowPanel() {
 }
 
 // ===== PERSISTENCE =====
+// Every event is stored as its own session: triageSession_<id> holds the full state,
+// triageSessionsIndex holds the list shown on the start screen.
+// experiment.html keeps its sessions apart from the main app (own keys, no legacy import).
+const SESSIONS_INDEX_KEY = 'triageExpSessionsIndex';
+const SESSION_KEY_PREFIX = 'triageExpSession_';
+let currentSessionId = null;
+
+function getSessionsIndex() {
+  try { return JSON.parse(localStorage.getItem(SESSIONS_INDEX_KEY)) || []; } catch(e) { return []; }
+}
+
+function setSessionsIndex(list) {
+  localStorage.setItem(SESSIONS_INDEX_KEY, JSON.stringify(list));
+}
+
+function newSessionId() {
+  return Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+}
+
+function writeSession(id, state, updatedAt) {
+  localStorage.setItem(SESSION_KEY_PREFIX + id, JSON.stringify(state));
+  const list = getSessionsIndex().filter(x => x.id !== id);
+  list.push({
+    id, updatedAt,
+    eventName: state.eventName || '',
+    eventTime: state.eventTime || '',
+    eventEndTime: state.eventEndTime || '',
+    patientCount: (state.patients || []).length
+  });
+  setSessionsIndex(list);
+}
+
 function saveState() {
+  if (!eventName) return;
   try {
-    localStorage.setItem('triageAppState', JSON.stringify({
+    if (!currentSessionId) currentSessionId = newSessionId();
+    writeSession(currentSessionId, {
       eventName, eventTime, nextId, patients, transports, teams, hospitals, currentView,
       kamName, gdmName, gdmModalShown, teamSetupShown, hospitalSetupShown, eventEndTime
-    }));
+    }, new Date().toISOString());
   } catch(e) {}
 }
 
-function loadState() {
+function applyState(s) {
+  eventName = s.eventName || '';
+  eventTime = s.eventTime || '';
+  nextId = s.nextId || 1;
+  patients = (s.patients || []).map(p => ({ triageHistory: [], hospitalChangeHistory: [], sex: '', age: '', injuries: {}, ...p }));
+  transports = s.transports || [];
+  teams = s.teams || [];
+  hospitals = (s.hospitals || []).map(h => ({ redCapacity: 0, yellowCapacity: 0, ...h }));
+  currentView = s.currentView || 'triage';
+  kamName = s.kamName || '';
+  gdmName = s.gdmName || '';
+  gdmModalShown = s.gdmModalShown || false;
+  teamSetupShown = s.teamSetupShown || false;
+  hospitalSetupShown = s.hospitalSetupShown || false;
+  eventEndTime = s.eventEndTime || '';
+}
+
+function loadSession(id) {
   try {
-    const raw = localStorage.getItem('triageAppState');
+    const raw = localStorage.getItem(SESSION_KEY_PREFIX + id);
     if (!raw) return false;
-    const s = JSON.parse(raw);
-    eventName = s.eventName || '';
-    eventTime = s.eventTime || '';
-    nextId = s.nextId || 1;
-    patients = (s.patients || []).map(p => ({ triageHistory: [], hospitalChangeHistory: [], sex: '', age: '', injuries: {}, ...p }));
-    transports = s.transports || [];
-    teams = s.teams || [];
-    hospitals = (s.hospitals || []).map(h => ({ redCapacity: 0, yellowCapacity: 0, ...h }));
-    currentView = s.currentView || 'triage';
-    kamName = s.kamName || '';
-    gdmName = s.gdmName || '';
-    gdmModalShown = s.gdmModalShown || false;
-    teamSetupShown = s.teamSetupShown || false;
-    hospitalSetupShown = s.hospitalSetupShown || false;
-    eventEndTime = s.eventEndTime || '';
+    applyState(JSON.parse(raw));
+    currentSessionId = id;
     return true;
   } catch(e) { return false; }
 }
 
-function clearState() {
-  localStorage.removeItem('triageAppState');
+function deleteSession(id) {
+  localStorage.removeItem(SESSION_KEY_PREFIX + id);
+  setSessionsIndex(getSessionsIndex().filter(x => x.id !== id));
+}
+
+// One-time import of the single saved event from versions before 2.6.0.
+function migrateLegacyState() {
+  return; // experiment.html: never import the main app's legacy event
+  if (localStorage.getItem('triageSessionsMigrated') === '1') return;
+  try {
+    const raw = localStorage.getItem('triageAppState');
+    if (raw) {
+      const s = JSON.parse(raw);
+      if (s && s.eventName) writeSession(newSessionId(), s, new Date().toISOString());
+    }
+    localStorage.setItem('triageSessionsMigrated', '1');
+  } catch(e) {}
 }
 
 function now() {
@@ -4893,6 +5134,8 @@ function renderReport() {
   }
 
   document.getElementById('reportContent').innerHTML = html;
+  const mzWrap = document.getElementById('btnGenerateMzWrap');
+  if (mzWrap) mzWrap.style.display = eventEndTime ? '' : 'none';
 }
 
 // ===== BODY INJURY DIAGRAM =====
@@ -5769,8 +6012,9 @@ document.getElementById('selPatient').addEventListener('change', function() { re
 document.getElementById('selTeam').addEventListener('change', checkDispatchReady);
 document.getElementById('selHospital').addEventListener('change', checkDispatchReady);
 
-// ===== RESUME / NEW EVENT =====
-function resumeEvent() {
+// ===== RESUME / SAVED SESSIONS =====
+function resumeEvent(id) {
+  if (!loadSession(id)) { renderSessionsList(); return; }
   document.getElementById('setup').classList.add('hidden');
   document.getElementById('btnDownload').classList.add('hidden');
   document.getElementById('btnInfo').classList.add('hidden');
@@ -5780,34 +6024,47 @@ function resumeEvent() {
   switchView(currentView);
 }
 
-function freshEvent() {
-  if (!confirm(t('confirm_new_event'))) return;
-  clearState();
-  location.reload();
+function confirmDeleteSession(id) {
+  const entry = getSessionsIndex().find(x => x.id === id);
+  if (!entry) return;
+  if (!confirm(t('confirm_delete_session').replace('{name}', entry.eventName))) return;
+  deleteSession(id);
+  renderSessionsList();
+}
+
+function formatSessionDate(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return '—';
+  const loc = LOCALE_MAP[currentLang] || 'pl-PL';
+  return d.toLocaleDateString(loc, { day: '2-digit', month: '2-digit', year: 'numeric' }) + ' ' +
+    d.toLocaleTimeString(loc, { hour: '2-digit', minute: '2-digit' });
+}
+
+function renderSessionsList() {
+  const box = document.getElementById('savedSessions');
+  if (!box) return;
+  const list = getSessionsIndex().sort((x, y) => (y.updatedAt || '').localeCompare(x.updatedAt || ''));
+  if (!list.length) { box.innerHTML = ''; box.classList.add('hidden'); return; }
+  box.classList.remove('hidden');
+  box.innerHTML = `<div class="sessions-title">${t('sessions_title')} (${list.length})</div>` + list.map(e => `
+    <div class="session-item">
+      <button class="session-open" onclick="resumeEvent('${e.id}')">
+        <div class="session-name">${escHtml(e.eventName)}${e.eventEndTime ? ` <span class="session-ended">${t('sessions_ended')}</span>` : ''}</div>
+        <div class="session-meta">${t('sessions_last_change')}: ${formatSessionDate(e.updatedAt)} · ${e.patientCount || 0} ${t('sessions_patients')}</div>
+      </button>
+      <button class="session-delete" onclick="confirmDeleteSession('${e.id}')" title="${t('sessions_delete')}" aria-label="${t('sessions_delete')}">🗑</button>
+    </div>`).join('');
 }
 
 // ===== INIT =====
 (function init() {
-  if (loadState() && eventName) {
-    const setup = document.getElementById('setup');
-    const resumeDiv = document.createElement('div');
-    resumeDiv.innerHTML = `
-      <div style="margin-top:16px;padding:16px;background:var(--surface);border:1px solid var(--border2);border-radius:10px;">
-        <div style="color:var(--yellow-light);font-weight:700;margin-bottom:8px;">${t('resume_detected')}</div>
-        <div style="color:var(--text2);font-size:12px;margin-bottom:12px;">${escHtml(eventName)} — ${t('resume_started')} ${escHtml(eventTime)}</div>
-        <div style="display:flex;gap:8px;">
-          <button class="btn-start" onclick="resumeEvent()" style="flex:1;font-size:12px;padding:10px;">${t('resume_continue')}</button>
-          <button class="btn-start" onclick="freshEvent()" style="flex:1;font-size:12px;padding:10px;background:var(--border);color:var(--text2);">${t('resume_new')}</button>
-        </div>
-      </div>
-    `;
-    setup.appendChild(resumeDiv);
-  }
+  migrateLegacyState();
   // Set initial language
   document.documentElement.lang = currentLang;
   const langSelect = document.getElementById('langSelect');
   if (langSelect) langSelect.value = currentLang;
   applyStaticTranslations();
+  renderSessionsList();
   initHelp();
   // Check for URL import (?i=...)
   if (checkUrlImport()) return; // Wait for user to accept/reject
@@ -5848,6 +6105,496 @@ function dismissInstallBanner(platform) {
 // ===== SERVICE WORKER =====
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js');
+}
+
+// ===== MZ DOCUMENT GENERATION =====
+function openMzModal() {
+  expLogEvent('mz_docs_open', {});
+  renderMzModalBody();
+  document.getElementById('mzModal').classList.add('open');
+}
+
+function closeMzModal() {
+  document.getElementById('mzModal').classList.remove('open');
+}
+
+function toggleMzSection(id) {
+  document.getElementById(id).classList.toggle('mz-skipped');
+}
+
+function mzSection(id, title, bodyHtml) {
+  return `<div class="mz-section" id="${id}">
+    <div class="mz-section-header">
+      <span class="mz-section-title">${title}</span>
+      <button class="mz-skip-btn" onclick="toggleMzSection('${id}')">Pomiń →</button>
+    </div>
+    <div class="mz-section-body">${bodyHtml}</div>
+  </div>`;
+}
+
+function renderMzModalBody() {
+  const transportedCount = patients.filter(p => p.hospitalId).length;
+  const onSceneCount = patients.filter(p => p.status === 'na_miejscu').length;
+
+  // Section 1: Dane ogólne
+  const sec1 = mzSection('mz-sec-general', 'Dane ogólne (Raport — Sek. 1, 8, 9)', `
+    <div class="mz-field-row"><label>Dysponent (dyspozytornia)</label><input class="mz-field-input" id="mz-dysponent" placeholder="np. WSRM w Warszawie"></div>
+    <div class="mz-field-row"><label>WKRM województwo</label><input class="mz-field-input" id="mz-wkrm" placeholder="np. mazowieckie"></div>
+    <div class="mz-field-row"><label>Wysłano do WKRM</label><select class="mz-select" id="mz-sent-wkrm"><option value="NIE">NIE</option><option value="TAK">TAK</option></select></div>
+    <div class="mz-field-row"><label>Autor raportu</label><input class="mz-field-input" id="mz-author" placeholder="Imię i nazwisko"></div>
+  `);
+
+  // Section 2: Typy ZRM
+  const zrmRows = teams.length
+    ? teams.map(tm => `<div class="mz-field-row"><label>${escHtml(tm.name)}</label><select class="mz-select" id="mz-zrm-${tm.id}"><option value="P">P</option><option value="S">S</option><option value="LZRM">LZRM</option></select></div>`).join('')
+    : '<p style="color:var(--text3);font-size:12px">Brak zespołów ZRM</p>';
+  const sec2 = mzSection('mz-sec-zrm', 'Typy ZRM (Raport — Sek. 5)', zrmRows);
+
+  // Section 3: KAM
+  const sec3 = mzSection('mz-sec-kam', 'Szczegóły KAM (Raport — Sek. 6)', `
+    <div class="mz-field-row"><label>Imię i nazwisko KAM</label><input class="mz-field-input" id="mz-kam-name" value="${escHtml(kamName)}"></div>
+    <div class="mz-field-row"><label>Rola KAM</label><select class="mz-select" id="mz-kam-role"><option value="Ratownik Medyczny">Ratownik Medyczny</option><option value="Lekarz">Lekarz</option><option value="Pielęgniarka">Pielęgniarka</option></select></div>
+    <div class="mz-field-row"><label>Pełnił funkcję od</label><input class="mz-field-input" id="mz-kam-from" value="${escHtml(eventTime)}"></div>
+    <div class="mz-field-row"><label>Pełnił funkcję do</label><input class="mz-field-input" id="mz-kam-to" value="${escHtml(eventEndTime)}"></div>
+  `);
+
+  // Section 4: Sposoby transportu
+  const sec4 = mzSection('mz-sec-transport', 'Sposoby transportu (Raport — Sek. 7)', `
+    <div class="mz-field-row mz-field-readonly"><label>Łącznie poszkodowanych (auto)</label><span class="mz-auto-value">${patients.length}</span></div>
+    <div class="mz-field-row mz-field-readonly"><label>Przetransportowanych (auto)</label><span class="mz-auto-value">${transportedCount}</span></div>
+    <div class="mz-field-row mz-field-readonly"><label>Pozostali na miejscu (auto)</label><span class="mz-auto-value">${onSceneCount}</span></div>
+    <div class="mz-field-row"><label>Drogą powietrzną</label><input class="mz-field-input mz-number" id="mz-tr-air" type="number" min="0" value="0"></div>
+    <div class="mz-field-row"><label>Drogą naziemną bez ZRM</label><input class="mz-field-input mz-number" id="mz-tr-ground-other" type="number" min="0" value="0"></div>
+    <div class="mz-field-row"><label>Drogą wodną</label><input class="mz-field-input mz-number" id="mz-tr-water" type="number" min="0" value="0"></div>
+    <div class="mz-field-row"><label>Na miejscu bez transportu</label><input class="mz-field-input mz-number" id="mz-tr-onscene" type="number" min="0" value="0"></div>
+    <div class="mz-field-row"><label>Nie wyrazili zgody</label><input class="mz-field-input mz-number" id="mz-tr-no-consent" type="number" min="0" value="0"></div>
+    <div class="mz-field-row"><label>Odmówili udzielenia pomocy</label><input class="mz-field-input mz-number" id="mz-tr-refused" type="number" min="0" value="0"></div>
+    <div class="mz-field-row"><label>Samodzielnie oddalili się</label><input class="mz-field-input mz-number" id="mz-tr-left" type="number" min="0" value="0"></div>
+  `);
+
+  // Section 5: Dane szpitali
+  const deptLabels = ['OIT','N-chir (neurochirurgia)','Ortopedia','Chirurgia ogólna','Chirurgia naczyniowa','SOR'];
+  const deptKeys   = ['oit','neurochir','ortopedia','chir-ogolna','chir-naczyniowa','sor'];
+
+  const hospCards = hospitals.map(h => {
+    const deptRows = deptLabels.map((d, i) => `<tr><td>${d}</td>
+      <td><input class="mz-field-input mz-number" id="mz-h${h.id}-dept-${deptKeys[i]}-1h" type="number" min="0" placeholder="—"></td>
+      <td><input class="mz-field-input mz-number" id="mz-h${h.id}-dept-${deptKeys[i]}-2h" type="number" min="0" placeholder="—"></td></tr>`).join('');
+    return `<div class="mz-hospital-card">
+      <div class="mz-hospital-card-header" onclick="this.parentElement.classList.toggle('mz-collapsed')">
+        🏥 ${escHtml(h.name)}
+        <span style="color:var(--text3);font-size:11px;margin-left:6px">🔴${h.redCapacity} 🟡${h.yellowCapacity}</span>
+        <span style="flex:1"></span><span style="font-size:10px;color:var(--text3)">▲</span>
+      </div>
+      <div class="mz-hospital-card-body">
+        <div class="mz-field-row"><label>Nr telefonu</label><input class="mz-field-input" id="mz-h${h.id}-phone" placeholder="________"></div>
+        <table class="mz-table">
+          <thead><tr><th>Zasób</th><th>1 godz.</th><th>2 godz.</th></tr></thead>
+          <tbody>
+            <tr><td>Stanowiska ITM (z resp.)</td>
+              <td><input class="mz-field-input mz-number" id="mz-h${h.id}-itm-1h" type="number" min="0" placeholder="—"></td>
+              <td><input class="mz-field-input mz-number" id="mz-h${h.id}-itm-2h" type="number" min="0" placeholder="—"></td></tr>
+            <tr><td>Wolne respiratory (poza ITM)</td>
+              <td><input class="mz-field-input mz-number" id="mz-h${h.id}-resp-1h" type="number" min="0" placeholder="—"></td>
+              <td><input class="mz-field-input mz-number" id="mz-h${h.id}-resp-2h" type="number" min="0" placeholder="—"></td></tr>
+            <tr><td>Stanowiska IN</td>
+              <td><input class="mz-field-input mz-number" id="mz-h${h.id}-in-1h" type="number" min="0" placeholder="—"></td>
+              <td><input class="mz-field-input mz-number" id="mz-h${h.id}-in-2h" type="number" min="0" placeholder="—"></td></tr>
+            <tr><td>Bloki operacyjne</td>
+              <td><input class="mz-field-input mz-number" id="mz-h${h.id}-or-1h" type="number" min="0" placeholder="—"></td>
+              <td><input class="mz-field-input mz-number" id="mz-h${h.id}-or-2h" type="number" min="0" placeholder="—"></td></tr>
+          </tbody>
+        </table>
+        <table class="mz-table" style="margin-top:8px">
+          <thead><tr><th>Oddział</th><th>1 godz.</th><th>2 godz.</th></tr></thead>
+          <tbody>${deptRows}</tbody>
+        </table>
+      </div>
+    </div>`;
+  }).join('') || '<p style="color:var(--text3);font-size:12px">Brak szpitali</p>';
+
+  const sec5 = mzSection('mz-sec-hospitals', 'Dane szpitali (Tabela Szpitali — Zał. 13)', hospCards);
+
+  document.getElementById('mzModalBody').innerHTML = sec1 + sec2 + sec3 + sec4 + sec5;
+}
+
+function genZal12() {
+  const ZONE_NAMES = {
+    head:'Głowa', chest:'Kl. piersiowa', abdomen:'Brzuch',
+    upperBack:'Górna cz. pleców', lowerBack:'Dolna cz. pleców',
+    leftArm:'Lewa ręka', rightArm:'Prawa ręka',
+    leftLeg:'Lewa noga', rightLeg:'Prawa noga'
+  };
+  const TYPE_NAMES = {
+    fracture:'złamanie', bleeding:'krwawienie', burn:'oparzenie',
+    wound:'rana', swelling:'obrzęk', pain:'ból', amputation:'amputacja'
+  };
+
+  function injText(inj) {
+    if (!inj) return '';
+    return Object.entries(inj)
+      .filter(([, types]) => types && types.length)
+      .map(([zone, types]) => `${ZONE_NAMES[zone]||zone}: ${types.map(ty => TYPE_NAMES[ty]||ty).join(', ')}`)
+      .join('<br>');
+  }
+
+  const groups = [
+    { key:'T1', label:'CZERWONI', bg:'#dc2626', textColor:'#fff' },
+    { key:'T2', label:'ŻÓŁCI',    bg:'#ca8a04', textColor:'#000' },
+    { key:'T3', label:'ZIELONI',  bg:'#16a34a', textColor:'#fff' },
+    { key:'T4', label:'CZARNI',   bg:'#374151', textColor:'#fff', black:true }
+  ];
+
+  let html = `<div class="mz-doc-header">
+    <div class="mz-doc-num">ZAŁĄCZNIK NR 12</div>
+    <h2>TABELA DYSLOKACJI POSZKODOWANYCH</h2>
+    <p>Zdarzenie: ${escHtml(eventName||'________')} &nbsp;|&nbsp; Data: ${escHtml(eventTime||'________')} &nbsp;|&nbsp; KAM: ${escHtml(kamName||'________')}</p>
+  </div>`;
+
+  let globalNr = 1;
+  for (const g of groups) {
+    const pts = patients.filter(p => p.triage === g.key);
+    const cols = g.black ? 3 : 5;
+    html += `<table class="mz-triage-table">
+      <thead>
+        <tr style="background:${g.bg}">
+          <th colspan="${cols}" style="color:${g.textColor};font-size:13px;padding:6px 10px;text-align:left">
+            ${g.label} — ${pts.length} poszkodowanych
+          </th>
+        </tr>
+        <tr class="mz-triage-col-header">
+          <th style="width:36px">Nr</th>
+          <th>Obrażenia ciała</th>
+          <th>Dodatkowy opis</th>
+          ${g.black ? '' : '<th style="width:90px">ZRM</th><th style="width:130px">Szpital</th>'}
+        </tr>
+      </thead>
+      <tbody>`;
+    if (pts.length === 0) {
+      html += `<tr><td colspan="${cols}" style="text-align:center;color:#888;padding:10px;font-style:italic">Brak poszkodowanych w tej grupie</td></tr>`;
+    } else {
+      pts.forEach(p => {
+        const team = teams.find(t => t.id === p.teamId);
+        const hosp = hospitals.find(h => h.id === p.hospitalId);
+        html += `<tr>
+          <td style="text-align:center;font-weight:700">${globalNr++}</td>
+          <td>${injText(p.injuries)}</td>
+          <td>${p.notes ? escHtml(p.notes) : ''}</td>
+          ${g.black ? '' : `<td>${team ? escHtml(team.name) : '________'}</td><td>${hosp ? escHtml(hosp.name) : '________'}</td>`}
+        </tr>`;
+      });
+    }
+    html += `</tbody></table>`;
+  }
+  return html;
+}
+
+function genZal13(sup) {
+  const fill = v => (v !== undefined && v !== null && v !== '') ? escHtml(String(v)) : '________';
+
+  const DEPT_LABELS = ['OIT','N-chir (neurochirurgia)','Ortopedia','Chirurgia ogólna','Chirurgia naczyniowa','SOR'];
+  const DEPT_KEYS   = ['oit','neurochir','ortopedia','chir-ogolna','chir-naczyniowa','sor'];
+
+  let html = `<div class="mz-doc-header">
+    <div class="mz-doc-num">ZAŁĄCZNIK NR 13</div>
+    <h2>TABELA SZPITALE</h2>
+    <p>Zdarzenie: ${escHtml(eventName||'________')}</p>
+  </div>`;
+
+  if (hospitals.length === 0) {
+    html += '<p style="color:#888;font-style:italic">Brak szpitali w zdarzeniu.</p>';
+    return html;
+  }
+
+  hospitals.forEach(h => {
+    const hd = (!sup.skipHospitals && sup.hospitalData && sup.hospitalData[h.id]) ? sup.hospitalData[h.id] : {};
+    const f  = k => fill(hd[k]);
+
+    const deptRows = DEPT_LABELS.map((d, i) => {
+      const dept = (hd.depts || {})[DEPT_KEYS[i]] || {};
+      return `<tr><td>${d}</td><td>${fill(dept.h1)}</td><td>${fill(dept.h2)}</td><td></td></tr>`;
+    }).join('');
+
+    html += `<div class="mz-hosp-card-print">
+      <div class="mz-hosp-title">${escHtml(h.name)}</div>
+      <div class="mz-hosp-meta">
+        Nr telefonu: <strong>${fill(hd.phone)}</strong>
+        &nbsp;&nbsp;Możliwość przyjęcia — CZERWONEJ: <strong>${h.redCapacity||'___'}</strong>
+        &nbsp;ŻÓŁTEJ: <strong>${h.yellowCapacity||'___'}</strong>
+      </div>
+      <p class="mz-sub-heading">DOSTĘPNOŚĆ (przy wstrzymaniu planowych zabiegów):</p>
+      <table class="mz-print-table">
+        <thead><tr><th>Zasób</th><th>W ciągu 1 godz.</th><th>W ciągu 2 godz.</th><th>Uwagi</th></tr></thead>
+        <tbody>
+          <tr><td>Liczba stanowisk ITM (z respiratorem)</td><td>${f('itm1h')}</td><td>${f('itm2h')}</td><td></td></tr>
+          <tr><td>Liczba wolnych RESP. (poza stanowiskami ITM)</td><td>${f('resp1h')}</td><td>${f('resp2h')}</td><td></td></tr>
+          <tr><td>Liczba stanowisk IN</td><td>${f('in1h')}</td><td>${f('in2h')}</td><td></td></tr>
+          <tr><td>Bloki operacyjne</td><td>${f('or1h')}</td><td>${f('or2h')}</td><td></td></tr>
+        </tbody>
+      </table>
+      <p class="mz-sub-heading" style="margin-top:8px">ODDZIAŁY:</p>
+      <table class="mz-print-table">
+        <thead><tr><th>Oddział</th><th>W ciągu 1 godz.</th><th>W ciągu 2 godz.</th><th>Uwagi</th></tr></thead>
+        <tbody>${deptRows}</tbody>
+      </table>
+    </div>`;
+  });
+
+  return html;
+}
+
+function genZal14(sup) {
+  const fill = v => (v !== undefined && v !== null && v !== '') ? escHtml(String(v)) : '________';
+  const blank = () => '________';
+
+  const counts = { T1:0, T2:0, T3:0, T4:0 };
+  patients.forEach(p => counts[p.triage]++);
+
+  const zrmTypeCounts = { S:0, P:0, LZRM:0 };
+  if (!sup.skipZrmTypes) {
+    teams.forEach(tm => { zrmTypeCounts[sup.zrmTypes[tm.id] || 'P']++; });
+  }
+
+  const kamRole = sup.skipKam ? '' : (sup.kamRole || '');
+  const isLekarz   = kamRole === 'Lekarz'            ? 'TAK' : 'NIE';
+  const isRatownik = kamRole === 'Ratownik Medyczny' ? 'TAK' : 'NIE';
+  const isPieleg   = kamRole === 'Pielęgniarka'      ? 'TAK' : 'NIE';
+
+  const byHosp = {};
+  patients.filter(p => p.hospitalId).forEach(p => {
+    if (!byHosp[p.hospitalId]) byHosp[p.hospitalId] = { T1:0, T2:0, T3:0 };
+    if (p.triage !== 'T4') byHosp[p.hospitalId][p.triage]++;
+  });
+
+  const genTime = new Date().toLocaleTimeString('pl-PL', { hour:'2-digit', minute:'2-digit' });
+
+  return `<div class="mz-doc-header">
+    <div class="mz-doc-num">ZAŁĄCZNIK NR 14</div>
+    <h2>RAPORT Z PRZEBIEGU ZDARZENIA<br>Z DUŻĄ LICZBĄ POSZKODOWANYCH</h2>
+  </div>
+
+  <div class="mz-report-section">
+    <div class="mz-report-label">1. Dysponent</div>
+    <div class="mz-report-value">${fill(sup.skipGeneral ? '' : sup.dysponent)}</div>
+  </div>
+
+  <div class="mz-report-section">
+    <div class="mz-report-label">2. Data zdarzenia</div>
+    <div class="mz-report-value">
+      Data wystąpienia zdarzenia: ${fill(eventTime)}<br>
+      Godzina przyjęcia powiadomienia przez DM: ${fill(eventTime)}
+    </div>
+  </div>
+
+  <div class="mz-report-section">
+    <div class="mz-report-label">3. Data zakończenia akcji</div>
+    <div class="mz-report-value">${fill(eventEndTime)}</div>
+  </div>
+
+  <div class="mz-report-section">
+    <div class="mz-report-label">4. GDM</div>
+    <div class="mz-report-value">Imię i nazwisko GDM: ${fill(gdmName)} &nbsp;|&nbsp; KOD GDM: ________</div>
+  </div>
+
+  <div class="mz-report-section">
+    <div class="mz-report-label">5. ZRM</div>
+    <div class="mz-report-value">
+      <table class="mz-print-table" style="width:auto;margin-bottom:8px">
+        <thead><tr><th>Typ ZRM</th><th>Liczba</th></tr></thead>
+        <tbody>
+          <tr><td>"S"</td><td>${sup.skipZrmTypes ? blank() : zrmTypeCounts.S}</td></tr>
+          <tr><td>"P"</td><td>${sup.skipZrmTypes ? blank() : zrmTypeCounts.P}</td></tr>
+          <tr><td>"LZRM"</td><td>${sup.skipZrmTypes ? blank() : zrmTypeCounts.LZRM}</td></tr>
+        </tbody>
+      </table>
+      Kryptonimy ZRM biorących udział w zdarzeniu: ${teams.length ? teams.map(t => escHtml(t.name)).join(', ') : blank()}
+    </div>
+  </div>
+
+  <div class="mz-report-section">
+    <div class="mz-report-label">6. KAM</div>
+    <div class="mz-report-value">
+      <table class="mz-print-table">
+        <thead><tr><th>Imię i nazwisko</th><th>Kryptonim ZRM</th><th>Od godz.</th><th>Do godz.</th><th>Lekarz</th><th>Ratownik Med.</th><th>Pielęgniarka</th></tr></thead>
+        <tbody><tr>
+          <td>${fill(sup.skipKam ? '' : sup.kamNameSup)}</td>
+          <td>________</td>
+          <td>${fill(sup.skipKam ? '' : sup.kamFrom)}</td>
+          <td>${fill(sup.skipKam ? '' : sup.kamTo)}</td>
+          <td>${sup.skipKam ? blank() : isLekarz}</td>
+          <td>${sup.skipKam ? blank() : isRatownik}</td>
+          <td>${sup.skipKam ? blank() : isPieleg}</td>
+        </tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="mz-report-section">
+    <div class="mz-report-label">7. Zestawienie poszkodowanych uczestniczących w zdarzeniu</div>
+    <div class="mz-report-value">
+      <strong>Łączna liczba poszkodowanych: ${patients.length}</strong>
+      <table class="mz-print-table" style="margin-top:8px">
+        <thead><tr><th>Kategoria</th><th>Liczba</th></tr></thead>
+        <tbody>
+          <tr><td>Drogą powietrzną</td><td>${sup.skipTransport ? blank() : sup.transportAir}</td></tr>
+          <tr><td>Drogą naziemną przez ZRM</td><td>${sup.skipTransport ? blank() : sup.transportGroundZrm}</td></tr>
+          <tr><td>Drogą naziemną bez ZRM (inne środki transportu)</td><td>${sup.skipTransport ? blank() : sup.transportGroundOther}</td></tr>
+          <tr><td>Drogą wodną</td><td>${sup.skipTransport ? blank() : sup.transportWater}</td></tr>
+          <tr><td>Udzielono pomocy na miejscu, brak transportu do SOR/IP/JOS</td><td>${sup.skipTransport ? blank() : sup.transportOnScene}</td></tr>
+          <tr><td>Nie wyrazili zgody na transport do SOR/IP/JOS</td><td>${sup.skipTransport ? blank() : sup.transportNoConsent}</td></tr>
+          <tr><td>Odmówili udzielenia pomocy (brak zgody na badanie)</td><td>${sup.skipTransport ? blank() : sup.transportRefused}</td></tr>
+          <tr><td>Samodzielnie oddalili się z miejsca zdarzenia</td><td>${sup.skipTransport ? blank() : sup.transportLeft}</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="mz-report-section">
+    <div class="mz-report-label">8. Wysłanie do WKRM</div>
+    <div class="mz-report-value">
+      Raport przesłany: ${sup.skipGeneral ? blank() : (sup.sentToWkrm ? 'TAK' : 'NIE')}
+      &nbsp;|&nbsp; do WKRM województwa: ${fill(sup.skipGeneral ? '' : sup.wkrmProvince)}
+    </div>
+  </div>
+
+  <div class="mz-report-section">
+    <div class="mz-report-label">9. Autor raportu</div>
+    <div class="mz-report-value">
+      Raport przygotował: ${fill(sup.skipGeneral ? '' : sup.reportAuthor)}
+      &nbsp;|&nbsp; Godzina: ${genTime}
+    </div>
+  </div>
+
+  <div class="mz-report-section">
+    <div class="mz-report-label">Załącznik — Zestawienie poszkodowanych per podmiot leczniczy</div>
+    <div class="mz-report-value">
+      <table class="mz-print-table">
+        <thead><tr><th>Podmiot leczniczy</th><th>Czerwoni (T1)</th><th>Żółci (T2)</th><th>Zieloni (T3)</th><th>Łącznie</th></tr></thead>
+        <tbody>${hospitals.map(h => {
+          const hd = byHosp[h.id] || { T1:0, T2:0, T3:0 };
+          return `<tr>
+            <td>${escHtml(h.name)}</td>
+            <td>${hd.T1}</td><td>${hd.T2}</td><td>${hd.T3}</td>
+            <td><strong>${hd.T1 + hd.T2 + hd.T3}</strong></td>
+          </tr>`;
+        }).join('')}</tbody>
+      </table>
+      <p style="margin-top:6px">
+        Podsumowanie segregacji: 🔴 T1=${counts.T1} &nbsp; 🟡 T2=${counts.T2} &nbsp; 🟢 T3=${counts.T3} &nbsp; ⬛ T4=${counts.T4}
+      </p>
+    </div>
+  </div>`;
+}
+
+function collectMzSupplement() {
+  const v  = id => (document.getElementById(id)?.value  || '').trim();
+  const n  = id => parseInt(document.getElementById(id)?.value || '0') || 0;
+  const sk = id => !!document.getElementById(id)?.classList.contains('mz-skipped');
+
+  const deptKeys = ['oit','neurochir','ortopedia','chir-ogolna','chir-naczyniowa','sor'];
+  const transportedCount = patients.filter(p => p.hospitalId).length;
+  const air         = n('mz-tr-air');
+  const groundOther = n('mz-tr-ground-other');
+  const water       = n('mz-tr-water');
+
+  return {
+    skipGeneral:   sk('mz-sec-general'),
+    dysponent:     v('mz-dysponent'),
+    wkrmProvince:  v('mz-wkrm'),
+    sentToWkrm:    v('mz-sent-wkrm') === 'TAK',
+    reportAuthor:  v('mz-author'),
+
+    skipZrmTypes:  sk('mz-sec-zrm'),
+    zrmTypes:      Object.fromEntries(teams.map(tm => [tm.id, v(`mz-zrm-${tm.id}`) || 'P'])),
+
+    skipKam:       sk('mz-sec-kam'),
+    kamNameSup:    v('mz-kam-name') || kamName,
+    kamRole:       v('mz-kam-role') || 'Ratownik Medyczny',
+    kamFrom:       v('mz-kam-from') || eventTime,
+    kamTo:         v('mz-kam-to')   || eventEndTime,
+
+    skipTransport:        sk('mz-sec-transport'),
+    transportAir:         air,
+    transportGroundZrm:   Math.max(0, transportedCount - air - groundOther - water),
+    transportGroundOther: groundOther,
+    transportWater:       water,
+    transportOnScene:     n('mz-tr-onscene'),
+    transportNoConsent:   n('mz-tr-no-consent'),
+    transportRefused:     n('mz-tr-refused'),
+    transportLeft:        n('mz-tr-left'),
+
+    skipHospitals: sk('mz-sec-hospitals'),
+    hospitalData:  Object.fromEntries(hospitals.map(h => [h.id, {
+      phone:  v(`mz-h${h.id}-phone`),
+      itm1h:  v(`mz-h${h.id}-itm-1h`),  itm2h: v(`mz-h${h.id}-itm-2h`),
+      resp1h: v(`mz-h${h.id}-resp-1h`), resp2h: v(`mz-h${h.id}-resp-2h`),
+      in1h:   v(`mz-h${h.id}-in-1h`),   in2h:  v(`mz-h${h.id}-in-2h`),
+      or1h:   v(`mz-h${h.id}-or-1h`),   or2h:  v(`mz-h${h.id}-or-2h`),
+      depts:  Object.fromEntries(deptKeys.map(d => [d, {
+        h1: v(`mz-h${h.id}-dept-${d}-1h`),
+        h2: v(`mz-h${h.id}-dept-${d}-2h`)
+      }]))
+    }]))
+  };
+}
+
+function generateMzHtml(sup) {
+  const dateStr = new Date().toLocaleDateString('pl-PL');
+  const css = `
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#111;background:#fff}
+.doc-page{padding:16mm 14mm}
+.page-break{page-break-before:always}
+@media print{.page-break{page-break-before:always}}
+@page{size:A4;margin:0}
+.mz-doc-header{margin-bottom:14px;border-bottom:2px solid #111;padding-bottom:8px}
+.mz-doc-num{font-size:11px;color:#555;letter-spacing:.08em;font-weight:600;margin-bottom:2px}
+.mz-doc-header h2{font-size:15px;font-weight:700;margin:2px 0}
+.mz-doc-header p{font-size:11px;color:#444;margin-top:4px}
+.mz-triage-table{width:100%;border-collapse:collapse;margin-bottom:14px;font-size:11px}
+.mz-triage-table th,.mz-triage-table td{border:1px solid #ccc;padding:4px 6px;vertical-align:top}
+.mz-triage-col-header th{background:#f0f0f0;font-weight:600}
+.mz-triage-table tbody tr:nth-child(even){background:#fafafa}
+.mz-hosp-card-print{border:1px solid #aaa;border-radius:3px;padding:10px;margin-bottom:10px;page-break-inside:avoid}
+.mz-hosp-title{font-size:13px;font-weight:700;margin-bottom:4px}
+.mz-hosp-meta{font-size:11px;color:#444;margin-bottom:6px}
+.mz-sub-heading{font-size:11px;font-weight:700;margin:6px 0 3px}
+.mz-print-table{width:100%;border-collapse:collapse;font-size:11px}
+.mz-print-table th,.mz-print-table td{border:1px solid #ccc;padding:4px 8px;text-align:left}
+.mz-print-table th{background:#f0f0f0;font-weight:600}
+.mz-report-section{margin-bottom:10px;border:1px solid #ddd;border-radius:3px;overflow:hidden;page-break-inside:avoid}
+.mz-report-label{background:#1a1a2e;color:#fff;font-weight:700;font-size:11px;padding:5px 10px;letter-spacing:.04em}
+.mz-report-value{padding:8px 10px;font-size:11px;line-height:1.5}
+`;
+  return `<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Dokumenty MZ — ${escHtml(eventName||'Zdarzenie')} — ${dateStr}</title>
+  <style>${css}</style>
+</head>
+<body>
+  <div class="doc-page">${genZal12()}</div>
+  <div class="doc-page page-break">${genZal13(sup)}</div>
+  <div class="doc-page page-break">${genZal14(sup)}</div>
+</body>
+</html>`;
+}
+
+function downloadMzDocs() {
+  const sup = collectMzSupplement();
+  const html = generateMzHtml(sup);
+  const dateStr = new Date().toISOString().slice(0, 10);
+  const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `dokumenty-mci-${dateStr}.html`;
+  expLogEvent('mz_docs_download', { patients: patients.length });
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(a.href);
+  closeMzModal();
 }
 </script>
 
