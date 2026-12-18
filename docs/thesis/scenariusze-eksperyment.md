@@ -8,8 +8,12 @@
 
 | Sekwencja | Sesja 1 | Przerwa | Sesja 2 |
 |-----------|---------|---------|---------|
-| **AB** (n=~połowa) | Scenariusz 1 — metoda tradycyjna | 15 min | Scenariusz 2 — aplikacja TRIAGE MCI |
-| **BA** (n=~połowa) | Scenariusz 1 — aplikacja TRIAGE MCI | 15 min | Scenariusz 2 — metoda tradycyjna |
+| **S1** (n=¼) | Scenariusz 1 — metoda tradycyjna | 15 min | Scenariusz 2 — aplikacja TRIAGE MCI |
+| **S2** (n=¼) | Scenariusz 1 — aplikacja TRIAGE MCI | 15 min | Scenariusz 2 — metoda tradycyjna |
+| **S3** (n=¼) | Scenariusz 2 — metoda tradycyjna | 15 min | Scenariusz 1 — aplikacja TRIAGE MCI |
+| **S4** (n=¼) | Scenariusz 2 — aplikacja TRIAGE MCI | 15 min | Scenariusz 1 — metoda tradycyjna |
+
+Przydział: randomizacja blokowa (bloki po 4), osobno dla studentów i czynnych ratowników — patrz skrypt-eksperymentu-dm.md, sekcja H.
 
 ### Co przygotować
 
@@ -19,17 +23,21 @@
 - Papierowa Tabela Dyslokacji (wydrukowany szablon — patrz niżej)
 - 12× papierowy diagram ciała (przód + tył) z polem tekstowym do opisu obrażeń
 - Lista ZRM i szpitali (wydrukowana — patrz niżej)
-- Pusta kartka A4 + długopis (do sporządzenia raportu odręcznego)
+- Wydrukowane formularze Tabeli Szpitali (zał. 13) i Raportu z przebiegu zdarzenia (zał. 14) + długopis
+- Kolorowe znaczniki do oznaczenia kategorii na kartach pacjentów
 
 **Dla każdego uczestnika — sesja z aplikacją:**
 - Komplet 12 kart pacjentów (wydrukowane, wycięte, w kopercie)
 - Stoper (lub osoba mierząca czas)
-- Smartfon z zainstalowaną aplikacją TRIAGE MCI v2.4.0 w wersji eksperymentalnej (`experiment.html`) — nowe zdarzenie; dane ZRM i szpitali importowane automatycznie przez SMS z linku wygenerowanego na stronie dyspozytora (`dyspozytor/experiment.html`)
+- Kolorowe znaczniki do oznaczenia kategorii na kartach pacjentów
+- Smartfon z zainstalowaną aplikacją TRIAGE MCI v2.6.0 w wersji eksperymentalnej (`experiment.html`) — nowe zdarzenie, pusta lista zapisanych zdarzeń; dane ZRM i szpitali importowane automatycznie przez SMS z linku wygenerowanego na stronie dyspozytora (`dyspozytor/experiment.html`)
 - Przygotowany SMS z linkiem (wygenerowany wcześniej przez prowadzącego na stronie `dyspozytor/experiment.html`)
 
 **Dla prowadzącego:**
 - Klucz referencyjny (na końcu tego dokumentu)
-- Lista kontrolna kompletności Raportu GDM (10 pkt)
+- Karta przebiegu sesji (kategorie oznaczone na kartach + decyzje dyslokacyjne przekazane DM) — podstawa oceny poprawności dokumentacji (WPD)
+- Lista audytu WPD i lista kontrolna kompletności zał. 14 (10 pkt)
+- Karta informacyjna do pól ręcznych dokumentacji (dyspozytornia, WKRM, typy ZRM) — identyczna w obu metodach
 - Karta ocen (formularz obserwatora, 3-poziomowa skala — patrz niżej)
 - Arkusz zbiorczy wyników
 - Kwestionariusz SUS (po obu sesjach)
@@ -38,14 +46,14 @@
 
 > Otrzymujesz kopertę zawierającą 12 kart pacjentów. Każda karta opisuje jednego poszkodowanego ze zdarzenia masowego. Otrzymujesz też listę dostępnych zespołów ZRM i szpitali. Twoim zadaniem jest:
 >
-> 1. Przeprowadzić segregację medyczną algorytmem START — przypisać każdemu poszkodowanemu kategorię: T1 (czerwony), T2 (żółty), T3 (zielony) lub T4 (czarny), a także udokumentować obrażenia na diagramie ciała.
-> 2. Przeprowadzić dyslokację — przypisać poszkodowanych z grupy czerwonej i żółtej do zespołów ZRM (z listy) oraz wskazać szpitale docelowe (z listy).
-> 3. Sporządzić raport ze zdarzenia.
+> 1. Przeprowadzić segregację medyczną algorytmem START — przypisać każdemu poszkodowanemu kategorię: T1 (czerwony), T2 (żółty), T3 (zielony) lub T4 (czarny), oznaczyć ją na karcie kolorowym znacznikiem, a także udokumentować obrażenia na diagramie ciała.
+> 2. Przeprowadzić dyslokację — przypisać poszkodowanych z grupy czerwonej i żółtej do zespołów ZRM (z listy) oraz wskazać szpitale docelowe (z listy). Każdą decyzję przekazujesz ustnie Dyspozytorowi Medycznemu.
+> 3. Przygotować dokumentację zdarzenia: Tabelę Dyslokacji Poszkodowanych, Tabelę Szpitali i Raport z przebiegu zdarzenia (zał. 12, 13, 14 Procedury MZ).
 >
-> **Metoda tradycyjna:** Wyniki segregacji zapisujesz na papierowej Tabeli Dyslokacji, zaznaczając obrażenia na papierowym diagramie ciała i opisując je w polu tekstowym. Dyslokację zapisujesz w kolumnach ZRM i Szpital. Raport sporządzasz odręcznie na kartce.
-> **Metoda z aplikacją:** Korzystasz z aplikacji TRIAGE MCI v2.4.0 na smartfonie. Segregujesz pacjentów kreatorem START, zaznaczając płeć, wiek oraz obrażenia na interaktywnym diagramie ciała (SVG). Po informacji od DM — importujesz dane ZRM i szpitali z SMS-a (link od dyspozytora), wpisujesz dane GDM. Dysponujesz transport i na końcu generujesz raport z zakończeniem zdarzenia.
+> **Metoda tradycyjna:** Wyniki segregacji zapisujesz na papierowej Tabeli Dyslokacji, zaznaczając obrażenia na papierowym diagramie ciała i opisując je w polu tekstowym. Dyslokację zapisujesz w kolumnach ZRM i Szpital. Na koniec uzupełniasz Tabelę Szpitali i wypełniasz formularz Raportu z przebiegu zdarzenia.
+> **Metoda z aplikacją:** Korzystasz z aplikacji TRIAGE MCI v2.6.0 na smartfonie. Segregujesz pacjentów kreatorem START, zaznaczając płeć, wiek oraz obrażenia na interaktywnym diagramie ciała (SVG). Po informacji od DM — importujesz dane ZRM i szpitali z SMS-a (link od dyspozytora), wpisujesz dane GDM. Dysponujesz transport, na końcu kończysz zdarzenie i generujesz dokumenty MZ (zał. 12, 13, 14), uzupełniając dane w oknie dokumentów.
 >
-> Możesz przeglądać karty w dowolnej kolejności. Nie ma limitu czasu, ale pracuj tak szybko jak potrafisz — czas jest mierzony od momentu otwarcia koperty do momentu, gdy zgłosisz ukończenie wszystkich trzech zadań (segregacja, dyslokacja, raport).
+> Możesz przeglądać karty w dowolnej kolejności. Nie ma limitu czasu, ale pracuj tak szybko jak potrafisz — czas jest mierzony od momentu otwarcia koperty do momentu, gdy zgłosisz ukończenie wszystkich trzech zadań (segregacja, dyslokacja, dokumentacja); czas rozmów z Dyspozytorem nie jest wliczany.
 >
 > Czy masz pytania?
 
@@ -732,11 +740,13 @@ Formularz obserwatora zaadaptowany z Procedury MZ v2.3 Karty ocen.
 
 4. **Nie podpowiadaj** — jeśli uczestnik pyta „czy ten pacjent chodzi?", odpowiedz: „Wszystkie potrzebne informacje są na karcie."
 
-5. **Mierz czas osobnym stoperem na każdą podfazę** — [A] segregacja, [C1] dyslokacja Tura 1, [C2] dyslokacja Tura 2, [D] raport. Wymiany DM (Podfaza B, komunikat o powrocie ZRM) NIE są mierzone. Szczegóły pomiaru: patrz Arkusz czasów i skrypt-eksperymentu-dm.md.
+5. **Mierz czas osobnym stoperem na każdą podfazę** — [A] segregacja, [C1] dyslokacja Tura 1, [C2] dyslokacja Tura 2, [D] dokumentacja. Miarą główną jest suma t_suma. Wymiany DM (Podfaza B, komunikat o powrocie ZRM) NIE są mierzone. Szczegóły pomiaru: patrz Arkusz czasów i skrypt-eksperymentu-dm.md.
 
-6. **Sesja tradycyjna:** Uczestnik zapisuje wyniki segregacji i dyslokacji na papierowej Tabeli Dyslokacji. Obrażenia zaznacza na papierowym diagramie ciała (osobna kartka dla każdego pacjenta) i opisuje w polu tekstowym. Raport pisze odręcznie na oddzielnej kartce.
+6. **Sesja tradycyjna:** Uczestnik zapisuje wyniki segregacji i dyslokacji na papierowej Tabeli Dyslokacji. Obrażenia zaznacza na papierowym diagramie ciała (osobna kartka dla każdego pacjenta) i opisuje w polu tekstowym. Na koniec uzupełnia Tabelę Szpitali (zał. 13) i formularz Raportu z przebiegu zdarzenia (zał. 14).
 
-7. **Sesja z aplikacją (v2.4.0):** Uczestnik wpisuje nazwę zdarzenia i KAM na ekranie startowym. Segreguje pacjentów kreatorem START, zaznaczając płeć, wiek oraz obrażenia na interaktywnym diagramie ciała. Po informacji od DM — importuje dane ZRM i szpitali z SMS-a (link od dyspozytora), wpisuje dane GDM. Dysponuje transport (aplikacja pokazuje ostrzeżenia o pojemności). Po Turze 1 oznacza ZRM jako „dostarczony". Na końcu generuje raport i klika ZAKOŃCZ ZDARZENIE.
+7. **Sesja z aplikacją (v2.6.0):** Uczestnik wpisuje nazwę zdarzenia i KAM na ekranie startowym. Segreguje pacjentów kreatorem START, zaznaczając płeć, wiek oraz obrażenia na interaktywnym diagramie ciała. Po informacji od DM — importuje dane ZRM i szpitali z SMS-a (link od dyspozytora), wpisuje dane GDM. Dysponuje transport (aplikacja pokazuje ostrzeżenia o pojemności). Po Turze 1 oznacza ZRM jako „dostarczony". Na końcu klika ZAKOŃCZ ZDARZENIE, następnie „Generuj dokumenty MZ — Zał. 12, 13, 14”, uzupełnia okno danymi z karty informacyjnej i pobiera dokumenty.
+
+7a. **W obu metodach:** każdą decyzję dyslokacyjną uczestnik przekazuje ustnie DM, a prowadzący zapisuje ją na Karcie przebiegu sesji. Po segregacji prowadzący przepisuje na Kartę kategorie oznaczone na kartach pacjentów. Karta jest podstawą oceny poprawności dokumentacji (WPD).
 
 8. **Karta ocen:** W trakcie lub bezpośrednio po każdej sesji prowadzący wypełnia Kartę ocen (formularz obserwatora) dla danego uczestnika, oceniając przepływ informacji, podejmowanie decyzji oraz dokumentację i raportowanie.
 

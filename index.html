@@ -4456,7 +4456,7 @@ function deleteSession(id) {
 }
 
 // One-time import of the single saved event from versions before 2.6.0.
-// The legacy key is left in place because experiment.html still uses it.
+// The legacy key is left in place (experiment.html keeps its own session keys and ignores it).
 function migrateLegacyState() {
   if (localStorage.getItem('triageSessionsMigrated') === '1') return;
   try {

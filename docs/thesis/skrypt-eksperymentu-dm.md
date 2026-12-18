@@ -40,13 +40,14 @@ Poniższe elementy MUSZĄ być identyczne dla każdego uczestnika, niezależnie 
 
 **Sesja tradycyjna (papierowa):**
 - [ ] Koperta z 12 kartami pacjentów (potasowane!)
-- [ ] Papierowa Tabela Dyslokacji (szablon)
-- [ ] Pusta kartka A4 + długopis (na raport)
+- [ ] Wydrukowane formularze: Tabela Dyslokacji Poszkodowanych (zał. 12), Tabela Szpitali (zał. 13), Raport z przebiegu zdarzenia (zał. 14) + długopis
+- [ ] Kolorowe znaczniki do oznaczania kategorii na kartach (czerwony, żółty, zielony, czarny)
 - [ ] ~~Karta informacyjna szpitali~~ (podasz po segregacji, nie wcześniej!)
 
 **Sesja z aplikacją:**
 - [ ] Koperta z 12 kartami pacjentów (potasowane!)
-- [ ] Smartfon z TRIAGE MCI v2.4.0 — wersja eksperymentalna (`experiment.html`), ekran startowy
+- [ ] Kolorowe znaczniki do oznaczania kategorii na kartach (jak w sesji tradycyjnej)
+- [ ] Smartfon z TRIAGE MCI v2.6.0 — wersja eksperymentalna (`experiment.html`), ekran startowy, **lista zapisanych zdarzeń pusta** (usuń zdarzenia poprzednich uczestników)
 - [ ] Przygotowany SMS z danymi scenariuszowymi (z `dyspozytor/experiment.html`) — wyślij PRZED sesją, uczestnik tapnie link w Podfazie B
 - [ ] ~~Karta informacyjna szpitali~~ (uczestnik otrzyma dane przez SMS, nie kartę papierową)
 
@@ -58,7 +59,9 @@ Poniższe elementy MUSZĄ być identyczne dla każdego uczestnika, niezależnie 
 - [ ] Klucz referencyjny — segregacja (z scenariusze-eksperyment.md)
 - [ ] Klucz referencyjny — dyslokacja (z scenariusze-eksperyment.md)
 - [ ] Karta ocen (formularz obserwatora, jeden na sesję)
-- [ ] Lista kontrolna kompletności raportu (Raport GDM)
+- [ ] **Karta przebiegu sesji** (jedna na sesję): kategoria nadana każdej karcie + każda decyzja dyslokacyjna przekazana DM (nr poszkodowanego, kategoria, ZRM, szpital, godzina) — podstawa oceny WPD
+- [ ] Lista audytu WPD (do oceny po sesji) i lista kontrolna kompletności (zał. 14)
+- [ ] Karta informacyjna do pól ręcznych dokumentacji (nazwa dyspozytorni, WKRM, typy ZRM: P / S / LZRM) — identyczna w obu metodach
 - [ ] Karta informacyjna szpitali (do podania słownie w sesji tradycyjnej)
 - [ ] Przygotowane linki SMS z danymi scenariuszowymi (Scenariusz 1 i 2) — wygenerowane z `dyspozytor/experiment.html`
 - [ ] Dostęp do urządzenia uczestnika w celu aktywacji trybu REC (lub instrukcja dla uczestnika)
@@ -96,6 +99,9 @@ Pokaż na telefonie demo:
 4. Moduł DYSPONOWANIE — dodawanie szpitali (z pojemnością RED/YELLOW) i ZRM, przypisanie pacjenta do ZRM i szpitala, przycisk „zmień" przy szpitalu w transporcie
 5. Modal GDM — pojawia się raz przy pierwszym wejściu w DYSPONOWANIE (imię i nazwisko GDM)
 6. Moduł RAPORT — generowanie raportu + przycisk ZAKOŃCZ ZDARZENIE (odwracalny)
+7. Przycisk „Generuj dokumenty MZ — Zał. 12, 13, 14” — okno uzupełnienia danych (dane ogólne, typy ZRM, KAM, sposoby transportu, szpitale) → pobranie dokumentów
+
+Następnie pokaż (porównywalny czas, ok. 2–3 min) wydrukowane formularze zał. 12, 13 i 14 — które rubryki są w każdym formularzu. Bez wartościowania.
 
 **Nie komentuj zalet ani wad aplikacji. Pokaż, jak działają przyciski.**
 
@@ -103,7 +109,7 @@ Pokaż na telefonie demo:
 
 Odczytaj:
 
-> W trakcie każdej sesji będę pełnił rolę Dyspozytora Medycznego. Proszę traktować naszą komunikację jak łączność radiową. Po zakończeniu segregacji proszę przekazać mi raport z rozpoznania wstępnego — ile poszkodowanych w poszczególnych grupach. Ja przekażę Panu/Pani informacje o zadysponowanych zespołach ZRM i możliwościach szpitali. Następnie wspólnie ustalimy dyslokację poszkodowanych. Na końcu poproszę o sporządzenie raportu ze zdarzenia.
+> W trakcie każdej sesji będę pełnił rolę Dyspozytora Medycznego. Proszę traktować naszą komunikację jak łączność radiową. Po zakończeniu segregacji proszę przekazać mi raport z rozpoznania wstępnego — ile poszkodowanych w poszczególnych grupach. Ja przekażę Panu/Pani informacje o zadysponowanych zespołach ZRM i możliwościach szpitali. Następnie wspólnie ustalimy dyslokację poszkodowanych — każdą decyzję (który poszkodowany, którym zespołem, do którego szpitala) proszę przekazać mi ustnie, tak jak przez radio. Na końcu poproszę o przygotowanie dokumentacji zdarzenia.
 >
 > Proszę pamiętać: w trakcie segregacji pracuje Pan/Pani samodzielnie. Kontakt ze mną następuje po jej zakończeniu.
 
@@ -111,7 +117,7 @@ Odczytaj:
 
 Odczytaj:
 
-> Będę mierzyć czas osobno w każdym etapie zadania: segregacja, dyslokacja i raport. Nie ma limitu czasu, ale proszę pracować tak szybko, jak to możliwe przy zachowaniu dokładności. Czas naszej wzajemnej komunikacji nie jest mierzony.
+> Będę mierzyć czas osobno w każdym etapie zadania: segregacja, dyslokacja i dokumentacja. Nie ma limitu czasu, ale proszę pracować tak szybko, jak to możliwe przy zachowaniu dokładności. Czas naszej wzajemnej komunikacji nie jest mierzony.
 >
 > Czy ma Pan/Pani pytania zanim rozpoczniemy?
 
@@ -133,9 +139,9 @@ Następnie odczytaj:
 
 > Pełni Pan/Pani funkcję Kierującego Akcją Medyczną. Na miejscu zdarzenia znajduje się 12 poszkodowanych wymagających segregacji medycznej algorytmem START.
 >
-> [SESJA TRADYCYJNA]: Proszę otworzyć kopertę. Na podstawie kart pacjentów proszę przeprowadzić segregację i odnotować wyniki na Tabeli Dyslokacji — kolumny: numer, kategoria, płeć/wiek, obrażenia. Po zakończeniu segregacji proszę o przekazanie mi raportu z rozpoznania wstępnego.
+> [SESJA TRADYCYJNA]: Proszę otworzyć kopertę. Na podstawie kart pacjentów proszę przeprowadzić segregację, oznaczyć kategorię na każdej karcie kolorowym znacznikiem i odnotować wyniki na Tabeli Dyslokacji — kolumny: numer, kategoria, płeć/wiek, obrażenia. Po zakończeniu segregacji proszę o przekazanie mi raportu z rozpoznania wstępnego.
 >
-> [SESJA Z APLIKACJĄ]: Proszę wpisać nazwę zdarzenia i swoje dane jako KAM w aplikacji, a następnie rozpocząć triage. Proszę otworzyć kopertę. Na podstawie kart pacjentów proszę przeprowadzić segregację w aplikacji TRIAGE MCI, przechodząc kreator START dla każdego pacjenta. Przy każdym pacjencie może Pan/Pani opcjonalnie zaznaczyć płeć i wiek. Po zakończeniu segregacji proszę o przekazanie mi raportu z rozpoznania wstępnego.
+> [SESJA Z APLIKACJĄ]: Proszę wpisać nazwę zdarzenia i swoje dane jako KAM w aplikacji, a następnie rozpocząć triage. Proszę otworzyć kopertę. Na podstawie kart pacjentów proszę przeprowadzić segregację w aplikacji TRIAGE MCI, przechodząc kreator START dla każdego pacjenta. Przy każdym pacjencie może Pan/Pani opcjonalnie zaznaczyć płeć i wiek. Na każdej karcie proszę oznaczyć nadaną kategorię kolorowym znacznikiem i numer nadany przez aplikację. Po zakończeniu segregacji proszę o przekazanie mi raportu z rozpoznania wstępnego.
 >
 > Zaczynamy.
 
@@ -157,6 +163,8 @@ Następnie odczytaj:
 **Trigger zakończenia:** Uczestnik mówi wariant: „Skończyłem segregację" / „Mam raport z rozpoznania" / „Gotowy do raportu"
 
 **→ STOP stopera [A] → zapisz czas segregacji**
+
+**Po zatrzymaniu stopera (poza pomiarem czasu):** przepisz na Kartę przebiegu sesji kategorie oznaczone na kartach pacjentów (numer karty → kolor). To jest „stan faktyczny” segregacji, do którego porównywana będzie dokumentacja.
 
 ---
 
@@ -243,6 +251,7 @@ Dyslokacja przebiega w **dwóch turach**, odzwierciedlając realistyczny cykl dy
 **Uczestnik pracuje:**
 - Sesja tradycyjna: wypełnia kolumny ZRM i Szpital na Tabeli Dyslokacji
 - Sesja z aplikacją: używa modułu DYSPONOWANIE (przy pierwszym wejściu pojawi się modal GDM — uczestnik wpisuje imię i nazwisko GDM lub pomija)
+- **W obu metodach** uczestnik przekazuje ustnie każdą decyzję dyslokacyjną. Odpowiadasz: „Przyjmuję. [Powtórz: poszkodowany, ZRM, szpital]. Potwierdzam.” i **zapisujesz ją na Karcie przebiegu sesji** (z godziną). Jeśli uczestnik dysponuje bez meldunku, po 30 s przypomnij jednym zdaniem: „Proszę o meldunek o zadysponowaniu.” (identycznie w obu metodach).
 
 **Prowadzący (DM) jest dostępny.** Odpowiadaj na pytania wg poniższej tabeli:
 
@@ -310,12 +319,13 @@ Uczestnik dysponuje pozostałych poszkodowanych (z grupy T2) przy użyciu 4 zwr�
 
 Odczytaj:
 
-> Kierujący Akcją Medyczną, proszę o sporządzenie raportu z przebiegu zdarzenia.
+> Kierujący Akcją Medyczną, proszę o przygotowanie dokumentacji zdarzenia: Tabeli Dyslokacji, Tabeli Szpitali i Raportu z przebiegu zdarzenia.
 
 **→ START stopera [D]**
 
-- Sesja tradycyjna: uczestnik pisze raport odręcznie na kartce A4
-- Sesja z aplikacją: uczestnik generuje raport w module RAPORT, a następnie klika ZAKOŃCZ ZDARZENIE
+- Sesja tradycyjna: uczestnik uzupełnia Tabelę Dyslokacji (zał. 12) i Tabelę Szpitali (zał. 13) oraz wypełnia formularz Raportu z przebiegu zdarzenia (zał. 14); dane do pól ręcznych bierze z karty informacyjnej
+- Sesja z aplikacją: uczestnik przechodzi do modułu RAPORT, klika ZAKOŃCZ ZDARZENIE, następnie „Generuj dokumenty MZ — Zał. 12, 13, 14”, uzupełnia okno (dane z karty informacyjnej) i pobiera dokumenty
+- Pola, dla których scenariusz nie daje danych (telefony, obłożenie oddziałów), w obu metodach pozostają puste i nie są oceniane
 
 **DM nie kontaktuje się z uczestnikiem w tej podfazie.**
 
@@ -323,22 +333,25 @@ Jeśli uczestnik pyta:
 
 | Pytanie | Odpowiedź DM |
 |---|---|
-| „Co ma zawierać raport?" | „Raport powinien zawierać podsumowanie zdarzenia: liczbę poszkodowanych, podział na grupy, przypisanie zespołów i szpitali, oraz dane o przebiegu akcji. Proszę też oznaczyć zakończenie zdarzenia." |
-| „Czy raport z aplikacji wystarczy?" | „Proszę wygenerować raport w aplikacji i zakończyć zdarzenie." |
+| „Co ma zawierać raport?" | „Proszę wypełnić rubryki formularzy zał. 12, 13 i 14 na podstawie przebiegu akcji. Proszę też oznaczyć zakończenie zdarzenia." |
+| „Czy raport z aplikacji wystarczy?" | „Proszę zakończyć zdarzenie i wygenerować dokumenty MZ w aplikacji." |
+| „Skąd wziąć nazwę dyspozytorni / typy ZRM?" | „Te dane są na karcie informacyjnej." |
+| „Czego nie muszę wypełniać?" | „Rubryk, dla których nie ma Pan/Pani danych, proszę nie wypełniać." |
 | „Jak zakończyć zdarzenie?" | „Proszę kliknąć przycisk ZAKOŃCZ ZDARZENIE w sekcji RAPORT." |
 
-**Trigger zakończenia:** Uczestnik mówi: „Raport gotowy" / „Skończyłem"
+**Trigger zakończenia:** Uczestnik mówi: „Dokumentacja gotowa" / „Raport gotowy" / „Skończyłem"
 
-**→ STOP stopera [D] → zapisz czas raportu**
+**→ STOP stopera [D] → zapisz czas dokumentacji**
 
 ---
 
 #### Zbieranie materiałów
 
-1. Sesja tradycyjna: Zbierz Tabelę Dyslokacji + kartę z raportem + karty pacjentów
-2. Sesja z aplikacją: Zrób zrzut ekranu / eksport raportu z aplikacji. Zbierz karty pacjentów.
-3. Wpisz czasy na Arkusz czasów
-4. Wypełnij Kartę ocen (obserwatora) dla tej sesji
+1. Sesja tradycyjna: Zbierz formularze zał. 12, 13, 14 + karty pacjentów (z oznaczonymi kategoriami)
+2. Sesja z aplikacją: Zachowaj pobrany plik dokumentów MZ (`dokumenty-mci-[data].html`, zmień nazwę na `dok_[ID]_[scenariusz].html`) + eksport JSON z loggera. Zbierz karty pacjentów (z oznaczonymi kategoriami).
+3. Dołącz Kartę przebiegu sesji do materiałów tej sesji
+4. Wpisz czasy na Arkusz czasów
+5. Wypełnij Kartę ocen (obserwatora) dla tej sesji
 
 ---
 
@@ -481,7 +494,7 @@ Wręcz:
 
 ## G. Arkusz czasów — szablon
 
-| ID | Sesja | Metoda | Scenariusz | t_A (segregacja) | t_C1 (dyslokacja T1) | t_C2 (dyslokacja T2) | t_D (raport) | t_suma | Uwagi |
+| ID | Sesja | Metoda | Scenariusz | t_A (segregacja) | t_C1 (dyslokacja T1) | t_C2 (dyslokacja T2) | t_D (dokumentacja) | t_suma | Uwagi |
 |---|---|---|---|---|---|---|---|---|---|
 | U__ | 1 |  |  | | | | | | |
 | U__ | 2 |  |  | | | | | | |
@@ -492,7 +505,7 @@ Wręcz:
 - t_dyslokacja = t_C1 + t_C2
 - t_suma = t_A + t_C1 + t_C2 + t_D
 
-Wartość t_suma jest bezpośrednio porównywalna między metodami, bo nie zawiera czasu wymian DM.
+Wartość t_suma jest **miarą główną H1** i jest bezpośrednio porównywalna między metodami, bo nie zawiera czasu wymian DM. Zapisz też na arkuszu godzinę zegarową START [A] i STOP [D] — służą do oceny poprawności godzin rozpoczęcia i zakończenia akcji w dokumentacji (WPD, element 9).
 
 ---
 
@@ -500,29 +513,38 @@ Wartość t_suma jest bezpośrednio porównywalna między metodami, bo nie zawie
 
 Przed badaniem wypełnij tabelę randomizacyjną:
 
-| ID uczestnika | Sekwencja | Sesja 1: metoda | Sesja 1: scenariusz | Sesja 2: metoda | Sesja 2: scenariusz |
-|---|---|---|---|---|---|
-| U01 | AB | Tradycyjna | S1 | Aplikacja | S2 |
-| U02 | BA | Aplikacja | S1 | Tradycyjna | S2 |
-| U03 | AB | Tradycyjna | S1 | Aplikacja | S2 |
-| U04 | BA | Aplikacja | S1 | Tradycyjna | S2 |
-| ... | ... | ... | ... | ... | ... |
+| ID uczestnika | Grupa | Sekwencja | Sesja 1: metoda | Sesja 1: scenariusz | Sesja 2: metoda | Sesja 2: scenariusz |
+|---|---|---|---|---|---|---|
+| U01 | student | S3 | Tradycyjna | S2 | Aplikacja | S1 |
+| U02 | student | S1 | Tradycyjna | S1 | Aplikacja | S2 |
+| U03 | student | S4 | Aplikacja | S2 | Tradycyjna | S1 |
+| U04 | student | S2 | Aplikacja | S1 | Tradycyjna | S2 |
+| ... | ... | ... | ... | ... | ... | ... |
 
-Losowanie: użyj generatora liczb losowych lub metody kopertowej. Przygotuj kompletną listę PRZED pierwszym uczestnikiem.
+*(Wiersze powyżej to tylko przykład formatu — nie kopiuj tej kolejności.)*
+
+Sekwencje:
+- **S1:** Tradycyjna / Scenariusz 1 → Aplikacja / Scenariusz 2
+- **S2:** Aplikacja / Scenariusz 1 → Tradycyjna / Scenariusz 2
+- **S3:** Tradycyjna / Scenariusz 2 → Aplikacja / Scenariusz 1
+- **S4:** Aplikacja / Scenariusz 2 → Tradycyjna / Scenariusz 1
+
+Losowanie: randomizacja blokowa, bloki po 4 (w każdym bloku każda sekwencja S1–S4 dokładnie raz, w losowej kolejności), osobna lista dla studentów i dla czynnych ratowników. Użyj generatora liczb losowych (np. sealedenvelope.com lub `sample()` w R). Przygotuj kompletną listę PRZED pierwszym uczestnikiem i nie zmieniaj jej w trakcie badania.
 
 ---
 
 ## I. Checklist zakończenia (po każdym uczestniku)
 
 - [ ] Oba zestawy kart pacjentów odebrane i odłożone
-- [ ] Tabela Dyslokacji (papierowa) zebrana i oznaczona kodem uczestnika
-- [ ] Raport papierowy zebrany i oznaczony kodem uczestnika
+- [ ] Formularze papierowe zał. 12, 13, 14 zebrane i oznaczone kodem uczestnika
+- [ ] Plik dokumentów MZ z aplikacji zapisany jako `dok_[ID]_[scenariusz].html`
+- [ ] Karty przebiegu sesji (obie sesje) wypełnione i oznaczone kodem uczestnika
 - [ ] **EKSPORT JSON z loggera eksperymentalnego:** tapnij REC (prawy górny róg) → Export JSON → zapisz plik `exp_[ID]_[scenariusz]_[data].json`
 - [ ] **STOP nagrywania:** w panelu eksportu kliknij „Stop Recording"
 - [ ] Arkusz czasów wypełniony dla obu sesji
 - [ ] Karta ocen wypełniona dla obu sesji
 - [ ] Kwestionariusz SUS + preferencje + dane demograficzne zebrane
-- [ ] Aplikacja zresetowana (nowe zdarzenie, puste listy) dla następnego uczestnika
+- [ ] Aplikacja zresetowana dla następnego uczestnika: na ekranie startowym `experiment.html` usuń zdarzenie tego uczestnika z listy zapisanych zdarzeń (lista ma być pusta)
 - [ ] Nowy komplet kart pacjentów przygotowany i potasowany
 
 ## J. Aktywacja trybu eksperymentalnego (przed sesją z aplikacją)
@@ -536,6 +558,6 @@ Tryb eksperymentalny rejestruje każdą akcję uczestnika z precyzją milisekund
 5. Kliknij **START REC** — w prawym górnym rogu ekranu pojawi się migający czerwony wskaźnik REC
 6. Zamknij panel Info — uczestnik może rozpocząć sesję
 
-**UWAGA:** Nie zamykaj ani nie odświeżaj aplikacji w trakcie sesji — log jest przechowywany w pamięci.
+**UWAGA:** Nie zamykaj ani nie odświeżaj aplikacji w trakcie sesji — log jest przechowywany w pamięci. (Od v2.6.0 stan zdarzenia zapisuje się automatycznie i da się go wznowić z listy na ekranie startowym, ale logu akcji sprzed odświeżenia nie da się odzyskać.)
 
 Po zakończeniu sesji: eksportuj JSON (patrz Checklist zakończenia, sekcja I).

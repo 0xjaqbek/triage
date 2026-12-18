@@ -55,7 +55,7 @@ Pliki produkcyjne (`index.html`, `dyspozytor/index.html`) nie zawierają żadneg
 
 8. Uczestnik pracuje normalnie: segregacja → dysponowanie → raport
 9. Wszystkie akcje są logowane w tle — uczestnik nie musi nic dodatkowego robić
-10. **NIE zamykaj aplikacji** w trakcie sesji — log jest w pamięci
+10. **NIE zamykaj aplikacji** w trakcie sesji — log jest w pamięci (stan zdarzenia zapisuje się automatycznie i można go wznowić z listy na ekranie startowym, ale logu akcji sprzed zamknięcia nie)
 
 ### Eksport danych
 
@@ -72,7 +72,7 @@ Pliki produkcyjne (`index.html`, `dyspozytor/index.html`) nie zawierają żadneg
 ### Między sesjami
 
 15. Przed kolejnym uczestnikiem:
-    - Wyczyść dane przeglądarki (localStorage) lub kliknij „Nowe zdarzenie"
+    - Na ekranie startowym `experiment.html` usuń zdarzenie poprzedniego uczestnika z listy zapisanych zdarzeń (lista ma być pusta)
     - Powtórz od kroku 4
 
 ---
@@ -92,7 +92,9 @@ Pliki produkcyjne (`index.html`, `dyspozytor/index.html`) nie zawierają żadneg
 | Pacjent dostarczony | `patient_delivered` | patient, hospital | Zakończenie transportu |
 | Retriaż | `retriage` | patient, from, to | Zmiana kategorii — wzorce decyzyjne |
 | Zmiana szpitala | `hospital_change` | patient, from, to | Korekty dysponowania |
-| Zamknięcie zdarzenia | `event_end` | endTime | Koniec sesji — czas całkowity |
+| Zamknięcie zdarzenia | `event_end` | endTime | Zakończenie akcji (godzina do dokumentacji) |
+| Otwarcie okna dokumentów MZ | `mz_docs_open` | — | Początek uzupełniania dokumentów zał. 12–14 |
+| Pobranie dokumentów MZ | `mz_docs_download` | patients | Koniec fazy dokumentacji |
 | Cofnięcie zamknięcia | `event_end_reverted` | — | Korekta |
 | Stop eksperymentu | `experiment_stop` | — | Znacznik końca |
 
@@ -146,14 +148,14 @@ Pliki produkcyjne (`index.html`, `dyspozytor/index.html`) nie zawierają żadneg
 
 ## Wykorzystanie w pracy magisterskiej
 
-### H1 — Czas segregacji
+### H1 — Czas (miara główna: t_suma)
 
 Obliczanie czasu z logu:
 - **Czas segregacji pacjenta** = `patient_confirmed.t` − `wizard_start.t` (dla tego samego patientNumber)
 - **Czas fazy segregacji** = suma czasów wszystkich pacjentów, lub: czas od pierwszego `wizard_start` do ostatniego `patient_confirmed`
 - **Czas fazy dysponowania** = czas od pierwszego `tab_switch` na dispatch do ostatniego `dispatch_transport`
-- **Czas raportu** = czas od `tab_switch` na report do `event_end`
-- **Czas całkowity** = `event_end.t` − `event_start.t`
+- **Czas dokumentacji** = czas od `tab_switch` na report do `mz_docs_download`
+- **Czas od startu do końca** = `mz_docs_download.t` − `event_start.t` (uwaga: zawiera wymiany z DM, więc do H1 używaj t_suma ze stopera; log służy do kontroli i do t_pacjent)
 
 Precyzja milisekundowa eliminuje błąd ludzkiego pomiaru stoperem.
 
@@ -166,14 +168,14 @@ Z logu odczytasz:
 
 Możesz ustalić nie tylko CZY uczestnik przypisał złą kategorię, ale GDZIE w algorytmie START popełnił błąd.
 
-### H3 — Kompletność raportu
+### H3 — Poprawność dokumentacji (WPD)
 
 `state` zawiera pełen stan końcowy:
 - Wszystkich pacjentów z danymi (tag, kategoria, płeć, wiek, obrażenia, notatki)
 - Wszystkie transporty (pacjent → zespół → szpital → czas)
 - Historię retriażu i zmian szpitali
 
-Porównaj automatycznie z 10-punktową checklistą kompletności raportu GDM (zał. 14).
+Porównaj `state` i pobrany plik dokumentów MZ z Kartą przebiegu sesji (kategorie na kartach + decyzje przekazane DM) według listy audytu WPD (rozdz. 3.4.6). Kompletność (10 pkt, zał. 14) oceniaj na pobranym pliku dokumentów MZ.
 
 ### Dane behawioralne (bonus do dyskusji)
 

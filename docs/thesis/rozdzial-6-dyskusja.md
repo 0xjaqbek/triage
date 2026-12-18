@@ -2,14 +2,19 @@
 
 ## 6.1. Omówienie wyników eksperymentu
 
-### 6.1.1. Czas segregacji (H1)
+### 6.1.1. Czas realizacji zadań KAM (H1)
 
-Wyniki eksperymentu crossover [wykazały / nie wykazały] istotnie krótszy czas segregacji przy zastosowaniu aplikacji TRIAGE MCI w porównaniu z metodą tradycyjną ([M_app] vs. [M_trad] sekund, p=[wartość], d=[wartość]).
+Wyniki eksperymentu crossover [wykazały / nie wykazały] istotną różnicę całkowitego czasu realizacji zadań KAM (segregacja, dyslokacja i dokumentacja) między aplikacją TRIAGE MCI a metodą tradycyjną ([M_app] vs. [M_trad] sekund, p=[wartość], d=[wartość]). [Kierunek różnicy: …] Analiza czasów poszczególnych faz wykazała, że [np. segregacja trwała dłużej / krócej w aplikacji, natomiast faza dokumentacji była wyraźnie krótsza dzięki generowaniu dokumentów zał. 12–14].
+
+Przyjęcie czasu całkowitego jako miary głównej odzwierciedla rzeczywiste zadanie KAM: z punktu widzenia akcji ratowniczej liczy się nie tylko szybkość samej segregacji, ale czas do momentu, w którym poszkodowani są zadysponowani, a dokumentacja zdarzenia gotowa do przekazania. Hipotezę H1 sformułowano jako niekierunkową, ponieważ przed badaniem nie było oczywiste, czy przeważy przyspieszenie dokumentacji, czy spowolnienie wynikające z pierwszego kontaktu z aplikacją.
 
 Uzyskany wynik [jest spójny z / pozostaje w opozycji do] obserwacji prezentowanych w literaturze światowej. Kilka badań wykazało, że cyfrowe narzędzia wspomagające segregację mogą skracać czas procesu. Cone i in. [2011] zaobserwowali 18-procentową redukcję czasu segregacji przy zastosowaniu aplikacji mobilnej w porównaniu z metodą papierową, argumentując, że eliminacja konieczności przypominania sobie kolejności kroków algorytmu stanowi istotny mechanizm oszczędności czasowej. Podobnie Killeen i in. [2006] w badaniu z zastosowaniem urządzenia PDA do segregacji wykazali szybsze kompletowanie danych, choć w ich badaniu zysk czasowy wynikał głównie z automatyzacji dokumentacji, a nie samego procesu decyzyjnego.
 
 [WARIANT — jeśli H1 potwierdzona:]
 Mechanizm redukcji czasu w przypadku aplikacji TRIAGE MCI jest wielowymiarowy. Po pierwsze, aplikacja prowadzi użytkownika krok po kroku przez algorytm START, eliminując czas na refleksję nad prawidłową sekwencją kroków. Po drugie, klasyfikacja do kategorii T1-T4 odbywa się automatycznie po udzieleniu odpowiedzi, co eliminuje czas potrzebny na samodzielne przypisanie kategorii. Po trzecie — i być może najistotniejsze — raport generowany jest automatycznie, co eliminuje czasochłonny etap ręcznej dokumentacji. Ten ostatni mechanizm może tłumaczyć, dlaczego różnica czasowa jest szczególnie wyraźna, gdy jako punkt końcowy przyjmie się ukończenie pełnej procedury (segregacja + raport), a nie samą segregację.
+
+[WARIANT — jeśli aplikacja okazała się istotnie wolniejsza:]
+Dłuższy czas pracy z aplikacją nie musi oznaczać jej mniejszej przydatności. Należy go odnieść do zakresu wykonanej pracy: w aplikacji uczestnik dokumentował dla każdego poszkodowanego obrażenia na diagramie ciała, płeć i wiek, a na koniec otrzymywał komplet dokumentów zał. 12–14. Kluczowe jest, w której fazie powstała różnica: wydłużenie segregacji pierwotnej byłoby istotne klinicznie (opóźnia identyfikację poszkodowanych z grupy czerwonej), natomiast wydłużenie fazy dokumentacji ma mniejsze znaczenie operacyjne. Wynik ten wskazuje również kierunki rozwoju interfejsu (np. możliwość odroczenia dokumentacji obrażeń do czasu po segregacji pierwotnej).
 
 [WARIANT — jeśli H1 niepotwierdzona:]
 Brak istotnej różnicy czasowej może wynikać z kilku czynników. Po pierwsze, uczestnicy korzystali z aplikacji po raz pierwszy (po zaledwie 5-minutowej instrukcji), co mogło generować dodatkowy czas na zapoznanie się z interfejsem. Badania z zakresu ergonomii oprogramowania wskazują, że krzywa uczenia się nowych narzędzi może niwelować korzyści efektywnościowe w krótkim horyzoncie czasowym [Nielsen, 1993]. Po drugie, interakcja z ekranem dotykowym (nawigacja, zatwierdzanie odpowiedzi) wymaga czasu, którego nie ma przy mentalnym przetwarzaniu algorytmu przez doświadczonego ratownika. Możliwe, że powtórzony pomiar po okresie wprawy wykazałby istotną różnicę na korzyść aplikacji.
@@ -28,15 +33,15 @@ Redukcja błędów przy zastosowaniu aplikacji jest spójna z mechanizmem dział
 [Szczególnie istotny jest wynik w zakresie undertriage:]
 [Jeśli dane to potwierdzą:] Redukcja undertriage z [X]% do [Y]% przy zastosowaniu aplikacji jest klinicznie istotna, ponieważ undertriage wiąże się bezpośrednio z ryzykiem opóźnienia pomocy pacjentom w stanie bezpośredniego zagrożenia życia. Nawet niewielka redukcja undertriage może przekładać się na poprawę rokowania pacjentów w warunkach realnego zdarzenia masowego [Frykberg, 2002].
 
-### 6.1.3. Kompletność raportu (H3)
+### 6.1.3. Poprawność i kompletność dokumentacji (H3)
 
-[Przewidywany wyraźny wynik na korzyść aplikacji w zakresie kompletności raportu stanowi / Wynik w zakresie kompletności raportu stanowi] być może najbardziej jednoznaczny argument za stosowaniem narzędzi cyfrowych w segregacji medycznej.
+Poprawność dokumentacji zdarzenia, mierzona Wskaźnikiem Poprawności Dokumentacji (WPD), [była istotnie wyższa / nie różniła się istotnie] przy zastosowaniu aplikacji ([M_app]% vs. [M_trad]%, p=[wartość], d=[wartość]).
 
-Raportowanie ze zdarzenia masowego jest elementem procesu segregacji, który w warunkach realnych jest szczególnie podatny na błędy i pominięcia. W atmosferze chaosu, stresu i wielozadaniowości ratownik musi jednocześnie zarządzać wieloma poszkodowanymi, koordynować zespoły i utrzymywać łączność — dokumentacja schodzi na dalszy plan [Auf der Heide, 2006]. Badania z zakresu zarządzania kryzysowego konsekwentnie wskazują na niedostateczną jakość dokumentacji ze zdarzeń masowych jako jeden z kluczowych problemów operacyjnych [Killeen i in., 2006].
+Raportowanie ze zdarzenia masowego jest elementem procesu, który w warunkach realnych jest szczególnie podatny na błędy i pominięcia. W atmosferze chaosu, stresu i wielozadaniowości ratownik musi jednocześnie zarządzać wieloma poszkodowanymi, koordynować zespoły i utrzymywać łączność — dokumentacja schodzi na dalszy plan [Auf der Heide, 2006]. Dla dalszego przebiegu akcji (szpitale, WKRM, późniejsza identyfikacja poszkodowanych) ważniejsze od tego, czy dokument ma wszystkie rubryki, jest to, czy zawarte w nim dane są prawdziwe. Dlatego w niniejszej pracy miarą główną H3 uczyniono poprawność, a nie kompletność.
 
-Aplikacja TRIAGE MCI automatycznie rejestruje dane każdego pacjenta (kategorię segregacyjną, ścieżkę decyzyjną, czas, przypisany zespół ZRM, szpital docelowy, status transportu) i generuje kompletny raport jednym kliknięciem. Ta automatyzacja eliminuje konieczność ręcznego zestawiania informacji z pamięci, notatek i kart, co tłumaczy [przewidywaną] istotną przewagę nad metodą tradycyjną.
+Interpretując wynik, należy rozdzielić dwa źródła ewentualnej przewagi aplikacji. Pierwszym jest automatyczna spójność: aplikacja tworzy Tabelę Dyslokacji, Tabelę Szpitali i Raport z jednego zbioru danych, więc liczebności w dokumentach nie mogą być ze sobą sprzeczne. Jest to rzeczywista zaleta narzędzia, ale nie świadczy o lepszej pracy uczestnika. Drugim źródłem jest wierność zapisu decyzji: czy w narzędziu odnotowano dokładnie te kategorie, zespoły i szpitale, które uczestnik faktycznie przydzielił i przekazał DM. Tę część mierzy WPD-ręczny, który [wykazał / nie wykazał] istotnej różnicy między metodami ([M_app]% vs. [M_trad]%, p=[wartość]). [Komentarz: jeśli przewaga utrzymuje się w WPD-ręcznym — aplikacja ułatwia rzetelną rejestrację decyzji w chwili ich podejmowania; jeśli nie — przewaga wynika głównie z automatyzacji.]
 
-Warto podkreślić, że elementy listy kontrolnej takie jak „czas rozpoczęcia działań" i „nazwa/opis zdarzenia" wymagały ręcznego wprowadzenia również w aplikacji — różnica między metodami dotyczyła przede wszystkim elementów automatycznie generowanych (lista pacjentów z kategoriami, podział T1-T4, statusy transportów, przypisania zespołów).
+Kompletność dokumentacji (lista kontrolna zał. 14) była w sesjach z aplikacją [bliska maksimum], co było oczekiwane, ponieważ większość pól wypełniana jest automatycznie. Wynik ten należy traktować jako opis praktycznej przewagi narzędzia, a nie jako niezależny dowód jego skuteczności. Elementy wymagające ręcznego uzupełnienia również w aplikacji (np. dysponent, typy ZRM, autor raportu w oknie dokumentów MZ) były uzupełniane przez [X]% uczestników, wobec [Y]% w metodzie papierowej.
 
 ### 6.1.4. Użyteczność — wynik SUS (H4)
 
@@ -72,7 +77,7 @@ Zidentyfikowane zależności między gotowością do adopcji a zmiennymi demogra
 
 Zestawienie wyników eksperymentu crossover z wynikami ankiety ogólnopolskiej pozwala na sformułowanie zintegrowanej oceny potencjału cyfryzacji segregacji medycznej w Polsce.
 
-Z jednej strony, dane eksperymentalne [wskazują na mierzalne korzyści / sugerują potencjalne korzyści] w zakresie [czasu, trafności, kompletności raportu] — są to obiektywne wskaźniki efektywności, trudne do zakwestionowania. Z drugiej strony, dane ankietowe ujawniają, że nawet przy istniejących korzyściach technicznych, wdrożenie wymaga przezwyciężenia barier organizacyjnych, kulturowych i percepcyjnych.
+Z jednej strony, dane eksperymentalne [wskazują na mierzalne korzyści / sugerują potencjalne korzyści] w zakresie [czasu, trafności, poprawności dokumentacji] — są to obiektywne wskaźniki efektywności, trudne do zakwestionowania. Z drugiej strony, dane ankietowe ujawniają, że nawet przy istniejących korzyściach technicznych, wdrożenie wymaga przezwyciężenia barier organizacyjnych, kulturowych i percepcyjnych.
 
 Ta rozbieżność między obiektywnymi korzyściami a subiektywnym postrzeganiem technologii nie jest zjawiskiem nowym w kontekście wdrażania innowacji w ochronie zdrowia. Podobne wzorce opisywano przy wdrażaniu elektronicznej dokumentacji medycznej [Boonstra i Broekhuis, 2010], telemedycyny [Kruse i in., 2018] i systemów wspomagania decyzji klinicznych [Kawamoto i in., 2005].
 

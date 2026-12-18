@@ -19,19 +19,19 @@ Uzasadnienie podjęcia badania wynika z przesłanek zidentyfikowanych w przeglą
 |---------|-----------|
 | **P** (Population) | Ratownicy medyczni i studenci ratownictwa medycznego (n=40-50) |
 | **I** (Intervention) | Segregacja z użyciem aplikacji TRIAGE MCI |
-| **C** (Comparison) | Segregacja metodą tradycyjną bez wsparcia cyfrowego |
-| **O** (Outcome) | Czas segregacji, trafność klasyfikacji (T1-T4), kompletność raportu, subiektywna ocena użyteczności |
+| **C** (Comparison) | Segregacja i dokumentacja metodą papierową (formularze zał. 12–14 Procedury MZ v2.3) |
+| **O** (Outcome) | Całkowity czas realizacji zadań KAM, trafność klasyfikacji (T1-T4), poprawność i kompletność dokumentacji zdarzenia (zał. 12–14), subiektywna ocena użyteczności |
 | **T** (Time) | Jednorazowa symulacja z crossover (dwa scenariusze) |
 
 ### 3.2.2. Szczegółowe pytania badawcze
 
 Na podstawie powyższego sformułowano następujące pytania badawcze:
 
-**PB1:** Czy zastosowanie aplikacji TRIAGE MCI wpływa na czas potrzebny do przeprowadzenia segregacji medycznej grupy poszkodowanych w porównaniu z metodą tradycyjną?
+**PB1:** Czy zastosowanie aplikacji TRIAGE MCI wpływa na całkowity czas realizacji zadań KAM (segregacja, dyslokacja, dokumentacja) oraz na czas poszczególnych faz w porównaniu z metodą tradycyjną?
 
 **PB2:** Czy trafność klasyfikacji segregacyjnej (zgodność z kluczem referencyjnym) różni się między metodą cyfrową a metodą tradycyjną?
 
-**PB3:** Czy kompletność raportu ze zdarzenia jest wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej?
+**PB3:** Czy dokumentacja zdarzenia (zał. 12–14) sporządzona z użyciem aplikacji jest poprawniejsza, tj. wierniej odzwierciedla rzeczywisty przebieg akcji, i pełniejsza niż dokumentacja papierowa?
 
 **PB4:** Jak ratownicy medyczni i studenci ratownictwa oceniają użyteczność aplikacji TRIAGE MCI w porównaniu z metodą tradycyjną?
 
@@ -41,15 +41,15 @@ Na podstawie powyższego sformułowano następujące pytania badawcze:
 
 Na podstawie przesłanek z przeglądu literatury sformułowano następujące hipotezy:
 
-**H1 (główna):** Średni czas segregacji grupy poszkodowanych jest istotnie statystycznie krótszy przy zastosowaniu aplikacji TRIAGE MCI niż przy metodzie tradycyjnej.
+**H1 (główna):** Średni całkowity czas realizacji zadań KAM (t_suma = t_A + t_C1 + t_C2 + t_D) różni się istotnie statystycznie między aplikacją TRIAGE MCI a metodą tradycyjną. Hipoteza ma charakter niekierunkowy (uzasadnienie w podrozdziale 1.3); czasy poszczególnych faz stanowią miary drugorzędowe.
 
 **H2:** Trafność klasyfikacji segregacyjnej (odsetek prawidłowo przypisanych kategorii T1-T4) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
 
-**H3:** Kompletność raportu ze zdarzenia (mierzona standaryzowaną listą kontrolną) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
+**H3:** Poprawność danych w dokumentacji zdarzenia (Wskaźnik Poprawności Dokumentacji, WPD — podrozdział 3.4.6) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej. Kompletność dokumentacji (lista kontrolna zał. 14) stanowi miarę uzupełniającą.
 
 **H4:** Uczestnicy badania oceniają aplikację TRIAGE MCI jako narzędzie o wysokiej użyteczności (wynik powyżej 68 punktów w skali SUS).
 
-**Hipoteza zerowa (H0)** dla hipotez H1-H3: Nie istnieje statystycznie istotna różnica między metodą cyfrową a tradycyjną w zakresie badanej zmiennej.
+**Hipoteza zerowa (H0)** dla hipotez H1-H3: Nie istnieje statystycznie istotna różnica między metodą cyfrową a tradycyjną w zakresie badanej zmiennej. Wszystkie testy dla H1-H3 przeprowadzane są jako dwustronne, także tam, gdzie hipoteza badawcza wskazuje oczekiwany kierunek różnicy.
 
 ### 3.2.4. Ocena pytania badawczego według kryteriów FINER
 
@@ -76,9 +76,11 @@ Poniższy schemat ilustruje ogólną strukturę badania:
 ```
 BADANIE
 ├── Część I: Eksperyment crossover (n=40-50)
-│   ├── Grupa A: Scenariusz 1 (tradycyjnie) → Scenariusz 2 (aplikacja)
-│   ├── Grupa B: Scenariusz 1 (aplikacja) → Scenariusz 2 (tradycyjnie)
-│   ├── Pomiar: czas, trafność, kompletność raportu
+│   ├── Sekwencja 1: Tradycyjna / Scenariusz 1 → Aplikacja / Scenariusz 2
+│   ├── Sekwencja 2: Aplikacja / Scenariusz 1 → Tradycyjna / Scenariusz 2
+│   ├── Sekwencja 3: Tradycyjna / Scenariusz 2 → Aplikacja / Scenariusz 1
+│   ├── Sekwencja 4: Aplikacja / Scenariusz 2 → Tradycyjna / Scenariusz 1
+│   ├── Pomiar: czas (fazy + t_suma), trafność, poprawność i kompletność dokumentacji
 │   └── Kwestionariusz SUS + preferencje
 │
 └── Część II: Ankieta ogólnopolska (cel: n=100-200+)
@@ -109,12 +111,18 @@ Do udziału w eksperymencie zaproszono dwie grupy uczestników:
 
 ### 3.4.2. Randomizacja
 
-Uczestnicy zostali losowo przydzieleni do dwóch sekwencji eksperymentalnych za pomocą prostej randomizacji (metoda kopertowa lub generator liczb losowych):
+Uczestnicy zostali losowo przydzieleni do czterech sekwencji eksperymentalnych, w których zrównoważono jednocześnie kolejność metod i kolejność scenariuszy:
 
-- **Sekwencja AB:** Scenariusz 1 metodą tradycyjną → przerwa 15 min → Scenariusz 2 z aplikacją TRIAGE MCI
-- **Sekwencja BA:** Scenariusz 1 z aplikacją TRIAGE MCI → przerwa 15 min → Scenariusz 2 metodą tradycyjną
+| Sekwencja | Sesja 1 | Przerwa | Sesja 2 |
+|---|---|---|---|
+| **S1** (TA-12) | Tradycyjna — Scenariusz 1 | 15 min | Aplikacja — Scenariusz 2 |
+| **S2** (AT-12) | Aplikacja — Scenariusz 1 | 15 min | Tradycyjna — Scenariusz 2 |
+| **S3** (TA-21) | Tradycyjna — Scenariusz 2 | 15 min | Aplikacja — Scenariusz 1 |
+| **S4** (AT-21) | Aplikacja — Scenariusz 2 | 15 min | Tradycyjna — Scenariusz 1 |
 
-Randomizacja kolejności miała na celu kontrolowanie efektu uczenia się (*carry-over effect*) — gdyby wszyscy uczestnicy zaczynali od tej samej metody, wynik drugiego scenariusza mógłby być zawyżony ze względu na nabyte doświadczenie.
+Zastosowano randomizację blokową z blokami o długości 4 (każdy blok zawiera po jednym przydziale do każdej sekwencji, w losowej kolejności), z warstwowaniem według grupy uczestników (studenci / czynni ratownicy). Listę randomizacyjną wygenerowano generatorem liczb losowych przed rozpoczęciem badania. Zapewnia to równą liczebność sekwencji oraz zrównoważenie podgrup.
+
+Zrównoważenie kolejności metod kontroluje efekt uczenia się (*period effect*) — gdyby wszyscy uczestnicy zaczynali od tej samej metody, wynik drugiej sesji mógłby być zawyżony ze względu na nabyte doświadczenie. Zrównoważenie kolejności scenariuszy pozwala dodatkowo oddzielić ewentualną różnicę trudności scenariuszy od efektu okresu: w schemacie dwusekwencyjnym (scenariusz 1 zawsze jako pierwszy) oba te efekty byłyby ze sobą nierozerwalnie splecione.
 
 ### 3.4.3. Scenariusze symulacyjne
 
@@ -141,20 +149,21 @@ Scenariusze zaprojektowano tak, aby:
 - były realistyczne i klinicznie wiarygodne;
 - różniły się kontekstem i mechanizmem urazu, aby zminimalizować efekt pamięciowy.
 
-Prawidłowość kategoryzacji każdego przypadku (klucz referencyjny) została ustalona niezależnie przez dwóch doświadczonych ratowników medycznych. W przypadku rozbieżności przeprowadzono dyskusję i osiągnięto konsensus.
+Prawidłowość kategoryzacji każdego przypadku (klucz referencyjny) została ustalona niezależnie przez dwóch doświadczonych ratowników medycznych. W przypadku rozbieżności przeprowadzono dyskusję i osiągnięto konsensus. Ponieważ każdy scenariusz występuje w badaniu zarówno w pierwszej, jak i w drugiej sesji, oraz z każdą z metod (podrozdział 3.4.2), ewentualna różnica trudności scenariuszy jest szacowana w analizie statystycznej i nie wpływa na porównanie metod.
 
 ### 3.4.4. Przebieg eksperymentu
 
 Eksperyment przeprowadzono według następującego protokołu:
 
 **Faza 0: Przygotowanie (przed dniem eksperymentu)**
-- Instalacja aplikacji TRIAGE MCI na smartfonach uczestników z sekwencji BA (lub przygotowanie urządzeń zastępczych);
-- Przygotowanie kart pacjentów, formularzy papierowych, zegarów, identyfikatorów;
-- Randomizacja uczestników do sekwencji AB lub BA.
+- Przygotowanie urządzeń z aplikacją TRIAGE MCI v2.6.0 w trybie eksperymentalnym (`experiment.html`) — urządzenia prowadzącego lub smartfony uczestników; przed każdą sesją z urządzenia usuwane są zdarzenia zapisane przez poprzednich uczestników;
+- Przygotowanie kart pacjentów, wydrukowanych formularzy zał. nr 12–14, Kart przebiegu sesji, zegarów, identyfikatorów;
+- Wygenerowanie listy randomizacyjnej przydzielającej uczestników do sekwencji S1–S4 (podrozdział 3.4.2).
 
 **Faza 1: Wprowadzenie (15 minut)**
 - Wyjaśnienie celu badania i uzyskanie pisemnej zgody uczestników;
-- Krótka instrukcja dotycząca aplikacji TRIAGE MCI (5 minut) — standaryzowana prezentacja interfejsu obejmująca: (1) ekran startowy z polami nazwy zdarzenia i danych KAM, (2) kreator START z opcjonalnym oznaczeniem płci i wieku, (3) listę pacjentów z możliwością zmiany kategorii (retriage z potwierdzeniem), (4) moduł DYSPONOWANIE z dodawaniem szpitali (z pojemnością RED/YELLOW) i ZRM, przyciskiem zmiany szpitala oraz modalem GDM, (5) moduł RAPORT z przyciskiem ZAKOŃCZ ZDARZENIE. Instrukcja ograniczała się do opisu funkcji, bez wartościowania ani porównywania z metodą tradycyjną;
+- Krótka instrukcja dotycząca aplikacji TRIAGE MCI (5 minut) — standaryzowana prezentacja interfejsu obejmująca: (1) ekran startowy z polami nazwy zdarzenia i danych KAM, (2) kreator START z opcjonalnym oznaczeniem płci i wieku, (3) listę pacjentów z możliwością zmiany kategorii (retriage z potwierdzeniem), (4) moduł DYSPONOWANIE z dodawaniem szpitali (z pojemnością RED/YELLOW) i ZRM, przyciskiem zmiany szpitala oraz modalem GDM, (5) moduł RAPORT z przyciskiem ZAKOŃCZ ZDARZENIE oraz przyciskiem „Generuj dokumenty MZ — Zał. 12, 13, 14” (okno uzupełnienia danych i pobranie dokumentów). Instrukcja ograniczała się do opisu funkcji, bez wartościowania ani porównywania z metodą tradycyjną;
+- Krótka instrukcja dotycząca formularzy papierowych (standaryzowana, o porównywalnym czasie trwania) — prezentacja wydrukowanych wzorów Tabeli Dyslokacji Poszkodowanych, Tabeli Szpitali i Raportu z przebiegu zdarzenia (zał. nr 12–14 Procedury MZ v2.3);
 - Prowadzący informował uczestników, że w trakcie sesji będzie pełnił rolę Dyspozytora Medycznego (DM) / Głównego Dyspozytora Medycznego (GDM) i krótko opisywał protokół komunikacji KAM–DM (kiedy uczestnik powinien się spodziewać kontaktu ze strony DM i kiedy sam powinien inicjować komunikację);
 - Wyjaśnienie zasad oceny i dokumentacji wyników.
 
@@ -167,9 +176,11 @@ Każdy uczestnik indywidualnie realizował uproszczony zakres zadań Kierująceg
 
 **Podfaza C: Dyslokacja (dwie tury).** Dyslokacja przebiegała w dwóch turach, odzwierciedlających realistyczny cykl dysponowania ZRM. W Turze 1 uczestnik dysponował poszkodowanych przy użyciu 4 dostępnych zespołów ZRM (priorytetyzując grupę czerwoną). W sesji z aplikacją przy pierwszym wejściu w moduł DYSPONOWANIE wyświetlało się okno modalne z polem na imię i nazwisko Głównego Dyspozytora Medycznego (GDM) — uczestnik mógł je wypełnić lub pominąć. Aplikacja dynamicznie wyświetlała informacje o zajętości szpitali i ostrzeżenia „BRAK MIEJSC" w przypadku przekroczenia zadeklarowanej pojemności (ostrzeżenia informacyjne — wybór szpitala pozostawał zawsze możliwy). Po wyczerpaniu ZRM prowadzący (DM) odczytywał standaryzowany komunikat o powrocie wszystkich 4 zespołów (ZRM P-01, ZRM P-02, ZRM S-01, LZRM), po czym w Turze 2 uczestnik dysponował pozostałych poszkodowanych z grupy żółtej — wybierając spośród 4 dostępnych ZRM. W sesji z aplikacją dostępny był przycisk zmiany szpitala docelowego w trakcie transportu, z rejestracją historii zmian. Metodą tradycyjną: wypełnianie Tabeli Dyslokacji. Z aplikacją: moduł DYSPONOWANIE. Prowadzący (DM) był dostępny do udzielania odpowiedzi na pytania logistyczne (wg standaryzowanej biblioteki odpowiedzi). Komunikat o powrocie ZRM był odczytywany natychmiast (bez symulacji czasu przejazdu), standaryzowany i identyczny dla każdego uczestnika.
 
-**Podfaza D: Raport końcowy.** Na polecenie prowadzącego (DM) uczestnik sporządzał raport ze zdarzenia. Metodą tradycyjną: na kartce. Z aplikacją: za pomocą modułu RAPORT, a następnie kliknięcie przycisku ZAKOŃCZ ZDARZENIE rejestrującego godzinę zakończenia akcji.
+W obu metodach uczestnik przekazywał DM ustnie każdą decyzję dyslokacyjną (numer poszkodowanego, kategoria, ZRM, szpital docelowy), tak jak w realnej akcji KAM uzgadnia dyslokację z DM-W drogą radiową. DM powtarzał i potwierdzał każdą decyzję, a obserwator zapisywał ją na **Karcie przebiegu sesji** (protokół referencyjny). Przed rozpoczęciem dyslokacji obserwator odnotowywał również kategorię segregacyjną nadaną każdej karcie pacjenta (oznaczenie na karcie — odpowiednik opaski segregacyjnej). Karta przebiegu sesji stanowi niezależny od dokumentacji uczestnika zapis rzeczywistego przebiegu akcji i jest podstawą oceny poprawności dokumentacji (H3, podrozdział 3.4.6).
 
-Metoda realizacji zależała od przypisanej sekwencji: tradycyjnie (papierowa Tabela Dyslokacji + ręczny raport na kartce) lub z aplikacją TRIAGE MCI.
+**Podfaza D: Dokumentacja zdarzenia.** Na polecenie prowadzącego (DM) uczestnik kompletował dokumentację zdarzenia odpowiadającą zał. nr 12–14 Procedury MZ v2.3. Metodą tradycyjną: uzupełnienie Tabeli Dyslokacji Poszkodowanych (zał. 12) i Tabeli Szpitali (zał. 13) oraz wypełnienie wydrukowanego formularza Raportu z przebiegu zdarzenia (zał. 14). Z aplikacją: przejście do modułu RAPORT, kliknięcie ZAKOŃCZ ZDARZENIE (rejestracja godziny zakończenia akcji), a następnie „Generuj dokumenty MZ — Zał. 12, 13, 14”, uzupełnienie danych niedostępnych w aplikacji (m.in. dysponent, typy ZRM, rola KAM, autor raportu) i pobranie dokumentów. Dane potrzebne do wypełnienia pól ręcznych (np. nazwa dyspozytorni, typy ZRM) były w obu metodach dostępne na identycznej karcie informacyjnej. Pola, dla których scenariusz nie dostarcza danych (np. numery telefonów i obłożenie oddziałów szpitalnych), były w obu metodach wyłączone z oceny.
+
+Metoda realizacji zależała od przypisanej sekwencji: tradycyjnie (papierowe formularze zał. 12–14) lub z aplikacją TRIAGE MCI.
 
 Czas sesji mierzono w podziale na podfazy (A, C1, C2, D) za pomocą timera z funkcją międzyczasów, co umożliwiało analizę, w której fazie metoda cyfrowa lub papierowa wykazuje przewagę. Wymiany DM (podfaza B, komunikat o powrocie ZRM) oraz krok B.5 (wprowadzenie danych do aplikacji) nie były mierzone — stanowiły kontrolowane stałe eksperymentu.
 
@@ -197,19 +208,20 @@ Metoda segregacji (dwa poziomy: tradycyjna vs. aplikacja TRIAGE MCI).
 | t_A — czas segregacji | Ilościowa ciągła | Sekundy | Stoper [A] + logger eksperymentalny*: od otwarcia koperty do deklaracji zakończenia segregacji |
 | t_C1 — czas dyslokacji Tura 1 | Ilościowa ciągła | Sekundy | Stoper [C1] + logger*: od polecenia dyslokacji (B.6) do zadysponowania 4 poszkodowanych |
 | t_C2 — czas dyslokacji Tura 2 | Ilościowa ciągła | Sekundy | Stoper [C2] + logger*: od komunikatu DM o powrocie ZRM do deklaracji zakończenia dyslokacji |
-| t_D — czas raportu | Ilościowa ciągła | Sekundy | Stoper [D] + logger*: od polecenia DM do deklaracji ukończenia raportu |
-| t_suma — czas łączny | Ilościowa ciągła | Sekundy | t_A + t_C1 + t_C2 + t_D (wymiany DM i krok importu wyłączone — stałe) |
+| t_D — czas dokumentacji | Ilościowa ciągła | Sekundy | Stoper [D] + logger*: od polecenia DM do deklaracji ukończenia dokumentacji (zał. 12–14) |
+| **t_suma — czas łączny (miara główna H1)** | Ilościowa ciągła | Sekundy | t_A + t_C1 + t_C2 + t_D (wymiany DM i krok importu wyłączone — stałe) |
 | t_pacjent — czas per pacjent | Ilościowa ciągła | Sekundy | Logger*: od rozpoczęcia kreatora START do potwierdzenia pacjenta (dostępne wyłącznie w sesji z aplikacją) |
 | Trafność klasyfikacji | Ilościowa dyskretna | Odsetek (0-100%) | Zgodność z kluczem: liczba prawidłowych / 12 × 100% |
 | Ścieżka decyzyjna | Jakościowa | Sekwencja kroków | Logger*: pełna sekwencja odpowiedzi TAK/NIE w kreatorze START per pacjent (dostępne wyłącznie w sesji z aplikacją) |
-| Kompletność raportu | Ilościowa dyskretna | Punkty (0-10) | Standaryzowana lista kontrolna Raport GDM [zał. 14] |
+| **WPD — poprawność dokumentacji (miara główna H3)** | Ilościowa | Odsetek (0-100%) | Audyt dokumentacji względem Karty przebiegu sesji (podrozdział 3.4.6) |
+| Kompletność dokumentacji (miara uzupełniająca H3) | Ilościowa dyskretna | Punkty (0-10) | Standaryzowana lista kontrolna Raportu z przebiegu zdarzenia [zał. 14] |
 | Jakość dyslokacji | Ilościowa dyskretna | Punkty (0-12) | Kompletność (0-6 pkt) + zgodność z pojemnością szpitali (0-6 pkt) |
 | Ocena użyteczności (SUS) | Ilościowa ciągła | Punkty (0-100) | Kwestionariusz SUS |
 | Preferencja metody | Jakościowa nominalna | Tradycyjna / Cyfrowa | Pytanie zamknięte |
 
 **Zmienne kontrolowane:**
-- Kolejność metod (randomizacja sekwencji AB/BA);
-- Trudność scenariuszy (identyczny rozkład kategorii, walidacja przez ekspertów);
+- Kolejność metod i kolejność scenariuszy (randomizacja do czterech sekwencji, podrozdział 3.4.2);
+- Trudność scenariuszy (identyczny rozkład kategorii, walidacja przez ekspertów, zrównoważenie scenariusza względem metody i okresu);
 - Czas instruktażu (standaryzowany, 5 minut);
 - Warunki przeprowadzenia (to samo pomieszczenie, te same warunki dla wszystkich uczestników).
 
@@ -218,13 +230,40 @@ Metoda segregacji (dwa poziomy: tradycyjna vs. aplikacja TRIAGE MCI).
 - Biegłość w obsłudze smartfona;
 - Poziom znajomości algorytmu START przed badaniem.
 
-Zmienne zakłócające kontrolowano poprzez: (a) schemat crossover (każdy uczestnik jest swoją własną kontrolą), (b) rejestrację zmiennych demograficznych i zawodowych umożliwiającą analizę podgrup, (c) randomizację kolejności.
+Zmienne zakłócające kontrolowano poprzez: (a) schemat crossover (każdy uczestnik jest swoją własną kontrolą), (b) rejestrację zmiennych demograficznych i zawodowych umożliwiającą analizę podgrup, (c) randomizację kolejności metod i scenariuszy.
 
-*\*Logger eksperymentalny:* W sesjach z aplikacją wykorzystano wbudowany tryb eksperymentalny (`experiment.html`) — osobną wersję aplikacji z loggerem rejestrującym każdą akcję uczestnika ze znacznikiem czasowym o precyzji milisekundowej (Unix timestamp). Logger rejestruje m.in.: rozpoczęcie kreatora START, każdą odpowiedź TAK/NIE z identyfikatorem kroku algorytmu, wynik triażu, potwierdzenie pacjenta (z kategorią, płcią, wiekiem, ścieżką decyzyjną), przejścia między zakładkami, wysyłkę transportu, dostarczenie pacjenta, zamknięcie zdarzenia. Po zakończeniu sesji dane eksportowane są jako plik JSON zawierający: metadane (identyfikator uczestnika, scenariusz, czas), pełny chronologiczny log akcji oraz snapshot końcowego stanu aplikacji (pacjenci, transporty, zespoły, szpitale). Logger działa w tle i nie wpływa na interfejs ani przepływ pracy uczestnika (jedynym widocznym elementem jest mały wskaźnik REC w rogu ekranu). Tryb eksperymentalny aktywowany jest przez prowadzącego przed rozpoczęciem sesji. Dane z loggera stanowią uzupełnienie pomiarów stoperem — umożliwiają precyzyjną analizę czasu per pacjent (t_pacjent) oraz rekonstrukcję pełnej ścieżki decyzyjnej, co nie jest dostępne w sesji tradycyjnej. Stoper pozostaje podstawowym narzędziem pomiarowym dla porównywalności między metodami, a logger dostarcza dodatkowych danych analitycznych wyłącznie dla sesji z aplikacją.
+*\*Logger eksperymentalny:* W sesjach z aplikacją wykorzystano wbudowany tryb eksperymentalny (`experiment.html`) — osobną wersję aplikacji z loggerem rejestrującym każdą akcję uczestnika ze znacznikiem czasowym o precyzji milisekundowej (Unix timestamp). Logger rejestruje m.in.: rozpoczęcie kreatora START, każdą odpowiedź TAK/NIE z identyfikatorem kroku algorytmu, wynik triażu, potwierdzenie pacjenta (z kategorią, płcią, wiekiem, ścieżką decyzyjną), przejścia między zakładkami, wysyłkę transportu, dostarczenie pacjenta, zamknięcie zdarzenia, otwarcie okna dokumentów MZ i pobranie dokumentów. Po zakończeniu sesji dane eksportowane są jako plik JSON zawierający: metadane (identyfikator uczestnika, scenariusz, czas), pełny chronologiczny log akcji oraz snapshot końcowego stanu aplikacji (pacjenci, transporty, zespoły, szpitale). Logger działa w tle i nie wpływa na interfejs ani przepływ pracy uczestnika (jedynym widocznym elementem jest mały wskaźnik REC w rogu ekranu). Tryb eksperymentalny aktywowany jest przez prowadzącego przed rozpoczęciem sesji. Dane z loggera stanowią uzupełnienie pomiarów stoperem — umożliwiają precyzyjną analizę czasu per pacjent (t_pacjent) oraz rekonstrukcję pełnej ścieżki decyzyjnej, co nie jest dostępne w sesji tradycyjnej. Stoper pozostaje podstawowym narzędziem pomiarowym dla porównywalności między metodami, a logger dostarcza dodatkowych danych analitycznych wyłącznie dla sesji z aplikacją.
 
-### 3.4.6. Lista kontrolna kompletności raportu
+### 3.4.6. Ocena dokumentacji zdarzenia: poprawność (WPD) i kompletność
 
-Kompletność raportu ze zdarzenia oceniano za pomocą standaryzowanej listy kontrolnej opartej na wymaganiach **Raportu GDM z przebiegu zdarzenia** zdefiniowanego w *Procedurze postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych* [Ministerstwo Zdrowia, 2024, zał. nr 14]. Lista obejmuje 10 elementów odpowiadających obowiązkowym składnikom raportu, z których każdy oceniano binarnie (0 — brak, 1 — obecny):
+Dokumentację zdarzenia oceniano w dwóch wymiarach. Miarą główną dla H3 jest **poprawność danych**, a miarą uzupełniającą — **kompletność**. Takie rozwiązanie przyjęto, ponieważ kompletność dokumentów generowanych przez aplikację jest w dużej mierze zapewniona konstrukcyjnie (większość pól wypełniana jest automatycznie), więc porównanie samej kompletności faworyzowałoby aplikację niezależnie od pracy uczestnika. Poprawność danych zależy natomiast od tego, czy uczestnik rzetelnie odnotował decyzje, które faktycznie podjął.
+
+**A. Wskaźnik Poprawności Dokumentacji (WPD) — miara główna H3**
+
+Punktem odniesienia jest Karta przebiegu sesji prowadzona przez obserwatora (podrozdział 3.4.4): kategoria nadana każdej karcie pacjenta oraz każda decyzja dyslokacyjna przekazana DM (ZRM, szpital docelowy), a także fakty scenariuszowe (liczba poszkodowanych, nazwy i liczba ZRM, pojemność szpitali). Oceniający porównywał z nią dokumentację uczestnika (zał. 12–14) według listy elementów audytu. Każdy element oceniano binarnie (1 — dane zgodne z Kartą przebiegu sesji, 0 — dane błędne, sprzeczne lub brakujące):
+
+*Poziom poszkodowanego (dla każdego z 12 poszkodowanych):*
+1. Poszkodowany ujęty w Tabeli Dyslokacji (zał. 12) dokładnie jeden raz.
+2. Kategoria segregacyjna w dokumentacji zgodna z kategorią nadaną na karcie.
+3. ZRM w dokumentacji zgodny z decyzją przekazaną DM (dla poszkodowanych zadysponowanych) lub poprawne oznaczenie „pozostaje na miejscu” (dla pozostałych).
+4. Szpital docelowy w dokumentacji zgodny z decyzją przekazaną DM (dla poszkodowanych zadysponowanych) lub jego brak (dla pozostałych).
+
+*Poziom zdarzenia:*
+5. Liczba poszkodowanych ogółem w Raporcie (zał. 14) zgodna z faktyczną.
+6. Liczebności grup segregacyjnych w Raporcie zgodne z Tabelą Dyslokacji (spójność wewnętrzna, 4 elementy — po jednym na grupę).
+7. Liczba poszkodowanych przyjętych przez każdy szpital w Tabeli Szpitali (zał. 13) zgodna z Tabelą Dyslokacji (po jednym elemencie na szpital).
+8. Liczba i oznaczenia ZRM w Raporcie zgodne z faktycznie użytymi.
+9. Godzina rozpoczęcia i zakończenia akcji zgodne z arkuszem czasów prowadzącego (tolerancja ±2 min; 2 elementy).
+
+WPD = liczba elementów ocenionych jako zgodne / liczba wszystkich elementów audytu × 100%. Elementy 1–4 dają 48 punktów audytu, elementy 5–9 — od 8 do kilkunastu (zależnie od liczby szpitali w scenariuszu); dokładna liczba elementów jest stała dla danego scenariusza i identyczna dla obu metod.
+
+Ze względu na to, że część elementów (zwłaszcza spójność wewnętrzna: elementy 6–7) jest w aplikacji spełniona automatycznie, w analizie drugorzędowej obliczono osobno **WPD-ręczny**, obejmujący wyłącznie elementy, które w obu metodach wymagają działania uczestnika (elementy 2–4: czy uczestnik odnotował w narzędziu tę samą decyzję, którą przekazał DM). Porównanie WPD-ręcznego pozwala ocenić, czy przewaga jednej z metod wynika z pracy uczestnika, czy wyłącznie z automatyzacji.
+
+Oceny dokonywało dwóch niezależnych oceniających; zgodność między oceniającymi raportowano współczynnikiem kappa Cohena (dla elementów binarnych) oraz ICC (dla wyniku WPD). Rozbieżności rozstrzygano przez konsensus.
+
+**B. Kompletność dokumentacji — miara uzupełniająca**
+
+Kompletność oceniano za pomocą standaryzowanej listy kontrolnej opartej na wymaganiach **Raportu z przebiegu zdarzenia** zdefiniowanego w *Procedurze postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych* [Ministerstwo Zdrowia, 2024, zał. nr 14]. Lista obejmuje 10 elementów odpowiadających obowiązkowym składnikom raportu, z których każdy oceniano binarnie (0 — brak, 1 — obecny):
 
 1. Oznaczenie dyspozytorni medycznej / identyfikacja zdarzenia
 2. Data i godzina rozpoczęcia akcji ratowniczej
@@ -237,7 +276,7 @@ Kompletność raportu ze zdarzenia oceniano za pomocą standaryzowanej listy kon
 9. Zestawienie szpitali docelowych z przypisanymi poszkodowanymi
 10. Dane osoby sporządzającej raport / czas sporządzenia
 
-Maksymalny wynik: 10 punktów. Lista została opracowana bezpośrednio na podstawie wymagań Raportu GDM [zał. nr 14] z Procedury MZ v2.3, co zapewnia zgodność mierzonej kompletności z obowiązującym standardem regulacyjnym. Zastosowanie oficjalnego wzorca zamiast autorskiej listy kontrolnej wzmacnia trafność treściową pomiaru i umożliwia interpretację wyników w kategoriach zgodności z obowiązującą procedurą.
+Maksymalny wynik: 10 punktów. Lista została opracowana bezpośrednio na podstawie wymagań zał. nr 14 Procedury MZ v2.3, co zapewnia zgodność mierzonej kompletności z obowiązującym standardem regulacyjnym. Autor zakłada, że w sesjach z aplikacją wynik kompletności będzie bliski maksimum (efekt sufitowy), dlatego kompletność traktowana jest jako opis praktycznej przewagi narzędzia, a nie jako test niepewnej hipotezy.
 
 ### 3.4.7. Kwestionariusz SUS (System Usability Scale)
 
@@ -271,7 +310,7 @@ Ocenie podlegały trzy obszary, odpowiadające wymiarom ocenianym w oryginalnych
 2. **Podejmowanie decyzji** — czy klasyfikacja segregacyjna i dyslokacja poszkodowanych były realizowane w sposób systematyczny i zgodny z algorytmem START?
 3. **Dokumentacja i raportowanie** — czy raport końcowy zawierał elementy wymagane przez Raport GDM [zał. nr 14] i był sporządzony w sposób czytelny?
 
-Oceny dokonywał niezależny obserwator (autor badania lub wyznaczony asystent) na podstawie obserwacji przebiegu sesji eksperymentalnej oraz analizy wytworzonej dokumentacji (tradycyjnej lub cyfrowej). Każdy uczestnik otrzymywał odrębną ocenę dla sesji tradycyjnej i sesji z aplikacją, co umożliwiało porównanie jakości realizacji zadań KAM między obiema metodami w ramach schematu crossover.
+Oceny dokonywał obserwator (autor badania lub wyznaczony asystent) na podstawie obserwacji przebiegu sesji eksperymentalnej oraz analizy wytworzonej dokumentacji (tradycyjnej lub cyfrowej). Każdy uczestnik otrzymywał odrębną ocenę dla sesji tradycyjnej i sesji z aplikacją, co umożliwiało porównanie jakości realizacji zadań KAM między obiema metodami w ramach schematu crossover.
 
 Zastosowanie adaptacji oficjalnego narzędzia ewaluacyjnego z Procedury MZ v2.3 wzmacnia ekologiczną trafność badania — uczestnik jest oceniany według kryteriów, które obowiązują w realnej praktyce ratowniczej.
 
@@ -404,14 +443,14 @@ Aplikacja TRIAGE MCI jest progresywną aplikacją internetową (PWA — *Progres
 - **Technologia:** HTML5, CSS3, JavaScript (Vanilla JS) — jednoplikowa aplikacja;
 - **Instalacja:** Możliwość instalacji na ekranie głównym smartfona (Android, iOS) lub komputera (Windows, macOS) bez konieczności pobierania ze sklepu z aplikacjami;
 - **Praca offline:** Pełna funkcjonalność bez dostępu do internetu dzięki mechanizmowi Service Worker;
-- **Przechowywanie danych:** Lokalnie na urządzeniu użytkownika (localStorage), bez transmisji na zewnętrzne serwery;
+- **Przechowywanie danych:** Lokalnie na urządzeniu użytkownika (localStorage), bez transmisji na zewnętrzne serwery. Każde zdarzenie zapisywane jest automatycznie jako osobna sesja, a ekran startowy zawiera listę zapisanych zdarzeń z możliwością wznowienia lub usunięcia (od v2.6.0). Tryb eksperymentalny przechowuje swoje sesje oddzielnie od wersji produkcyjnej;
 - **Wielojęzyczność:** Interfejs dostępny w 7 językach (polski, angielski, włoski, francuski, niemiecki, czeski, portugalski);
 - **Strona dyspozytora:** Osobna strona (`/dyspozytor/`) umożliwiająca operatorowi centrali przygotowanie i wysyłkę danych scenariuszowych (ZRM, szpitale z pojemnością) do urządzenia KAM w terenie za pomocą linku SMS zakodowanego w Base64 (kompatybilnego z GSM-7);
 - **Instalacja offline:** Oprócz standardowej instalacji PWA z przeglądarki, dostępny jest przenośny serwer HTTP (`triage-server.exe`, napisany w Go), umożliwiający instalację aplikacji na urządzeniach bez dostępu do internetu;
 - **Instrukcja obsługi:** Wbudowana strona instrukcji (`/instrukcja/`) dostępna z panelu informacyjnego, zawierająca pełny podręcznik użytkownika w 7 językach;
 - **Tryb eksperymentalny:** Osobna wersja aplikacji (`experiment.html`) z wbudowanym loggerem akcji rejestrującym każdą czynność uczestnika ze znacznikiem czasowym o precyzji milisekundowej — szczegółowy opis w sekcji 3.4.5;
 - **Licencja:** Otwarte oprogramowanie (GPLv3), bezpłatne;
-- **Wersja użyta w badaniu:** v2.4.0.
+- **Wersja użyta w badaniu:** v2.6.0 (wersja zamrożona na cały okres zbierania danych — wszyscy uczestnicy pracowali na identycznej wersji aplikacji i trybu eksperymentalnego).
 
 ### 3.6.2. Funkcjonalność i odpowiedniość z Procedurą MZ v2.3
 
@@ -435,13 +474,16 @@ Aplikacja umożliwia import danych scenariuszowych (nazwa zdarzenia, GDM, lista 
 **Moduł raportowania (RAPORT)** — odpowiednik: **Raport GDM z przebiegu zdarzenia** [zał. nr 14]
 Automatyczne generowanie raportu ze zdarzenia zawierającego elementy wymagane przez Procedurę MZ v2.3: dane KAM i GDM, zestawienie liczbowe poszkodowanych z podziałem na grupy segregacyjne (z opcjonalnymi danymi demograficznymi: płeć, wiek), rozkład pacjentów wg szpitali docelowych z informacją o zajętości pojemności, przypisanie ZRM do pacjentów, statusy transportów, historię retriaży i zmian szpitali, listę pacjentów pozostających na miejscu. Raport dostępny w formie wizualnej (w aplikacji) i tekstowej (do skopiowania do schowka lub wysłania). Moduł zawiera odwracalny przycisk ZAKOŃCZ ZDARZENIE rejestrujący godzinę zakończenia akcji.
 
+**Generator dokumentów MZ (od v2.5.0)** — odpowiednik: formularze **zał. nr 12, 13 i 14** w układzie wzorów z Procedury MZ v2.3
+Przycisk „Generuj dokumenty MZ — Zał. 12, 13, 14” w module RAPORT otwiera okno uzupełnienia danych, których aplikacja nie gromadzi w trakcie akcji. Okno składa się z pięciu sekcji: dane ogólne (dysponent, WKRM, informacja o przekazaniu raportu do WKRM, autor raportu), typy ZRM (P / S / LZRM dla każdego zespołu), szczegóły KAM (imię i nazwisko, rola, czas pełnienia funkcji — wstępnie wypełnione danymi z aplikacji), sposoby transportu (liczby poszkodowanych przetransportowanych i pozostałych na miejscu obliczane automatycznie, pozostałe kategorie uzupełniane ręcznie) oraz dane szpitali (oddziały, numery telefonów). Po zatwierdzeniu aplikacja tworzy jeden plik HTML zawierający trzy dokumenty: Tabelę Dyslokacji Poszkodowanych (zał. 12), Tabelę Szpitali (zał. 13) i Raport z przebiegu zdarzenia (zał. 14), gotowe do wydruku lub przekazania. Dokumenty te mają ten sam zakres co papierowe formularze wypełniane w sesji tradycyjnej, co czyni porównanie dokumentacji obu metod bezpośrednim.
+
 Poniższa tabela zestawia odpowiedniość funkcjonalną:
 
 | Narzędzie z Procedury MZ v2.3 | Załącznik | Moduł TRIAGE MCI | Forma w procedurze | Forma w aplikacji |
 |---|---|---|---|---|
-| Tabela Dyslokacji Poszkodowanych | zał. 12 | Segregacja + Dysponowanie | Papierowa | Cyfrowa (automatyczna) |
-| Tabela Szpitali (pojemność) | zał. 13 | Dysponowanie | Papierowa | Cyfrowa (edytowalna, dynamiczne obliczanie zajętości) |
-| Raport GDM z przebiegu zdarzenia | zał. 14 | Ekran startowy + Raport | Papierowa | Cyfrowa (auto-generowana, dane KAM/GDM z ekranu startowego i modalu) |
+| Tabela Dyslokacji Poszkodowanych | zał. 12 | Segregacja + Dysponowanie + Generator dokumentów MZ | Papierowa | Cyfrowa (automatyczna) + dokument zał. 12 do wydruku |
+| Tabela Szpitali (pojemność) | zał. 13 | Dysponowanie + Generator dokumentów MZ | Papierowa | Cyfrowa (edytowalna, dynamiczne obliczanie zajętości) + dokument zał. 13 do wydruku |
+| Raport z przebiegu zdarzenia | zał. 14 | Ekran startowy + Raport + Generator dokumentów MZ | Papierowa | Cyfrowa (auto-generowana, dane KAM/GDM z ekranu startowego i modalu, uzupełnienie ręczne) + dokument zał. 14 do wydruku |
 
 **Dodatkowe funkcje wspomagające:**
 
@@ -479,11 +521,15 @@ Dla porównania wyników między metodami (w schemacie crossover) zastosowano:
 - **Test t-Studenta dla prób zależnych** (*paired t-test*) — w przypadku spełnienia założenia o normalności rozkładu różnic. Test ten porównuje średnie wartości dwóch pomiarów wykonanych na tych samych uczestnikach, co odpowiada schematowi crossover.
 - **Test Wilcoxona** (*Wilcoxon signed-rank test*) — nieparametryczny odpowiednik testu t, stosowany w przypadku niespełnienia założenia normalności.
 
-Dla porównania proporcji (np. odsetek prawidłowych klasyfikacji) zastosowano test McNemara.
+Trafność klasyfikacji (H2) i poprawność dokumentacji (H3, WPD) wyrażone są jako odsetek na uczestnika w każdej sesji, dlatego porównywano je tymi samymi testami dla prób zależnych (test t lub Wilcoxona), a nie testem McNemara, który dotyczy pojedynczej dychotomicznej obserwacji na osobę. Uzupełniająco, dla analizy błędów na poziomie pojedynczych przypadków, zastosowano uogólniony liniowy model mieszany (regresja logistyczna z losowym efektem uczestnika), uwzględniający to, że 12 przypadków od jednej osoby nie jest niezależnych.
 
 Dodatkowo obliczono:
-- **Rozmiar efektu** (d Cohena dla prób zależnych) — w celu oceny praktycznego znaczenia różnic;
+- **Rozmiar efektu** (d Cohena dla prób zależnych, d_z; dla testu Wilcoxona r = Z/√N) — w celu oceny praktycznego znaczenia różnic;
 - **95% przedział ufności** dla różnicy średnich.
+
+**Analiza wrażliwości.** Dla miar głównych (t_suma, trafność, WPD) wyniki testu dla prób zależnych potwierdzono liniowym modelem mieszanym z efektami stałymi metody, okresu (sesja 1 / sesja 2) i scenariusza (1 / 2) oraz losowym efektem uczestnika. Model ten wykorzystuje zrównoważenie czterech sekwencji (podrozdział 3.4.2) i pozwala oszacować efekt metody po uwzględnieniu efektu uczenia się i różnicy trudności scenariuszy.
+
+**Miary drugorzędowe.** Czasy poszczególnych faz (t_A, t_C1, t_C2, t_D), WPD-ręczny i kompletność dokumentacji analizowano jako miary drugorzędowe. Aby ograniczyć ryzyko fałszywie dodatnich wyników przy wielu porównaniach, w obrębie rodziny czasów faz zastosowano poprawkę Holma.
 
 ### 3.7.5. Testy hipotez — ankieta
 
@@ -501,8 +547,11 @@ We wszystkich testach przyjęto poziom istotności α=0,05. Wyniki o wartości p
 
 W schemacie crossover istnieje ryzyko efektu przenoszenia (*carry-over effect*) — doświadczenie z pierwszej sesji może wpływać na wyniki w drugiej. W celu weryfikacji tego efektu przeprowadzono:
 
-- Porównanie wyników sesji 1 między grupami AB i BA (test t dla prób niezależnych lub test U Manna-Whitneya) — brak istotnej różnicy potwierdza skuteczność randomizacji;
-- Analizę interakcji metoda × kolejność w dwuczynnikowej analizie wariancji (ANOVA) dla pomiarów powtarzanych — istotna interakcja wskazywałaby na efekt carry-over.
+- Test efektu sekwencji według Grizzle'a: porównanie sumy (lub średniej) wyników obu sesji między uczestnikami, którzy zaczynali od metody tradycyjnej (sekwencje S1 i S3), a tymi, którzy zaczynali od aplikacji (S2 i S4) — test t dla prób niezależnych lub test U Manna-Whitneya. Ze względu na niską moc tego testu przyjęto dla niego poziom istotności α=0,10;
+- Analizę interakcji metoda × okres w modelu mieszanym (podrozdział 3.7.4) — istotna interakcja wskazywałaby na asymetryczny efekt przenoszenia (np. doświadczenie z aplikacją ułatwia późniejszą pracę na papierze, ale nie odwrotnie);
+- Oszacowanie efektu okresu i efektu scenariusza w tym samym modelu — możliwe dzięki zrównoważeniu kolejności scenariuszy.
+
+W razie istotnego efektu przenoszenia jako analizę wrażliwości przedstawiono porównanie metod wyłącznie na danych z pierwszej sesji (porównanie międzygrupowe), z zastrzeżeniem jego mniejszej mocy.
 
 ### 3.7.8. Analiza mocy testu dla eksperymentu crossover
 
@@ -530,12 +579,12 @@ Alternatywnie, stosując standardowy wzór G*Power dla paired t-test z d = 0,50 
 
 **Uzasadnienie planowanej wielkości próby:**
 
-Planowana próba n = 40-50 uczestników przekracza minimalną wymaganą wielkość o 18-47%, co zapewnia:
+Planowana próba n = 40-48 uczestników (wielokrotność 4, aby każda z czterech sekwencji miała równą liczebność) przekracza minimalną wymaganą wielkość o 18-41%, co zapewnia:
 - zapas na ewentualne wykluczenia (np. nieprawidłowo wypełnione formularze, wycofanie zgody);
 - wystarczającą moc statystyczną do wykrycia efektu średniego (d ≥ 0,50) we wszystkich hipotezach H1-H3;
 - możliwość przeprowadzenia eksploracyjnej analizy podgrup (studenci vs. czynni ratownicy), choć taka analiza będzie miała ograniczoną moc statystyczną przy podziale na dwie podgrupy.
 
-W przypadku uzyskania efektu mniejszego niż zakładany (d < 0,50), próba n = 40-50 zapewnia moc testu odpowiednio: 0,63 dla d = 0,40, 0,44 dla d = 0,30. Ograniczenie to zostanie uwzględnione w dyskusji wyników.
+W przypadku uzyskania efektu mniejszego niż zakładany (d < 0,50), próba n = 40-48 zapewnia moc testu dwustronnego odpowiednio: ok. 0,69-0,77 dla d = 0,40 oraz ok. 0,45-0,52 dla d = 0,30 [UWAGA: potwierdzić w G*Power przed oddaniem pracy]. Ograniczenie to zostanie uwzględnione w dyskusji wyników.
 
 ## 3.8. Aspekty etyczne
 
@@ -553,7 +602,9 @@ Ankieta internetowa nie zbierała adresów e-mail ani adresów IP. Dane przechow
 
 ### 3.8.3. Bezpieczeństwo uczestników
 
-Badanie przeprowadzono w warunkach symulacyjnych, bez udziału realnych pacjentów. Uczestnicy nie byli narażeni na żadne ryzyko fizyczne ani psychologiczne wykraczające poza standardowe warunki szkolenia. Badanie nie wymagało opinii komisji bioetycznej, gdyż nie stanowiło eksperymentu medycznego w rozumieniu ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty.
+Badanie przeprowadzono w warunkach symulacyjnych, bez udziału realnych pacjentów. Uczestnicy nie byli narażeni na żadne ryzyko fizyczne ani psychologiczne wykraczające poza standardowe warunki szkolenia.
+
+Badanie nie stanowiło eksperymentu medycznego w rozumieniu art. 21 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty, ponieważ nie obejmowało żadnej interwencji wobec pacjentów. Mimo to przed rozpoczęciem zbierania danych projekt badania został przedłożony Komisji Bioetycznej [UWAGA: uzupełnić nazwę komisji i uczelni], która [UWAGA: uzupełnić — wydała opinię, że badanie nie wymaga jej zgody / wydała pozytywną opinię] (uchwała / pismo nr [__] z dnia [__]).
 
 ### 3.8.4. Konflikt interesów i potencjalne źródła stronniczości
 
@@ -565,7 +616,7 @@ Autor niniejszej pracy jest jednocześnie twórcą i deweloperem aplikacji TRIAG
 
 **2. Stronniczość w ocenie wyników (*assessment bias*)**
 - *Zagrożenie:* Autor mógłby nieświadomie oceniać wyniki korzystniej dla sesji z aplikacją.
-- *Mitygacja:* Trafność segregacji oceniana jest na podstawie obiektywnego klucza referencyjnego (zgodność/niezgodność z kluczem — pomiar binarny, niemożliwy do subiektywnej interpretacji). Kompletność raportu oceniana jest za pomocą standaryzowanej listy kontrolnej opartej na Raporcie GDM [zał. nr 14 Procedury MZ v2.3] — pomiar binarny (element obecny/brak). Czas mierzony stoperem przez obserwatora. Wynik SUS obliczany jest algorytmicznie ze standaryzowanego kwestionariusza. W miarę możliwości ocenę raportów przeprowadzi drugi, niezależny oceniacz (*inter-rater reliability*).
+- *Mitygacja:* Trafność segregacji oceniana jest na podstawie obiektywnego klucza referencyjnego (zgodność/niezgodność z kluczem — pomiar binarny, niemożliwy do subiektywnej interpretacji). Poprawność dokumentacji (WPD) oceniana jest przez porównanie z Kartą przebiegu sesji prowadzoną w trakcie sesji, element po elemencie (pomiar binarny: zgodne / niezgodne), a kompletność — standaryzowaną listą kontrolną opartą na zał. nr 14 Procedury MZ v2.3 (element obecny / brak). Dokumentację ocenia dwóch niezależnych oceniających, a zgodność między nimi raportowana jest współczynnikami kappa i ICC (podrozdział 3.4.6). Czas mierzony stoperem przez obserwatora i niezależnie (w sesji z aplikacją) przez logger. Wynik SUS obliczany jest algorytmicznie ze standaryzowanego kwestionariusza.
 
 **3. Stronniczość w prezentacji wyników (*reporting bias*)**
 - *Zagrożenie:* Autor mógłby selektywnie przedstawiać wyniki korzystne dla aplikacji.
@@ -583,7 +634,7 @@ Zaprojektowane badanie obarczone jest następującymi ograniczeniami, które nal
 
 1. **Warunki symulacyjne vs. realne zdarzenie.** Symulacja z kartami pacjentów nie odwzorowuje w pełni warunków realnego zdarzenia masowego (stres, hałas, wielozadaniowość, warunki atmosferyczne, kontakt z poszkodowanymi). Wyniki mogą nie być w pełni transferowalne do sytuacji realnej.
 
-2. **Efekt uczenia się w crossover.** Mimo randomizacji kolejności i zastosowania dwóch różnych scenariuszy, nie można całkowicie wykluczyć wpływu doświadczenia z pierwszej sesji na wyniki drugiej.
+2. **Efekt uczenia się w crossover.** Mimo randomizacji kolejności metod i scenariuszy do czterech sekwencji, nie można całkowicie wykluczyć wpływu doświadczenia z pierwszej sesji na wyniki drugiej, w szczególności asymetrycznego (np. struktura aplikacji może porządkować późniejszą pracę na papierze). Efekt ten jest szacowany w analizie (podrozdział 3.7.7), ale nie jest eliminowany.
 
 3. **Dobór próby w ankiecie.** Metoda kuli śnieżnej i dystrybucja przez media społecznościowe mogą prowadzić do nadreprezentacji osób aktywnych w mediach społecznościowych i potencjalnie bardziej otwartych na nowe technologie, co może zawyżać pozytywne oceny narzędzi cyfrowych.
 
@@ -593,6 +644,8 @@ Zaprojektowane badanie obarczone jest następującymi ograniczeniami, które nal
 
 6. **Specyficzność narzędzia.** Wyniki dotyczą konkretnej aplikacji (TRIAGE MCI) i nie mogą być automatycznie uogólniane na inne rozwiązania cyfrowe do segregacji medycznej.
 
-7. **Konflikt interesów.** Autor jest twórcą badanego narzędzia, co stanowi potencjalne źródło stronniczości. Zastosowane mechanizmy mitygacji (klucz referencyjny, standaryzowane narzędzia pomiarowe, schemat crossover, transparentne raportowanie) ograniczają, ale nie eliminują tego ryzyka (patrz 3.8.4).
+7. **Automatyzacja części mierzonych elementów.** Część elementów dokumentacji (zwłaszcza spójność liczebności między dokumentami i kompletność pól) jest w aplikacji zapewniona automatycznie. Dlatego miarą główną H3 jest poprawność danych, a dodatkowo raportowany jest WPD-ręczny, obejmujący wyłącznie elementy zależne od uczestnika (podrozdział 3.4.6). Przewagi aplikacji w kompletności nie należy interpretować jako lepszej pracy uczestnika, lecz jako cechę narzędzia.
+
+8. **Konflikt interesów.** Autor jest twórcą badanego narzędzia, co stanowi potencjalne źródło stronniczości. Zastosowane mechanizmy mitygacji (klucz referencyjny, standaryzowane narzędzia pomiarowe, schemat crossover, transparentne raportowanie) ograniczają, ale nie eliminują tego ryzyka (patrz 3.8.4).
 
 Powyższe ograniczenia zostały szczegółowo omówione w rozdziale 6 (Dyskusja).
