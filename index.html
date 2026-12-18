@@ -604,6 +604,18 @@ body {
 
 .btn-start:active { transform: scale(0.97); }
 
+/* SAVED SESSIONS LIST */
+.saved-sessions { margin-top: 20px; width: 340px; max-width: 90vw; text-align: left; }
+.sessions-title { color: var(--yellow-light); font-weight: 700; font-size: 13px; margin-bottom: 8px; }
+.session-item { display: flex; gap: 6px; margin-bottom: 6px; }
+.session-open { flex: 1; min-width: 0; text-align: left; padding: 10px 12px; background: var(--surface); border: 1px solid var(--border2); border-radius: 8px; color: var(--text); font-family: var(--font); cursor: pointer; }
+.session-open:active { transform: scale(0.98); }
+.session-name { font-weight: 700; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.session-meta { color: var(--text2); font-size: 11px; margin-top: 3px; }
+.session-ended { color: var(--text3); font-weight: 600; font-size: 10px; text-transform: uppercase; border: 1px solid var(--border2); border-radius: 4px; padding: 0 4px; }
+.session-delete { flex: none; width: 44px; background: var(--surface); border: 1px solid var(--border2); border-radius: 8px; color: var(--text2); font-size: 16px; cursor: pointer; }
+.session-delete:hover { border-color: var(--red); }
+
 /* HELP BUBBLES */
 .help-bubble {
   display: none;
@@ -1692,6 +1704,7 @@ body.help-on .help-bubble:not(.dismissed) {
       <span data-i18n="help_toggle_info">Włącza lub wyłącza dymki z podpowiedziami.</span>
     </div>
   </div>
+  <div id="savedSessions" class="saved-sessions hidden"></div>
   <div class="setup-footer"><a href="./dyspozytor/" style="color:var(--blue);text-decoration:none;font-size:13px" data-i18n="setup_dispatcher_link">Tryb dyspozytora →</a></div>
 </div>
 
@@ -1708,7 +1721,7 @@ body.help-on .help-bubble:not(.dismissed) {
       <h2 style="margin:0">TRIAGE MCI</h2>
       <button class="btn-changelog" onclick="openChangelog()" data-i18n="btn_changelog">Changelog</button>
     </div>
-    <div class="info-version">v2.5.0</div>
+    <div class="info-version">v2.6.0</div>
 
     <a href="./instrukcja/" style="display:inline-block;margin:10px 0;padding:8px 18px;background:rgba(96,165,250,0.12);border:2px solid var(--blue);color:var(--white);border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;font-family:var(--font)" data-i18n="btn_instructions">📖 Instrukcje</a>
     <br>
@@ -1757,6 +1770,14 @@ body.help-on .help-bubble:not(.dismissed) {
 <div id="changelogModal" class="info-overlay hidden" onclick="if(event.target===this)closeChangelog()">
   <div class="info-box">
     <h2 data-i18n="changelog_title">Changelog</h2>
+    <div class="info-section">
+      <h3>v2.6.0</h3>
+      <ul class="changelog-list">
+        <li data-i18n="cl_260_1">Automatyczny zapis wszystkich zdarzeń — dane nie giną po zamknięciu aplikacji ani rozpoczęciu nowego zdarzenia</li>
+        <li data-i18n="cl_260_2">Lista zapisanych zdarzeń na ekranie startowym (nazwa, data i godzina ostatniej zmiany)</li>
+        <li data-i18n="cl_260_3">Usuwanie zdarzenia z listy wymaga potwierdzenia</li>
+      </ul>
+    </div>
     <div class="info-section">
       <h3>v2.5.0</h3>
       <ul class="changelog-list">
@@ -2390,6 +2411,12 @@ const TRANSLATIONS = {
     resume_started: 'rozpoczęte',
     resume_continue: 'KONTYNUUJ',
     resume_new: 'NOWE ZDARZENIE',
+    sessions_title: 'Zapisane zdarzenia',
+    sessions_last_change: 'ostatnia zmiana',
+    sessions_patients: 'poszkodowanych',
+    sessions_ended: 'zakończone',
+    sessions_delete: 'Usuń',
+    confirm_delete_session: 'Usunąć zapisane zdarzenie „{name}”? Wszystkie jego dane zostaną trwale usunięte z tego urządzenia.',
     default_teams: ['S-01 (specjalistyczny)','S-02 (specjalistyczny)','P-01 (podstawowy)','P-02 (podstawowy)','P-03 (podstawowy)','LPR (śmigłowiec)'],
     default_hospitals: ['SOR Szpital Wojewódzki','SOR Szpital Miejski','SOR Szpital Kliniczny','CU Szpital Powiatowy'],
     help_toggle_label: 'Pokaż podpowiedzi',
@@ -2516,6 +2543,9 @@ const TRANSLATIONS = {
     cl_250_1: 'Generowanie dokumentów MZ po zdarzeniu (Zał. 12 Tabela Dyslokacji, Zał. 13 Tabela Szpitali, Zał. 14 Raport GDM)',
     cl_250_2: 'Modal uzupełnienia brakujących danych z opcją pominięcia do ręcznego uzupełnienia',
     cl_250_3: 'Pobieranie gotowego pliku HTML z 3 dokumentami MZ gotowymi do wydruku jako PDF',
+    cl_260_1: 'Automatyczny zapis wszystkich zdarzeń — dane nie giną po zamknięciu aplikacji ani rozpoczęciu nowego zdarzenia',
+    cl_260_2: 'Lista zapisanych zdarzeń na ekranie startowym (nazwa, data i godzina ostatniej zmiany)',
+    cl_260_3: 'Usuwanie zdarzenia z listy wymaga potwierdzenia',
     cl_240_1: 'Strona instrukcji dostępna z panelu informacyjnego',
     cl_240_2: 'Instrukcje w 7 językach (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Język instrukcji ustawiany automatycznie z ekranu startowego',
@@ -2670,6 +2700,12 @@ const TRANSLATIONS = {
     resume_started: 'started',
     resume_continue: 'CONTINUE',
     resume_new: 'NEW EVENT',
+    sessions_title: 'Saved events',
+    sessions_last_change: 'last change',
+    sessions_patients: 'casualties',
+    sessions_ended: 'ended',
+    sessions_delete: 'Delete',
+    confirm_delete_session: 'Delete saved event "{name}"? All its data will be permanently removed from this device.',
     default_teams: ['ALS-01 (Advanced)','ALS-02 (Advanced)','BLS-01 (Basic)','BLS-02 (Basic)','BLS-03 (Basic)','HEMS (Helicopter)'],
     default_hospitals: ['ER Regional Hospital','ER City Hospital','ER University Hospital','UC County Hospital'],
     help_toggle_label: 'Show hints',
@@ -2796,6 +2832,9 @@ const TRANSLATIONS = {
     cl_250_1: 'MZ document generation after incident (Annex 12 Deployment Table, Annex 13 Hospitals Table, Annex 14 GDM Report)',
     cl_250_2: 'Supplement modal for missing data with skip option for manual completion',
     cl_250_3: 'Download ready-made HTML file with 3 MZ documents ready to print as PDF',
+    cl_260_1: 'Automatic saving of all events — data is kept after closing the app or starting a new event',
+    cl_260_2: 'List of saved events on the start screen (name, date and time of last change)',
+    cl_260_3: 'Deleting an event from the list requires confirmation',
     cl_240_1: 'Instruction page accessible from the info panel',
     cl_240_2: 'Instructions in 7 languages (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Instruction language set automatically from the start screen',
@@ -2950,6 +2989,12 @@ const TRANSLATIONS = {
     resume_started: 'iniziato',
     resume_continue: 'CONTINUA',
     resume_new: 'NUOVO EVENTO',
+    sessions_title: 'Eventi salvati',
+    sessions_last_change: 'ultima modifica',
+    sessions_patients: 'feriti',
+    sessions_ended: 'concluso',
+    sessions_delete: 'Elimina',
+    confirm_delete_session: 'Eliminare l\'evento salvato "{name}"? Tutti i suoi dati verranno rimossi definitivamente da questo dispositivo.',
     default_teams: ['MSA-01 (avanzato)','MSA-02 (avanzato)','MSB-01 (base)','MSB-02 (base)','MSB-03 (base)','HEMS (elicottero)'],
     default_hospitals: ['PS Ospedale Regionale','PS Ospedale Civile','PS Ospedale Universitario','PS Ospedale di Zona'],
     help_toggle_label: 'Mostra suggerimenti',
@@ -3076,6 +3121,9 @@ const TRANSLATIONS = {
     cl_250_1: 'Generazione documenti MZ dopo l\'incidente (All. 12 Tabella Dislocatione, All. 13 Tabella Ospedali, All. 14 Rapporto GDM)',
     cl_250_2: 'Finestra supplemento per i dati mancanti con opzione di salto per completamento manuale',
     cl_250_3: 'Scarica il file HTML con 3 documenti MZ pronti per la stampa come PDF',
+    cl_260_1: 'Salvataggio automatico di tutti gli eventi — i dati restano dopo la chiusura dell\'app o l\'avvio di un nuovo evento',
+    cl_260_2: 'Elenco degli eventi salvati nella schermata iniziale (nome, data e ora dell\'ultima modifica)',
+    cl_260_3: 'L\'eliminazione di un evento dall\'elenco richiede conferma',
     cl_240_1: 'Pagina istruzioni accessibile dal pannello informativo',
     cl_240_2: 'Istruzioni in 7 lingue (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Lingua delle istruzioni impostata automaticamente dalla schermata iniziale',
@@ -3230,6 +3278,12 @@ const TRANSLATIONS = {
     resume_started: 'commencé',
     resume_continue: 'CONTINUER',
     resume_new: 'NOUVEL ÉVÉNEMENT',
+    sessions_title: 'Événements sauvegardés',
+    sessions_last_change: 'dernière modification',
+    sessions_patients: 'victimes',
+    sessions_ended: 'terminé',
+    sessions_delete: 'Supprimer',
+    confirm_delete_session: 'Supprimer l\'événement sauvegardé « {name} » ? Toutes ses données seront définitivement supprimées de cet appareil.',
     default_teams: ['SMUR-01 (médicalisé)','SMUR-02 (médicalisé)','VSAV-01 (secours)','VSAV-02 (secours)','VSAV-03 (secours)','HéliSMUR (hélicoptère)'],
     default_hospitals: ['SAU Hôpital Régional','SAU Hôpital Municipal','SAU CHU','SAU Hôpital de Zone'],
     help_toggle_label: 'Afficher les indices',
@@ -3356,6 +3410,9 @@ const TRANSLATIONS = {
     cl_250_1: 'Génération de documents MZ après l\'incident (Ann. 12 Tableau de déploiement, Ann. 13 Tableau des hôpitaux, Ann. 14 Rapport GDM)',
     cl_250_2: 'Fenêtre de supplément pour les données manquantes avec option de saut pour remplissage manuel',
     cl_250_3: 'Télécharger le fichier HTML avec 3 documents MZ prêts à imprimer en PDF',
+    cl_260_1: 'Sauvegarde automatique de tous les événements — les données sont conservées après la fermeture de l\'application ou le début d\'un nouvel événement',
+    cl_260_2: 'Liste des événements sauvegardés sur l\'écran d\'accueil (nom, date et heure de la dernière modification)',
+    cl_260_3: 'La suppression d\'un événement de la liste nécessite une confirmation',
     cl_240_1: 'Page d\'instructions accessible depuis le panneau d\'information',
     cl_240_2: 'Instructions en 7 langues (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Langue des instructions définie automatiquement depuis l\'écran d\'accueil',
@@ -3510,6 +3567,12 @@ const TRANSLATIONS = {
     resume_started: 'begonnen',
     resume_continue: 'FORTSETZEN',
     resume_new: 'NEUES EREIGNIS',
+    sessions_title: 'Gespeicherte Ereignisse',
+    sessions_last_change: 'letzte Änderung',
+    sessions_patients: 'Verletzte',
+    sessions_ended: 'beendet',
+    sessions_delete: 'Löschen',
+    confirm_delete_session: 'Gespeichertes Ereignis „{name}“ löschen? Alle Daten werden dauerhaft von diesem Gerät entfernt.',
     default_teams: ['RTW-01 (Rettungswagen)','RTW-02 (Rettungswagen)','NEF-01 (Notarzt)','NEF-02 (Notarzt)','KTW-01 (Krankentransport)','RTH (Hubschrauber)'],
     default_hospitals: ['ZNA Kreiskrankenhaus','ZNA Städtisches Klinikum','ZNA Universitätsklinikum','ZNA Bezirkskrankenhaus'],
     help_toggle_label: 'Hinweise anzeigen',
@@ -3636,6 +3699,9 @@ const TRANSLATIONS = {
     cl_250_1: 'Generierung von MZ-Dokumenten nach dem Ereignis (Anl. 12 Einsatztabelle, Anl. 13 Krankenhaustabelle, Anl. 14 GDM-Bericht)',
     cl_250_2: 'Ergänzungsformular für fehlende Daten mit Überspringen-Option zur manuellen Vervollständigung',
     cl_250_3: 'HTML-Datei mit 3 MZ-Dokumenten zum PDF-Druck herunterladen',
+    cl_260_1: 'Automatisches Speichern aller Ereignisse — Daten bleiben nach dem Schließen der App oder dem Start eines neuen Ereignisses erhalten',
+    cl_260_2: 'Liste gespeicherter Ereignisse auf dem Startbildschirm (Name, Datum und Uhrzeit der letzten Änderung)',
+    cl_260_3: 'Das Löschen eines Ereignisses aus der Liste erfordert eine Bestätigung',
     cl_240_1: 'Anleitungsseite über das Info-Panel erreichbar',
     cl_240_2: 'Anleitung in 7 Sprachen (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Anleitungssprache wird automatisch vom Startbildschirm übernommen',
@@ -3790,6 +3856,12 @@ const TRANSLATIONS = {
     resume_started: 'zahájena',
     resume_continue: 'POKRAČOVAT',
     resume_new: 'NOVÁ UDÁLOST',
+    sessions_title: 'Uložené události',
+    sessions_last_change: 'poslední změna',
+    sessions_patients: 'zraněných',
+    sessions_ended: 'ukončena',
+    sessions_delete: 'Smazat',
+    confirm_delete_session: 'Smazat uloženou událost „{name}“? Všechna její data budou z tohoto zařízení trvale odstraněna.',
     default_teams: ['RZP-01 (rychlá)','RZP-02 (rychlá)','RLP-01 (lékařská)','RLP-02 (lékařská)','RZP-03 (rychlá)','LZS (vrtulník)'],
     default_hospitals: ['ÚPS Krajská nemocnice','ÚPS Městská nemocnice','ÚPS Fakultní nemocnice','ÚPS Okresní nemocnice'],
     help_toggle_label: 'Zobrazit nápovědu',
@@ -3916,6 +3988,9 @@ const TRANSLATIONS = {
     cl_250_1: 'Generování dokumentů MZ po události (Příl. 12 Tabulka přemístění, Příl. 13 Tabulka nemocnic, Příl. 14 Zpráva GDM)',
     cl_250_2: 'Doplňkový formulář pro chybějící data s možností přeskočení pro ruční vyplnění',
     cl_250_3: 'Stáhnout HTML soubor s 3 dokumenty MZ připravenými k tisku jako PDF',
+    cl_260_1: 'Automatické ukládání všech událostí — data zůstanou zachována i po zavření aplikace nebo zahájení nové události',
+    cl_260_2: 'Seznam uložených událostí na úvodní obrazovce (název, datum a čas poslední změny)',
+    cl_260_3: 'Smazání události ze seznamu vyžaduje potvrzení',
     cl_240_1: 'Stránka s návodem přístupná z informačního panelu',
     cl_240_2: 'Návod v 7 jazycích (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Jazyk návodu nastaven automaticky z úvodní obrazovky',
@@ -4070,6 +4145,12 @@ const TRANSLATIONS = {
     resume_started: 'iniciado',
     resume_continue: 'CONTINUAR',
     resume_new: 'NOVO EVENTO',
+    sessions_title: 'Eventos guardados',
+    sessions_last_change: 'última alteração',
+    sessions_patients: 'vítimas',
+    sessions_ended: 'terminado',
+    sessions_delete: 'Eliminar',
+    confirm_delete_session: 'Eliminar o evento guardado "{name}"? Todos os seus dados serão removidos permanentemente deste dispositivo.',
     default_teams: ['VMER-01 (médica)','VMER-02 (médica)','SIV-01 (imediata)','SIV-02 (imediata)','SIV-03 (imediata)','Heli-INEM (helicóptero)'],
     default_hospitals: ['SU Hospital Regional','SU Hospital Municipal','SU Hospital Universitário','SU Hospital Distrital'],
     help_toggle_label: 'Mostrar dicas',
@@ -4196,6 +4277,9 @@ const TRANSLATIONS = {
     cl_250_1: 'Geração de documentos MZ após o incidente (Anx. 12 Tabela de implantação, Anx. 13 Tabela de hospitais, Anx. 14 Relatório GDM)',
     cl_250_2: 'Janela suplementar para dados em falta com opção de saltar para preenchimento manual',
     cl_250_3: 'Descarregar ficheiro HTML com 3 documentos MZ prontos para imprimir como PDF',
+    cl_260_1: 'Gravação automática de todos os eventos — os dados mantêm-se após fechar a aplicação ou iniciar um novo evento',
+    cl_260_2: 'Lista de eventos guardados no ecrã inicial (nome, data e hora da última alteração)',
+    cl_260_3: 'Eliminar um evento da lista requer confirmação',
     cl_240_1: 'Página de instruções acessível a partir do painel de informação',
     cl_240_2: 'Instruções em 7 idiomas (PL, EN, IT, FR, DE, CS, PT)',
     cl_240_3: 'Idioma das instruções definido automaticamente a partir do ecrã inicial',
@@ -4238,6 +4322,7 @@ function setLanguage(lang) {
   document.documentElement.lang = lang;
   applyStaticTranslations();
   if (typeof renderAll === 'function') renderAll();
+  if (typeof renderSessionsList === 'function') renderSessionsList();
 }
 
 function applyStaticTranslations() {
@@ -4296,40 +4381,92 @@ let hospitalSetupShown = false;
 let eventEndTime = '';
 
 // ===== PERSISTENCE =====
+// Every event is stored as its own session: triageSession_<id> holds the full state,
+// triageSessionsIndex holds the list shown on the start screen.
+const SESSIONS_INDEX_KEY = 'triageSessionsIndex';
+const SESSION_KEY_PREFIX = 'triageSession_';
+let currentSessionId = null;
+
+function getSessionsIndex() {
+  try { return JSON.parse(localStorage.getItem(SESSIONS_INDEX_KEY)) || []; } catch(e) { return []; }
+}
+
+function setSessionsIndex(list) {
+  localStorage.setItem(SESSIONS_INDEX_KEY, JSON.stringify(list));
+}
+
+function newSessionId() {
+  return Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+}
+
+function writeSession(id, state, updatedAt) {
+  localStorage.setItem(SESSION_KEY_PREFIX + id, JSON.stringify(state));
+  const list = getSessionsIndex().filter(x => x.id !== id);
+  list.push({
+    id, updatedAt,
+    eventName: state.eventName || '',
+    eventTime: state.eventTime || '',
+    eventEndTime: state.eventEndTime || '',
+    patientCount: (state.patients || []).length
+  });
+  setSessionsIndex(list);
+}
+
 function saveState() {
+  if (!eventName) return;
   try {
-    localStorage.setItem('triageAppState', JSON.stringify({
+    if (!currentSessionId) currentSessionId = newSessionId();
+    writeSession(currentSessionId, {
       eventName, eventTime, nextId, patients, transports, teams, hospitals, currentView,
       kamName, gdmName, gdmModalShown, teamSetupShown, hospitalSetupShown, eventEndTime
-    }));
+    }, new Date().toISOString());
   } catch(e) {}
 }
 
-function loadState() {
+function applyState(s) {
+  eventName = s.eventName || '';
+  eventTime = s.eventTime || '';
+  nextId = s.nextId || 1;
+  patients = (s.patients || []).map(p => ({ triageHistory: [], hospitalChangeHistory: [], sex: '', age: '', injuries: {}, ...p }));
+  transports = s.transports || [];
+  teams = s.teams || [];
+  hospitals = (s.hospitals || []).map(h => ({ redCapacity: 0, yellowCapacity: 0, ...h }));
+  currentView = s.currentView || 'triage';
+  kamName = s.kamName || '';
+  gdmName = s.gdmName || '';
+  gdmModalShown = s.gdmModalShown || false;
+  teamSetupShown = s.teamSetupShown || false;
+  hospitalSetupShown = s.hospitalSetupShown || false;
+  eventEndTime = s.eventEndTime || '';
+}
+
+function loadSession(id) {
   try {
-    const raw = localStorage.getItem('triageAppState');
+    const raw = localStorage.getItem(SESSION_KEY_PREFIX + id);
     if (!raw) return false;
-    const s = JSON.parse(raw);
-    eventName = s.eventName || '';
-    eventTime = s.eventTime || '';
-    nextId = s.nextId || 1;
-    patients = (s.patients || []).map(p => ({ triageHistory: [], hospitalChangeHistory: [], sex: '', age: '', injuries: {}, ...p }));
-    transports = s.transports || [];
-    teams = s.teams || [];
-    hospitals = (s.hospitals || []).map(h => ({ redCapacity: 0, yellowCapacity: 0, ...h }));
-    currentView = s.currentView || 'triage';
-    kamName = s.kamName || '';
-    gdmName = s.gdmName || '';
-    gdmModalShown = s.gdmModalShown || false;
-    teamSetupShown = s.teamSetupShown || false;
-    hospitalSetupShown = s.hospitalSetupShown || false;
-    eventEndTime = s.eventEndTime || '';
+    applyState(JSON.parse(raw));
+    currentSessionId = id;
     return true;
   } catch(e) { return false; }
 }
 
-function clearState() {
-  localStorage.removeItem('triageAppState');
+function deleteSession(id) {
+  localStorage.removeItem(SESSION_KEY_PREFIX + id);
+  setSessionsIndex(getSessionsIndex().filter(x => x.id !== id));
+}
+
+// One-time import of the single saved event from versions before 2.6.0.
+// The legacy key is left in place because experiment.html still uses it.
+function migrateLegacyState() {
+  if (localStorage.getItem('triageSessionsMigrated') === '1') return;
+  try {
+    const raw = localStorage.getItem('triageAppState');
+    if (raw) {
+      const s = JSON.parse(raw);
+      if (s && s.eventName) writeSession(newSessionId(), s, new Date().toISOString());
+    }
+    localStorage.setItem('triageSessionsMigrated', '1');
+  } catch(e) {}
 }
 
 function now() {
@@ -5790,8 +5927,9 @@ document.getElementById('selPatient').addEventListener('change', function() { re
 document.getElementById('selTeam').addEventListener('change', checkDispatchReady);
 document.getElementById('selHospital').addEventListener('change', checkDispatchReady);
 
-// ===== RESUME / NEW EVENT =====
-function resumeEvent() {
+// ===== RESUME / SAVED SESSIONS =====
+function resumeEvent(id) {
+  if (!loadSession(id)) { renderSessionsList(); return; }
   document.getElementById('setup').classList.add('hidden');
   document.getElementById('btnDownload').classList.add('hidden');
   document.getElementById('btnInfo').classList.add('hidden');
@@ -5801,34 +5939,47 @@ function resumeEvent() {
   switchView(currentView);
 }
 
-function freshEvent() {
-  if (!confirm(t('confirm_new_event'))) return;
-  clearState();
-  location.reload();
+function confirmDeleteSession(id) {
+  const entry = getSessionsIndex().find(x => x.id === id);
+  if (!entry) return;
+  if (!confirm(t('confirm_delete_session').replace('{name}', entry.eventName))) return;
+  deleteSession(id);
+  renderSessionsList();
+}
+
+function formatSessionDate(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return '—';
+  const loc = LOCALE_MAP[currentLang] || 'pl-PL';
+  return d.toLocaleDateString(loc, { day: '2-digit', month: '2-digit', year: 'numeric' }) + ' ' +
+    d.toLocaleTimeString(loc, { hour: '2-digit', minute: '2-digit' });
+}
+
+function renderSessionsList() {
+  const box = document.getElementById('savedSessions');
+  if (!box) return;
+  const list = getSessionsIndex().sort((x, y) => (y.updatedAt || '').localeCompare(x.updatedAt || ''));
+  if (!list.length) { box.innerHTML = ''; box.classList.add('hidden'); return; }
+  box.classList.remove('hidden');
+  box.innerHTML = `<div class="sessions-title">${t('sessions_title')} (${list.length})</div>` + list.map(e => `
+    <div class="session-item">
+      <button class="session-open" onclick="resumeEvent('${e.id}')">
+        <div class="session-name">${escHtml(e.eventName)}${e.eventEndTime ? ` <span class="session-ended">${t('sessions_ended')}</span>` : ''}</div>
+        <div class="session-meta">${t('sessions_last_change')}: ${formatSessionDate(e.updatedAt)} · ${e.patientCount || 0} ${t('sessions_patients')}</div>
+      </button>
+      <button class="session-delete" onclick="confirmDeleteSession('${e.id}')" title="${t('sessions_delete')}" aria-label="${t('sessions_delete')}">🗑</button>
+    </div>`).join('');
 }
 
 // ===== INIT =====
 (function init() {
-  if (loadState() && eventName) {
-    const setup = document.getElementById('setup');
-    const resumeDiv = document.createElement('div');
-    resumeDiv.innerHTML = `
-      <div style="margin-top:16px;padding:16px;background:var(--surface);border:1px solid var(--border2);border-radius:10px;">
-        <div style="color:var(--yellow-light);font-weight:700;margin-bottom:8px;">${t('resume_detected')}</div>
-        <div style="color:var(--text2);font-size:12px;margin-bottom:12px;">${escHtml(eventName)} — ${t('resume_started')} ${escHtml(eventTime)}</div>
-        <div style="display:flex;gap:8px;">
-          <button class="btn-start" onclick="resumeEvent()" style="flex:1;font-size:12px;padding:10px;">${t('resume_continue')}</button>
-          <button class="btn-start" onclick="freshEvent()" style="flex:1;font-size:12px;padding:10px;background:var(--border);color:var(--text2);">${t('resume_new')}</button>
-        </div>
-      </div>
-    `;
-    setup.appendChild(resumeDiv);
-  }
+  migrateLegacyState();
   // Set initial language
   document.documentElement.lang = currentLang;
   const langSelect = document.getElementById('langSelect');
   if (langSelect) langSelect.value = currentLang;
   applyStaticTranslations();
+  renderSessionsList();
   initHelp();
   // Check for URL import (?i=...)
   if (checkUrlImport()) return; // Wait for user to accept/reject
