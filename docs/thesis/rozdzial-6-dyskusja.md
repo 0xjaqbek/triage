@@ -23,6 +23,8 @@ Warto zauważyć, że [ewentualna] analiza podgrup wykazała [większą / mniejs
 
 ### 6.1.2. Trafność klasyfikacji (H2)
 
+[Jeśli trafność w obu metodach była bliska 100%:] Wysoka trafność w obu metodach wskazuje na efekt sufitu: w symulacji z kartami pacjentów, nawet przy kartach wymagających interpretacji, przeszkoleni uczestnicy rzadko się mylili. Wynik ten nie świadczy o braku wpływu aplikacji na trafność w realnych warunkach, w których ocena parametrów życiowych jest trudniejsza. Szczególnie istotna jest analiza przypadków granicznych (tabela 4.[_]), bo to w nich ujawniają się różnice między metodami.
+
 [Wyższa / porównywalna] trafność klasyfikacji przy zastosowaniu aplikacji ([M_app]% vs. [M_trad]%, p=[wartość]) stanowi [istotne / niejednoznaczne] potwierdzenie potencjału cyfryzacji w zakresie redukcji błędów segregacyjnych.
 
 W literaturze przedmiotu odsetek błędnych klasyfikacji przy stosowaniu algorytmu START wynosił od ok. 29% [Hong i in., 2017] do ok. 55% [Kahn i in., 2009], w zależności od badania, populacji i warunków. Overtriage (nadklasyfikacja) dominuje nad undertriage (niedoklasyfikacją), co jest zjawiskiem częściowo pożądanym — lepiej jest przeszacować priorytet pacjenta niż go niedoszacować. Dla porównania, w segregacji urazowej (poza zdarzeniami masowymi) American College of Surgeons przyjmuje za akceptowalny undertriage poniżej 5% i overtriage na poziomie 25–35% [ACS, 2014].

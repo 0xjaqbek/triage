@@ -43,7 +43,7 @@ Na podstawie przesłanek z przeglądu literatury sformułowano następujące hip
 
 **H1 (główna):** Średni całkowity czas realizacji zadań KAM (t_suma = t_A + t_C1 + t_C2 + t_D) różni się istotnie statystycznie między aplikacją TRIAGE MCI a metodą tradycyjną. Hipoteza ma charakter niekierunkowy (uzasadnienie w podrozdziale 1.3); czasy poszczególnych faz stanowią miary drugorzędowe.
 
-**H2:** Trafność klasyfikacji segregacyjnej (odsetek prawidłowo przypisanych kategorii T1-T4) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
+**H2 (hipoteza dodatkowa):** Trafność klasyfikacji segregacyjnej (odsetek prawidłowo przypisanych kategorii T1-T4) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej.
 
 **H3:** Poprawność danych w dokumentacji zdarzenia (Wskaźnik Poprawności Dokumentacji, WPD — podrozdział 3.4.6) jest istotnie wyższa przy zastosowaniu aplikacji niż przy metodzie tradycyjnej. Kompletność dokumentacji (lista kontrolna zał. 14) stanowi miarę uzupełniającą.
 
@@ -148,6 +148,8 @@ Scenariusze zaprojektowano tak, aby:
 - obejmowały przypadki jednoznaczne i niejednoznaczne (graniczne między kategoriami);
 - były realistyczne i klinicznie wiarygodne;
 - różniły się kontekstem i mechanizmem urazu, aby zminimalizować efekt pamięciowy.
+
+Aby ograniczyć efekt sufitu w ocenie trafności (H2), karty nie podają gotowych wartości progowych dla wszystkich pacjentów. W każdym scenariuszu cztery karty zawierają surowe obserwacje, które uczestnik musi sam zinterpretować: liczbę oddechów policzoną w ciągu 15 lub 30 sekund (w tym jeden przypadek z wartością dokładnie na progu 30/min), opis nawrotu kapilarnego zamiast liczby sekund oraz brak tętna promieniowego przy wyczuwalnym tętnie na tętnicy szyjnej. Część kart opisuje pacjentów, których wygląd sugeruje cięższą kategorię, niż wynika z algorytmu (np. rozległe oparzenia lub porażenie kończyn przy prawidłowych parametrach), oraz pacjentów chodzących mimo niepokojących objawów. Na kartach nie wyróżniono pogrubieniem wartości nieprawidłowych. Pełną listę przypadków granicznych zawiera klucz referencyjny w aneksie.
 
 Prawidłowość kategoryzacji każdego przypadku (klucz referencyjny) została ustalona niezależnie przez dwóch doświadczonych ratowników medycznych. W przypadku rozbieżności przeprowadzono dyskusję i osiągnięto konsensus. Ponieważ każdy scenariusz występuje w badaniu zarówno w pierwszej, jak i w drugiej sesji, oraz z każdą z metod (podrozdział 3.4.2), ewentualna różnica trudności scenariuszy jest szacowana w analizie statystycznej i nie wpływa na porównanie metod.
 

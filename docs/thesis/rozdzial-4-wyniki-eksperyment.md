@@ -93,7 +93,7 @@ W celu pogłębienia analizy porównano różnice czasu między metodami w podzi
 
 [Komentarz do wyników — np. czy korzyść z aplikacji jest większa w jednej z podgrup.]
 
-## 4.3. Weryfikacja hipotezy H2 — trafność klasyfikacji
+## 4.3. Weryfikacja hipotezy dodatkowej H2 — trafność klasyfikacji
 
 ### 4.3.1. Statystyki opisowe
 
@@ -164,6 +164,21 @@ Dodatkowo, na poziomie pojedynczych klasyfikacji (12 przypadków × 2 sesje na u
 | T4 (czarny) | [_] | [_] | [_] |
 
 [Komentarz — np. czy różnice są większe w kategoriach granicznych T1/T2.]
+
+### 4.3.6. Trafność w przypadkach granicznych
+
+**Tabela 4.9a.** Odsetek prawidłowych klasyfikacji w przypadkach granicznych (karty z surowymi obserwacjami lub mylącym obrazem klinicznym, po 4 w każdym scenariuszu)
+
+| Przypadek (pułapka) | Metoda tradycyjna (%) | Aplikacja (%) |
+|---------------------|-----------------------|---------------|
+| Przeliczenie liczby oddechów (S1-07, S1-08, S2-08) | [_] | [_] |
+| Wartość progowa 30/min (S2-07) | [_] | [_] |
+| Brak tętna promieniowego (S1-09, S2-10) | [_] | [_] |
+| Ciężki wygląd przy prawidłowych parametrach (S1-05, S2-05) | [_] | [_] |
+| **Razem przypadki graniczne** | [_] | [_] |
+| **Pozostałe przypadki** | [_] | [_] |
+
+[Komentarz: czy różnica między metodami ujawnia się głównie w przypadkach granicznych.]
 
 ## 4.4. Weryfikacja hipotezy H3 — poprawność dokumentacji zdarzenia
 

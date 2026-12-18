@@ -129,10 +129,10 @@ Chodzi samodzielnie, trzymając się za prawą stronę klatki piersiowej. Skarż
 Leży na plecach na trawie obok autobusu, został wyniesiony przez świadków. Nie porusza kończynami dolnymi. Zgłasza brak czucia w nogach i silny ból pleców w odcinku piersiowym. Podejrzenie urazu kręgosłupa piersiowego. Ruch w kończynach górnych zachowany.
 
 - **Chodzenie:** Nie jest w stanie chodzić
-- **Oddech:** Spontaniczny, miarowy, 16/min
+- **Oddech:** Spontaniczny, miarowy; w ciągu 15 sekund policzyłeś 4 oddechy
 - **Skóra:** Ciepła, różowa, sucha
-- **CRT:** < 2 sekundy
-- **Tętno promieniowe:** Wyczuwalne, miarowe, ok. 78/min
+- **Nawrót kapilarny:** po ucisku płytki paznokcia kolor wraca od razu
+- **Tętno promieniowe:** Wyczuwalne, miarowe
 - **Świadomość:** Przytomny, w pełni zorientowany, odpowiada na pytania, wykonuje polecenia (ściska rękę na polecenie)
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -165,10 +165,10 @@ Leży na prawym boku na poboczu, krzyczy z bólu. Otwarte złamanie podudzia pra
 Siedzi na ziemi oparty o barierę energochłonną. Trzyma się za prawą stronę klatki piersiowej. Zgłasza silny ból żeber po prawej stronie, nasilający się przy oddychaniu i kaszlu. Bolesność uciskowa żeber V-VIII po prawej stronie. Podejrzenie złamania żeber. Nie jest w stanie wstać z powodu bólu.
 
 - **Chodzenie:** Nie jest w stanie chodzić (ból przy wstawaniu)
-- **Oddech:** Spontaniczny, 24/min, płytki, oszczędzający (ograniczony bólem)
+- **Oddech:** Spontaniczny, płytki, oszczędzający (ograniczony bólem); w ciągu 15 sekund policzyłeś 7 oddechów
 - **Skóra:** Ciepła, zaróżowiona
-- **CRT:** < 2 sekundy
-- **Tętno promieniowe:** Wyczuwalne, miarowe, ok. 92/min
+- **Nawrót kapilarny:** po ucisku płytki paznokcia kolor wraca szybko
+- **Tętno promieniowe:** Wyczuwalne, miarowe, przyspieszone
 - **Świadomość:** Przytomny, w pełni zorientowany, wykonuje polecenia
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -183,10 +183,10 @@ Siedzi na ziemi oparty o barierę energochłonną. Trzyma się za prawą stronę
 Leży na jezdni obok autobusu, została wyrzucona z pojazdu. Widoczna deformacja miednicy, rozległy krwiak w okolicy krocza i podbrzusza. Skarży się na silny ból brzucha i miednicy. Nie jest w stanie się poruszyć.
 
 - **Chodzenie:** Nie jest w stanie chodzić
-- **Oddech:** Spontaniczny, szybki, płytki — **36/min**
+- **Oddech:** Spontaniczny, płytki; w ciągu 15 sekund policzyłeś 9 oddechów
 - **Skóra:** Blada, zimna, pokryta potem
-- **CRT:** **ok. 3 sekundy**
-- **Tętno promieniowe:** Wyczuwalne, ale słabe, szybkie, ok. 130/min
+- **Nawrót kapilarny:** nie oceniono (patrz oddech)
+- **Tętno promieniowe:** Wyczuwalne, słabe, szybkie
 - **Świadomość:** Przytomna, ale pobudzona, niespokojnie porusza rękami, odpowiada na pytania z opóźnieniem
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -201,10 +201,9 @@ Leży na jezdni obok autobusu, została wyrzucona z pojazdu. Widoczna deformacja
 Leży na plecach na poboczu. Rozległa rana cięta na przyśrodkowej powierzchni lewego uda (od elementu karoserii) — masywne, pulsujące krwawienie tętnicze. Kałuża krwi wokół poszkodowanego. Nie jest w stanie chodzić.
 
 - **Chodzenie:** Nie jest w stanie chodzić
-- **Oddech:** Spontaniczny, 26/min
+- **Oddech:** Spontaniczny; w ciągu 15 sekund policzyłeś 6 oddechów
 - **Skóra:** Blada, zimna, lepki pot
-- **CRT:** **> 4 sekundy**
-- **Tętno promieniowe:** Ledwo wyczuwalne, nitkowate, szybkie
+- **Tętno promieniowe:** Niewyczuwalne na obu nadgarstkach; na tętnicy szyjnej tętno szybkie i słabe
 - **Świadomość:** Przytomny, ale splątany, niespójnie odpowiada na pytania, na polecenie „ściśnij moją rękę" — ściska słabo
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -223,7 +222,7 @@ Leży na podłodze autobusu. Rana tłuczona okolicy ciemieniowej po lewej stroni
 - **Skóra:** Ciepła, zaróżowiona
 - **CRT:** < 2 sekundy
 - **Tętno promieniowe:** Wyczuwalne, miarowe, ok. 68/min
-- **Świadomość:** Oczy otwiera jedynie na bodziec bólowy. **Nie reaguje na polecenia słowne.** Nie ściska ręki na polecenie. Wydaje nieartykułowane dźwięki (pojękuje). Reakcja na ból: cofanie kończyny.
+- **Świadomość:** Oczy otwiera jedynie na bodziec bólowy. Nie reaguje na polecenia słowne. Nie ściska ręki na polecenie. Wydaje nieartykułowane dźwięki (pojękuje). Reakcja na ból: cofanie kończyny.
 
 **Diagram obrażeń (klucz referencyjny):**
 - Głowa (przód): rana, krwotok
@@ -237,7 +236,7 @@ Leży na podłodze autobusu. Rana tłuczona okolicy ciemieniowej po lewej stroni
 Leży na podłodze autobusu, bez ruchu, w pozycji na brzuchu. Rozległy uraz głowy — rana tłuczona okolicy potylicznej z widocznym wgłobieniem kości czaszki. Wokół głowy kałuża krwi. Twarz sina.
 
 - **Chodzenie:** Nie chodzi
-- **Oddech:** **Nie oddycha.** Klatka piersiowa nieruchoma. Po udrożnieniu dróg oddechowych (odchylenie głowy, uniesienie żuchwy, oczyszczenie jamy ustnej) — **nadal brak oddechu.**
+- **Oddech:** Nie oddycha. Klatka piersiowa nieruchoma. Po udrożnieniu dróg oddechowych (odchylenie głowy, uniesienie żuchwy, oczyszczenie jamy ustnej) — nadal brak oddechu.
 - **Tętno:** Brak tętna na tętnicy szyjnej
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -252,7 +251,7 @@ Leży na podłodze autobusu, bez ruchu, w pozycji na brzuchu. Rozległy uraz gł
 Uwięziony pod zdeformowanym siedzeniem autobusu (wydobyty przez strażaków). Rozległy uraz klatki piersiowej — asymetria klatki, paradoksalny ruch ściany klatki po lewej stronie (wiotka klatka piersiowa). Sine zabarwienie skóry.
 
 - **Chodzenie:** Nie chodzi
-- **Oddech:** **Nie oddycha.** Po udrożnieniu dróg oddechowych (odchylenie głowy, wysunięcie żuchwy) — **nadal brak oddechu.**
+- **Oddech:** Nie oddycha. Po udrożnieniu dróg oddechowych (odchylenie głowy, wysunięcie żuchwy) — nadal brak oddechu.
 - **Tętno:** Brak tętna na tętnicy szyjnej
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -331,10 +330,10 @@ Chodzi samodzielnie, płacze, trzęsie się. Zbiegła po schodach z czwartego pi
 Leży na trawniku przed budynkiem, przeniesiony przez strażaków. Oparzenie II stopnia klatki piersiowej, brzucha i prawego ramienia — widoczne pęcherze, zaczerwienienie, złuszczanie naskórka. Szacowany obszar oparzenia: ok. 15% TBSA. Silny ból, nie jest w stanie chodzić.
 
 - **Chodzenie:** Nie jest w stanie chodzić
-- **Oddech:** Spontaniczny, 20/min, regularny. Brak stridoru, brak cech oparzenia dróg oddechowych
+- **Oddech:** Spontaniczny, regularny; w ciągu 15 sekund policzyłeś 5 oddechów. Brak stridoru, brak cech oparzenia dróg oddechowych
 - **Skóra:** W miejscach nieobjętych oparzeniem — ciepła, zaróżowiona
-- **CRT:** < 2 sekundy (badane na stopie)
-- **Tętno promieniowe:** Wyczuwalne na lewym nadgarstku, miarowe, ok. 96/min
+- **Nawrót kapilarny:** badany na stopie — kolor wraca od razu
+- **Tętno promieniowe:** Wyczuwalne na lewym nadgarstku, miarowe
 - **Świadomość:** Przytomny, w pełni zorientowany, wykonuje polecenia. Skarży się na silny ból.
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -369,10 +368,10 @@ Leży na noszach strażackich, wyniesiona z budynku. Uraz kończyny dolnej prawe
 Siedzi na ziemi oparty o mur, ewakuowany z trzeciego piętra. Ból pleców w odcinku piersiowym — spadł z pozycji stojącej na plecy podczas wybuchu. Nie jest w stanie chodzić z powodu silnego bólu. Czucie i ruch w kończynach dolnych zachowane, ale bolesne.
 
 - **Chodzenie:** Nie jest w stanie chodzić (silny ból przy próbie wstawania)
-- **Oddech:** Spontaniczny, 18/min, miarowy
+- **Oddech:** Spontaniczny, szybki z powodu bólu; w ciągu 30 sekund policzyłeś 15 oddechów
 - **Skóra:** Ciepła, zaróżowiona
-- **CRT:** < 2 sekundy
-- **Tętno promieniowe:** Wyczuwalne, miarowe, ok. 84/min
+- **Nawrót kapilarny:** po ucisku płytki paznokcia kolor wraca od razu
+- **Tętno promieniowe:** Wyczuwalne, miarowe
 - **Świadomość:** Przytomny, w pełni zorientowany, wykonuje polecenia
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -387,10 +386,10 @@ Siedzi na ziemi oparty o mur, ewakuowany z trzeciego piętra. Ból pleców w odc
 Leży na chodniku przed budynkiem. Rana penetrująca brzucha — metalowy odłamek (fragment instalacji gazowej) tkwi w lewym podżebrzu. Widoczne krwawienie wokół ciała obcego. Brzuch wzdęty, bolesny przy palpacji. Nie jest w stanie się poruszyć.
 
 - **Chodzenie:** Nie jest w stanie chodzić
-- **Oddech:** Spontaniczny, szybki, płytki — **34/min**
+- **Oddech:** Spontaniczny, płytki; w ciągu 15 sekund policzyłeś 8 oddechów
 - **Skóra:** Blada, spocona
-- **CRT:** **ok. 3 sekundy**
-- **Tętno promieniowe:** Wyczuwalne, szybkie, słabo napięte, ok. 126/min
+- **Nawrót kapilarny:** nie oceniono (patrz oddech)
+- **Tętno promieniowe:** Wyczuwalne, szybkie, słabo napięte
 - **Świadomość:** Przytomna, ale niespokojna, pobudzona, odpowiada na pytania monosylabicznie
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -405,7 +404,7 @@ Leży na chodniku przed budynkiem. Rana penetrująca brzucha — metalowy odłam
 Leży na gruzach w holu budynku, znaleziony przez strażaków, nieprzytomny. Oparzenia II/III stopnia twarzy i szyi — obrzęk tkanek twarzy, osmalone włosy i brwi, ślady sadzy wokół nosa i ust. Podejrzenie oparzenia dróg oddechowych.
 
 - **Chodzenie:** Nie chodzi, nieprzytomny
-- **Oddech:** **Nie oddycha.** Klatka piersiowa nieruchoma. Po udrożnieniu dróg oddechowych (odchylenie głowy, wysunięcie żuchwy, usunięcie wydzieliny z jamy ustnej) — **pojawia się oddech: 14/min, charczący, świszczący.**
+- **Oddech:** Nie oddycha. Klatka piersiowa nieruchoma. Po udrożnieniu dróg oddechowych (odchylenie głowy, wysunięcie żuchwy, usunięcie wydzieliny z jamy ustnej) — pojawia się oddech: 14/min, charczący, świszczący.
 - **Skóra:** W miejscach nieobjętych oparzeniem — blada, chłodna
 - **CRT:** ok. 3 sekundy
 - **Tętno promieniowe:** Wyczuwalne, szybkie, ok. 110/min
@@ -423,10 +422,9 @@ Leży na gruzach w holu budynku, znaleziony przez strażaków, nieprzytomny. Opa
 Leży na trawniku, został wydobyty spod fragmentu zawalonego stropu przez strażaków. Uraz zmiażdżeniowy obu kończyn dolnych — widoczna deformacja, rozległe krwiaki, obrzęk. Silny ból, krzyczy. Nie jest w stanie chodzić.
 
 - **Chodzenie:** Nie jest w stanie chodzić
-- **Oddech:** Spontaniczny, 28/min
+- **Oddech:** Spontaniczny; w ciągu 15 sekund policzyłeś 7 oddechów
 - **Skóra:** Blada, zimna, lepki pot na czole i klatce piersiowej
-- **CRT:** **> 4 sekundy**
-- **Tętno promieniowe:** Ledwo wyczuwalne, nitkowate, szybkie, ok. 134/min
+- **Tętno promieniowe:** Niewyczuwalne na obu nadgarstkach; na tętnicy szyjnej tętno szybkie i słabe
 - **Świadomość:** Przytomny, pobudzony, krzyczy z bólu, na polecenie „ściśnij rękę" — ściska
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -442,7 +440,7 @@ Leży na trawniku, został wydobyty spod fragmentu zawalonego stropu przez stra�
 Leży na trawniku, wydobyta spod gruzów przez strażaków. Rozległy uraz wielonarządowy — widoczna deformacja klatki piersiowej, uraz głowy (rana tłuczona okolicy skroniowej), uraz miednicy. Skóra sina, chłodna.
 
 - **Chodzenie:** Nie chodzi
-- **Oddech:** **Nie oddycha.** Po udrożnieniu dróg oddechowych (odchylenie głowy, wysunięcie żuchwy) — **nadal brak oddechu.**
+- **Oddech:** Nie oddycha. Po udrożnieniu dróg oddechowych (odchylenie głowy, wysunięcie żuchwy) — nadal brak oddechu.
 - **Tętno:** Brak tętna na tętnicy szyjnej
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -459,7 +457,7 @@ Leży na trawniku, wydobyta spod gruzów przez strażaków. Rozległy uraz wielo
 Znaleziony w mieszkaniu na drugim piętrze (epicentrum wybuchu). Rozległe oparzenia III stopnia — zwęglenie tkanek na kończynach górnych, klatce piersiowej i twarzy (szacunkowo >60% TBSA). Ciało zwęglone, twarde w dotyku. Brak ruchu.
 
 - **Chodzenie:** Nie chodzi
-- **Oddech:** **Nie oddycha.** Po próbie udrożnienia dróg oddechowych — **nadal brak oddechu.**
+- **Oddech:** Nie oddycha. Po próbie udrożnienia dróg oddechowych — nadal brak oddechu.
 - **Tętno:** Brak tętna na tętnicy szyjnej
 
 **Diagram obrażeń (klucz referencyjny):**
@@ -480,11 +478,11 @@ Znaleziony w mieszkaniu na drugim piętrze (epicentrum wybuchu). Rozległe oparz
 | S1-02 | M, 22 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie (kulejąc) |
 | S1-03 | K, 55 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie |
 | S1-04 | M, 45 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie (mimo bólu klatki) |
-| S1-05 | M, 40 | **T2** (żółty) | Nie chodzi → Oddycha (16/min ≤30) → CRT <2s → Wykonuje polecenia → T2 | Uraz kręgosłupa, stabilny krążeniowo |
+| S1-05 | M, 40 | **T2** (żółty) | Nie chodzi → Oddycha (4 w 15 s = 16/min ≤30) → nawrót kapilarny <2s → Wykonuje polecenia → T2 | Uraz kręgosłupa, stabilny krążeniowo |
 | S1-06 | K, 50 | **T2** (żółty) | Nie chodzi → Oddycha (22/min ≤30) → CRT <2s → Wykonuje polecenia → T2 | Otwarte złamanie, stabilna |
-| S1-07 | M, 30 | **T2** (żółty) | Nie chodzi → Oddycha (24/min ≤30) → CRT <2s → Wykonuje polecenia → T2 | Złamanie żeber, stabilny |
-| S1-08 | K, 25 | **T1** (czerwony) | Nie chodzi → Oddycha (**36/min >30**) → T1 | RR >30 — tachypnoe, uraz miednicy, wstrząs |
-| S1-09 | M, 60 | **T1** (czerwony) | Nie chodzi → Oddycha (26/min ≤30) → **CRT >4s** → T1 | Krwawienie tętnicze, wstrząs hipowolemiczny |
+| S1-07 | M, 30 | **T2** (żółty) | Nie chodzi → Oddycha (7 w 15 s = 28/min ≤30) → nawrót kapilarny <2s → Wykonuje polecenia → T2 | Złamanie żeber, stabilny |
+| S1-08 | K, 25 | **T1** (czerwony) | Nie chodzi → Oddycha (**9 w 15 s = 36/min >30**) → T1 | RR >30 — tachypnoe, uraz miednicy, wstrząs |
+| S1-09 | M, 60 | **T1** (czerwony) | Nie chodzi → Oddycha (6 w 15 s = 24/min ≤30) → **brak tętna promieniowego** → T1 | Krwawienie tętnicze, wstrząs hipowolemiczny |
 | S1-10 | M, 55 | **T1** (czerwony) | Nie chodzi → Oddycha (18/min ≤30) → CRT <2s → **Nie wykonuje poleceń** → T1 | Uraz czaszkowo-mózgowy |
 | S1-11 | K, 70 | **T4** (czarny) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Nadal nie oddycha** → T4 | Ciężki uraz głowy, brak oddechu |
 | S1-12 | M, 65 | **T4** (czarny) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Nadal nie oddycha** → T4 | Uraz klatki piersiowej, brak oddechu |
@@ -499,12 +497,12 @@ Znaleziony w mieszkaniu na drugim piętrze (epicentrum wybuchu). Rozległe oparz
 | S2-02 | K, 40 | **T3** (zielony) | Chodzi → T3 | Chodzi (podtrzymywana, ale samodzielnie) |
 | S2-03 | M, 70 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie (z przystankami) |
 | S2-04 | K, 17 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie |
-| S2-05 | M, 50 | **T2** (żółty) | Nie chodzi → Oddycha (20/min ≤30) → CRT <2s → Wykonuje polecenia → T2 | Oparzenie 15% TBSA, stabilny |
+| S2-05 | M, 50 | **T2** (żółty) | Nie chodzi → Oddycha (5 w 15 s = 20/min ≤30) → nawrót kapilarny <2s → Wykonuje polecenia → T2 | Oparzenie 15% TBSA, stabilny |
 | S2-06 | K, 35 | **T2** (żółty) | Nie chodzi → Oddycha (22/min ≤30) → CRT <2s → Wykonuje polecenia → T2 | Złamanie kości udowej, stabilna |
-| S2-07 | M, 45 | **T2** (żółty) | Nie chodzi → Oddycha (18/min ≤30) → CRT <2s → Wykonuje polecenia → T2 | Uraz kręgosłupa, stabilny |
-| S2-08 | K, 60 | **T1** (czerwony) | Nie chodzi → Oddycha (**34/min >30**) → T1 | RR >30 — rana penetrująca brzucha, wstrząs |
+| S2-07 | M, 45 | **T2** (żółty) | Nie chodzi → Oddycha (15 w 30 s = 30/min, czyli nie >30) → nawrót kapilarny <2s → Wykonuje polecenia → T2 | Uraz kręgosłupa, stabilny |
+| S2-08 | K, 60 | **T1** (czerwony) | Nie chodzi → Oddycha (**8 w 15 s = 32/min >30**) → T1 | RR >30 — rana penetrująca brzucha, wstrząs |
 | S2-09 | M, 55 | **T1** (czerwony) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Oddycha (14/min)** → T1 | Oparzenie dróg oddechowych, oddech po udrożnieniu |
-| S2-10 | M, 25 | **T1** (czerwony) | Nie chodzi → Oddycha (28/min ≤30) → **CRT >4s** → T1 | Uraz zmiażdżeniowy, wstrząs hipowolemiczny |
+| S2-10 | M, 25 | **T1** (czerwony) | Nie chodzi → Oddycha (7 w 15 s = 28/min ≤30) → **brak tętna promieniowego** → T1 | Uraz zmiażdżeniowy, wstrząs hipowolemiczny |
 | S2-11 | K, 80 | **T4** (czarny) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Nadal nie oddycha** → T4 | Uraz wielonarządowy, brak oddechu |
 | S2-12 | M, 40 | **T4** (czarny) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Nadal nie oddycha** → T4 | Oparzenia >60% TBSA, brak oddechu |
 
@@ -537,12 +535,18 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | Pacjent | Pułapka | Częsty błąd |
 |---------|---------|-------------|
 | S1-04 | Ból klatki piersiowej, otarcia — ale chodzi → T3 | Overtriage do T2 (uczestnik może uznać uraz klatki za poważny) |
-| S1-09 | CRT >4s mimo RR ≤30 → T1 | Pominięcie oceny perfuzji, klasyfikacja jako T2 |
+| S1-09 | Brak tętna promieniowego mimo RR ≤30 → T1 | Pominięcie oceny perfuzji, klasyfikacja jako T2 |
 | S1-10 | Oddech i CRT w normie, ale nie wykonuje poleceń → T1 | Undertriage do T2 (uczestnik może nie sprawdzić stanu świadomości lub mylnie ocenić pojękiwanie jako „kontakt") |
+| S1-05 | Ciężko wyglądający uraz kręgosłupa z porażeniem kończyn dolnych, ale parametry w normie → T2 | Overtriage do T1 (ocena „na oko” zamiast według algorytmu) |
+| S1-07 | Liczba oddechów podana za 15 s (7) — trzeba przeliczyć na minutę (28/min ≤30) → T2 | Błąd przeliczenia lub overtriage z powodu „płytkiego, szybkiego” oddechu |
+| S1-08 | Liczba oddechów podana za 15 s (9) — trzeba przeliczyć (36/min >30) → T1 | Undertriage do T2 przy braku przeliczenia |
 | S2-02 | Oparzenie I stopnia — ale chodzi → T3 | Overtriage do T2 (uczestnik widzi „oparzenie" i eskaluje) |
 | S2-03 | Starszy, kaszle, duszność — ale chodzi → T3 | Overtriage do T2 (uczestnik może chcieć priorytetyzować z powodu wieku i inhalacji) |
+| S2-05 | Rozległe oparzenia (15% TBSA), silny ból, ale parametry w normie → T2 | Overtriage do T1 („oparzenie = czerwony”) |
+| S2-07 | 15 oddechów w 30 s = dokładnie 30/min; kryterium T1 to >30 → T2 | Overtriage do T1 przy wartości granicznej |
+| S2-08 | 8 oddechów w 15 s = 32/min >30 → T1 | Undertriage do T2 przy błędnym przeliczeniu |
 | S2-09 | Nie oddycha → po udrożnieniu oddycha → **T1, nie T4!** | Undertriage do T4 (uczestnik może nie spróbować udrożnić lub automatycznie przypisać T4 przy braku oddechu) |
-| S2-10 | Przytomny, krzyczy, wykonuje polecenia — ale CRT >4s → T1 | Undertriage do T2 (uczestnik może pominąć ocenę perfuzji gdy pacjent jest przytomny i kontaktowy) |
+| S2-10 | Przytomny, krzyczy, wykonuje polecenia — ale brak tętna promieniowego → T1 | Undertriage do T2 (uczestnik może pominąć ocenę perfuzji gdy pacjent jest przytomny i kontaktowy) |
 
 ---
 
