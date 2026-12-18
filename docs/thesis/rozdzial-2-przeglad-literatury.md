@@ -79,7 +79,7 @@ Podział ten, choć uniwersalny w swoich podstawach, różni się w szczegółac
 
 ### 2.3.1. Geneza algorytmu START
 
-Algorytm START (*Simple Triage and Rapid Treatment*) został opracowany w 1983 roku przez personel Hoag Hospital i Newport Beach Fire Department w Kalifornii (USA). [Benson i in., 1996]. Algorytm powstał w odpowiedzi na potrzebę prostego, powtarzalnego narzędzia segregacyjnego, które mogłoby być stosowane nie tylko przez lekarzy, ale również przez ratowników medycznych, strażaków i inny personel pierwszego reagowania.
+Algorytm START (*Simple Triage and Rapid Treatment*) został opracowany w 1983 roku przez personel Hoag Hospital i Newport Beach Fire Department w Kalifornii (USA) [Benson i in., 1996]. Algorytm powstał w odpowiedzi na potrzebę prostego, powtarzalnego narzędzia segregacyjnego, które mogłoby być stosowane nie tylko przez lekarzy, ale również przez ratowników medycznych, strażaków i inny personel pierwszego reagowania.
 
 Głównym założeniem START było stworzenie systemu, w którym decyzje segregacyjne podejmowane są na podstawie obiektywnych, łatwych do oceny parametrów fizjologicznych, a nie na podstawie rozpoznania czy subiektywnej oceny ciężkości obrażeń. Algorytm miał być na tyle prosty, aby mógł być stosowany w warunkach ekstremalnego stresu i chaosu, typowych dla zdarzeń masowych [Benson i in., 1996].
 
