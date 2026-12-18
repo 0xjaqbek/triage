@@ -268,7 +268,17 @@ W sklepach z aplikacjami mobilnymi (Google Play, Apple App Store) dostępnych je
 - nie jest dostępna w języku polskim;
 - nie jest aktywnie rozwijana (ostatnia aktualizacja sprzed 2-3 lat).
 
-### 2.6.3. Luka w istniejących rozwiązaniach
+### 2.6.3. Badania porównujące narzędzia cyfrowe i papierowe
+
+Bezpośrednich porównań cyfrowych i papierowych narzędzi segregacji oraz dokumentacji w zdarzeniach masowych jest niewiele, a niemal wszystkie przeprowadzono w warunkach symulacji. Przegląd systematyczny Režka i Žvanuta [2024] objął 15 badań nad wykorzystaniem technologii informacyjno-komunikacyjnych w zarządzaniu zdarzeniami masowymi. Żadne z nich nie oceniało tych narzędzi podczas realnego zdarzenia, a autorzy wskazali potrzebę badań empirycznych nad wpływem technologii na pracę kierujących akcją, szczególnie w Europie.
+
+**Dokumentacja.** Chan i współpracownicy [2011] porównali podczas ćwiczeń powiatowych dwie równoległe ścieżki ewakuacji poszkodowanych: z bezprzewodowym systemem elektronicznej dokumentacji WIISARD i z dokumentacją papierową. W grupie z systemem elektronicznym kategorię segregacyjną udokumentowano u 100% poszkodowanych (wobec 89,5% w grupie papierowej), a parametry, na których opiera się START, odnotowano znacznie częściej: częstość oddechów u 92,3% wobec 5,3%, nawrót kapilarny u 89,7% wobec 0%, stan świadomości u 64,1% wobec 2,6%. Czas pracy na miejscu zdarzenia się nie różnił. Badanie to dotyczy kompletności dokumentacji, a nie jej zgodności z rzeczywistym przebiegiem akcji, co jest jedną z przesłanek przyjęcia poprawności danych jako miary głównej w niniejszej pracy (H3).
+
+**Czas i trafność.** Wyniki dotyczące czasu są niejednoznaczne. W badaniu Bolduc i współpracowników [2018] trafność segregacji elektronicznej i ręcznej była podobna, a ratownicy medyczni segregowali szybciej na papierze. Henning i współpracownicy [2020] w ćwiczeniu z 50 poszkodowanymi, przeprowadzonym w schemacie krzyżowym z udziałem 48 osób, porównali papierowy system dokumentacji z systemem tabletowym. Przy metodzie papierowej uczestnicy w wyznaczonym czasie zakończyli segregację większej części poszkodowanych (79,8% wobec 68,0%), natomiast przy systemie cyfrowym rzadziej występował undertriage, a różnica w ogólnej trafności nie była istotna. Follmann i współpracownicy [2019] wykazali w randomizowanej symulacji z udziałem 31 ratowników, że wyświetlanie algorytmu segregacji w inteligentnych okularach zwiększało trafność z 58% do 92%, ale wydłużało czas segregacji jednego poszkodowanego mniej więcej dwukrotnie (37,0 s wobec 16,6 s).
+
+Z tych badań wyłania się powtarzalny wzorzec: narzędzia cyfrowe poprawiają kompletność dokumentacji i ograniczają część błędów, ale często kosztem dłuższego czasu pracy, zwłaszcza przy pierwszym kontakcie z narzędziem. Żadne ze znalezionych badań nie dotyczyło dokumentów wymaganych przez polską Procedurę MZ ani nie porównywało ich wersji papierowej i cyfrowej.
+
+### 2.6.4. Luka w istniejących rozwiązaniach
 
 Analiza dostępnych rozwiązań cyfrowych ujawnia istotną lukę na rynku i w praktyce ratowniczej. Brakuje narzędzia, które jednocześnie:
 
@@ -292,7 +302,7 @@ Przegląd literatury pozwala sformułować następujące wnioski stanowiące uza
 
 3. **Obowiązująca Procedura MZ v2.3 definiuje obowiązkowe narzędzia dokumentacyjne** — Tabelę Dyslokacji Poszkodowanych, Tabelę Szpitali i Raport GDM — które funkcjonują wyłącznie w formie papierowej. Stanowi to potencjalne ograniczenie operacyjne w warunkach zdarzenia masowego, gdzie presja czasu, stres i potrzeba wymiany informacji między wieloma podmiotami (KAM, DM-W, WKRM) wymagają narzędzi szybkich, czytelnych i odpornych na błędy.
 
-4. **Cyfryzacja procesu segregacji i dokumentacji ma potencjał** do poprawy standaryzacji, szybkości dokumentacji i jakości raportowania, ale napotyka bariery technologiczne, ergonomiczne i organizacyjne.
+4. **Cyfryzacja procesu segregacji i dokumentacji ma potencjał** do poprawy standaryzacji, szybkości dokumentacji i jakości raportowania, ale napotyka bariery technologiczne, ergonomiczne i organizacyjne. Badania symulacyjne wskazują, że narzędzia cyfrowe poprawiają kompletność dokumentacji, natomiast ich wpływ na czas pracy jest niejednoznaczny i często niekorzystny przy pierwszym użyciu [Chan i in., 2011; Henning i in., 2020; Follmann i in., 2019].
 
 5. **Istniejące rozwiązania cyfrowe** są albo zbyt złożone i kosztowne do wdrożenia w warunkach polowych (systemy wymagające infrastruktury), albo zbyt uproszczone i niekompletne (proste aplikacje mobilne bez zarządzania pacjentami i raportowania). Żadne ze zidentyfikowanych rozwiązań nie realizuje łącznie funkcjonalności odpowiadającej narzędziom dokumentacyjnym zdefiniowanym w Procedurze MZ v2.3.
 
@@ -301,8 +311,6 @@ Przegląd literatury pozwala sformułować następujące wnioski stanowiące uza
 Powyższe przesłanki uzasadniają postawienie pytania badawczego: *Czy cyfrowa realizacja narzędzi dokumentacyjnych zdefiniowanych w Procedurze postępowania na wypadek zdarzenia z dużą liczbą poszkodowanych (MZ v2.3) — w formie aplikacji TRIAGE MCI — poprawia efektywność segregacji, dyslokacji i raportowania w porównaniu z obowiązującą metodą papierową?*
 
 ---
-
-**Uwaga dla autora:** Bibliografia wymaga uzupełnienia i weryfikacji na podstawie pełnotekstowego dostępu do cytowanych źródeł. Zalecane bazy: PubMed, Google Scholar, Polska Bibliografia Lekarska, BazTech. Poniżej zestawiono sugerowane pozycje bibliograficzne do weryfikacji.
 
 ### Bibliografia
 
