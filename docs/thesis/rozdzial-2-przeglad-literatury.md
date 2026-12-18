@@ -94,7 +94,7 @@ Pierwszym krokiem jest identyfikacja poszkodowanych zdolnych do samodzielnego ch
 U pacjentów niechodzących oceniany jest oddech. Jeśli pacjent nie oddycha, ratownik podejmuje jednorazową próbę udrożnienia dróg oddechowych (odchylenie głowy, uniesienie żuchwy). Jeśli po udrożnieniu pacjent zaczyna oddychać — klasyfikowany jest jako T1 (czerwony). Jeśli mimo udrożnienia nie oddycha — klasyfikowany jest jako T4 (czarny, zgon). Jeśli pacjent oddycha spontanicznie, oceniana jest częstość oddechów. Częstość powyżej 30 oddechów na minutę kwalifikuje pacjenta jako T1 (czerwony).
 
 **Krok 3: Ocena krążenia**
-U pacjentów z prawidłową częstością oddechów (poniżej 30/min) oceniany jest nawrót kapilarny (capillary refill). Test polega na uciśnięciu łożyska paznokciowego na 5 sekund i ocenie czasu powrotu prawidłowego zabarwienia. Czas nawrotu powyżej 2 sekund lub brak wyczuwalnego tętna na tętnicy promieniowej klasyfikuje pacjenta jako T1 (czerwony). W niektórych modyfikacjach algorytmu ocena nawrotu kapilarnego została zastąpiona wyłącznie oceną tętna na tętnicy promieniowej, ze względu na ograniczoną wiarygodność testu kapilarnego w warunkach polowych (niska temperatura, oświetlenie) [Sasser i in., 2014].
+U pacjentów z prawidłową częstością oddechów (poniżej 30/min) oceniany jest nawrót kapilarny (capillary refill). Test polega na uciśnięciu łożyska paznokciowego na 5 sekund i ocenie czasu powrotu prawidłowego zabarwienia. Czas nawrotu powyżej 2 sekund lub brak wyczuwalnego tętna na tętnicy promieniowej klasyfikuje pacjenta jako T1 (czerwony).
 
 **Krok 4: Ocena stanu neurologicznego**
 U pacjentów z prawidłowym oddechem i krążeniem oceniana jest zdolność wykonywania prostych poleceń. Ratownik wydaje polecenia typu: „Pokaż dwa palce", „Zamknij oczy", „Ściśnij moją rękę". Pacjent, który spełnia proste polecenia, klasyfikowany jest jako T2 (żółty). Pacjent, który nie spełnia poleceń — jako T1 (czerwony).
@@ -108,8 +108,6 @@ Kluczowe wyniki badań walidacyjnych:
 **Czułość i swoistość.** Garner i współpracownicy [2001] w retrospektywnej analizie danych z australijskiego rejestru urazów wykazali, że algorytm START osiąga czułość 85% i swoistość 86% w identyfikacji pacjentów wymagających natychmiastowej interwencji. Badanie Bhalla i współpracowników [2015] na danych z ponad 100 tysięcy pacjentów urazowych wykazało czułość 84% przy swoistości 91%.
 
 **Overtriage i undertriage.** Jednym z głównych problemów algorytmu START jest tendencja do overtriage (nadklasyfikacji), czyli przypisywania pacjentom wyższego priorytetu niż wymagałby tego ich rzeczywisty stan. Wskaźnik overtriage szacowany jest na 30-50% [Jenkins i in., 2008]. Choć overtriage jest generalnie bezpieczniejszy niż undertriage (niedoklasyfikacja), prowadzi do nieefektywnego wykorzystania ograniczonych zasobów. Wskaźnik undertriage jest niższy i wynosi 5-15%, ale jego konsekwencje są poważniejsze — pacjent zakwalifikowany zbyt nisko może nie otrzymać pomocy na czas.
-
-**Powtarzalność.** Badania nad zgodnością międzyoceniaczową (inter-rater reliability) wykazały umiarkowaną do dobrej zgodność (kappa Cohena 0,5-0,8), przy czym największe rozbieżności dotyczą granicy między kategoriami T1 i T2 [Lerner i in., 2010].
 
 ### 2.3.4. Algorytm JumpSTART
 
@@ -127,7 +125,7 @@ W Polsce algorytm START stanowi podstawowy system segregacji medycznej w zdarzen
 
 Polskie wytyczne wprowadzają pewne modyfikacje w stosunku do oryginalnego algorytmu amerykańskiego. Najistotniejszą z nich jest rekomendacja oceny tętna na tętnicy promieniowej jako alternatywy dla testu nawrotu kapilarnego, co jest uzasadnione warunkami klimatycznymi (niskie temperatury ograniczają wiarygodność testu kapilarnego) oraz prostotą wykonania w warunkach polowych.
 
-Szkolenia z zakresu segregacji medycznej w zdarzeniach masowych stanowią obligatoryjny element kształcenia ratowników medycznych w Polsce, zarówno na poziomie studiów, jak i w ramach kursów doskonalących. Niemniej jednak, jak wskazują wyniki badań ankietowych przeprowadzonych wśród polskich ratowników medycznych, praktyczne doświadczenie z realnymi zdarzeniami masowymi jest ograniczone — większość ratowników uczestniczyła wyłącznie w ćwiczeniach symulacyjnych [Goniewicz i in., 2012].
+Szkolenia z zakresu segregacji medycznej w zdarzeniach masowych stanowią obligatoryjny element kształcenia ratowników medycznych w Polsce, zarówno na poziomie studiów, jak i w ramach kursów doskonalących. Niemniej jednak praktyczne doświadczenie polskich ratowników medycznych z realnymi zdarzeniami masowymi oraz ich przygotowanie do takich zdarzeń są w literaturze słabo opisane. Jednym z celów ankiety przeprowadzonej w ramach niniejszej pracy (rozdział 5) jest częściowe wypełnienie tej luki.
 
 ### 2.3.6. Procedura postępowania na wypadek zdarzenia z dużą liczbą poszkodowanych (Procedura MZ v2.3)
 
@@ -181,8 +179,6 @@ System SALT został opracowany w 2008 roku przez grupę roboczą Centers for Dis
 - **Etap indywidualnej oceny** — bardziej szczegółowy niż w START, obejmujący wykonanie podstawowych interwencji ratujących życie (tamowanie masywnych krwawień, udrożnienie dróg oddechowych) przed klasyfikacją;
 - **Dodatkowa kategoria „expectant"** — wyodrębniona z kategorii T4, obejmująca pacjentów z bardzo złym rokowaniem, ale u których istnieje minimalna szansa przeżycia przy dostępności wystarczających zasobów.
 
-Badania porównawcze wykazały, że SALT osiąga zbliżoną skuteczność do START, z nieznacznie niższym wskaźnikiem undertriage [Lerner i in., 2010].
-
 ### 2.4.2. Sieve and Sort (Wielka Brytania)
 
 System *Triage Sieve and Sort* jest standardowym algorytmem segregacji stosowanym w Wielkiej Brytanii, opracowanym przez Major Incident Medical Management and Support (MIMMS). System składa się z dwóch etapów [Hodgetts i Mackway-Jones, 2002]:
@@ -198,14 +194,9 @@ System CareFlight (znany również jako Triage by Australian Medical Assistance 
 
 ### 2.4.4. Porównanie systemów segregacji
 
-Przegląd systematyczny przeprowadzony przez Vassallo i współpracowników [2017] porównał skuteczność diagnostyczną głównych systemów segregacji masowej. Główne wnioski:
+Dostępne porównania systemów segregacji masowej nie pozwalają wskazać systemu o jednoznacznej przewadze. Garner i współpracownicy [2001] porównali START i CareFlight na danych rzeczywistych pacjentów urazowych, a przeglądy Jenkinsa i współpracowników [2008] oraz Lernera i współpracowników [2008] podkreślają, że żaden z powszechnie stosowanych systemów nie został zwalidowany w sposób w pełni zadowalający, a dowody na ich skuteczność pochodzą głównie z badań retrospektywnych i symulacyjnych. Na tej podstawie zaproponowano ujednolicony system SALT [SALT Mass Casualty Triage, 2008].
 
-- Żaden z systemów nie wykazał jednoznacznej przewagi nad pozostałymi w zakresie ogólnej trafności;
-- Algorytm START i jego pochodne (SALT, CareFlight) charakteryzują się najlepszym stosunkiem prostoty do skuteczności;
-- Wszystkie systemy mają tendencję do overtriage, co jest uznawane za akceptowalne z klinicznego punktu widzenia;
-- Głównym czynnikiem różnicującym skuteczność segregacji jest nie tyle sam algorytm, ile szkolenie i doświadczenie personelu go stosującego.
-
-Ten ostatni wniosek jest szczególnie istotny w kontekście niniejszej pracy — sugeruje, że narzędzia wspierające prawidłowe stosowanie algorytmu (takie jak aplikacje mobilne) mogą mieć większy wpływ na jakość segregacji niż sam wybór systemu segregacyjnego.
+W kontekście niniejszej pracy oznacza to, że jakość segregacji zależy nie tylko od wyboru algorytmu, ale także od tego, czy personel stosuje go poprawnie i konsekwentnie. Narzędzia wspierające prawidłowe stosowanie algorytmu, takie jak aplikacje mobilne, mogą więc mieć znaczenie niezależnie od wybranego systemu segregacyjnego.
 
 ## 2.5. Cyfryzacja w medycynie ratunkowej
 
@@ -217,9 +208,9 @@ W kontekście medycyny ratunkowej i ratownictwa cyfryzacja przyjmuje specyficzne
 
 ### 2.5.2. Aplikacje mobilne w medycynie ratunkowej
 
-Rozpowszechnienie smartfonów wśród personelu medycznego stworzyło nową kategorię narzędzi klinicznych — aplikacje mobilne (*mHealth applications*). Przegląd systematyczny przeprowadzony przez Aungst [2013] wykazał, że lekarze i ratownicy medyczni coraz chętniej korzystają z aplikacji wspierających podejmowanie decyzji klinicznych, kalkulatorów dawek leków oraz narzędzi referencyjnych.
+Rozpowszechnienie smartfonów wśród personelu medycznego stworzyło nową kategorię narzędzi klinicznych — aplikacje mobilne (*mHealth applications*). Smartfony stały się codziennym narzędziem pracy personelu medycznego, wykorzystywanym m.in. do wspomagania decyzji klinicznych, obliczania dawek leków i szybkiego dostępu do wiedzy referencyjnej [Boulos i in., 2011].
 
-W dziedzinie medycyny ratunkowej zidentyfikowano następujące obszary zastosowań aplikacji mobilnych [Wallis i in., 2017]:
+W dziedzinie medycyny ratunkowej można wyróżnić następujące obszary zastosowań aplikacji mobilnych:
 
 **Wspomaganie decyzji klinicznych (Clinical Decision Support)** — aplikacje prowadzące użytkownika przez algorytmy diagnostyczne i terapeutyczne, redukujące ryzyko pominięcia istotnych kroków procedury.
 
@@ -231,7 +222,7 @@ W dziedzinie medycyny ratunkowej zidentyfikowano następujące obszary zastosowa
 
 ### 2.5.3. Potencjał i bariery cyfryzacji segregacji medycznej
 
-Zastosowanie technologii cyfrowych w procesie segregacji medycznej w zdarzeniach masowych niesie ze sobą szereg potencjalnych korzyści [Kilner i in., 2019]:
+Zastosowanie technologii cyfrowych w procesie segregacji medycznej w zdarzeniach masowych niesie ze sobą szereg potencjalnych korzyści:
 
 **Standaryzacja procesu** — algorytm zaimplementowany w aplikacji jest realizowany zawsze w ten sam sposób, niezależnie od poziomu stresu czy doświadczenia użytkownika. Eliminuje to ryzyko pominięcia kroków lub błędnej interpretacji kryteriów, które są udokumentowanymi źródłami błędów w segregacji tradycyjnej [Risavi i in., 2001].
 
@@ -241,7 +232,7 @@ Zastosowanie technologii cyfrowych w procesie segregacji medycznej w zdarzeniach
 
 **Zarządzanie zasobami** — integracja danych o pacjentach z informacjami o dostępnych zespołach ratowniczych i szpitalach umożliwia bardziej racjonalne dysponowanie transportem.
 
-Jednocześnie cyfryzacja segregacji napotyka istotne bariery [Kilner i in., 2019; Wallis i in., 2017]:
+Jednocześnie cyfryzacja segregacji napotyka istotne bariery:
 
 **Niezawodność technologii** — smartfon może ulec uszkodzeniu, rozładowaniu lub utracie łączności. W zdarzeniu masowym awaria technologii nie może sparaliżować procesu segregacji.
 
@@ -261,7 +252,7 @@ Na rynku i w literaturze naukowej zidentyfikowano szereg rozwiązań cyfrowych w
 
 **WIISARD (Wireless Internet Information System for Medical Response in Disasters)** — system opracowany na University of California, San Diego, łączący elektroniczne karty triage z bezprzewodową siecią komunikacji. System wykorzystuje znaczniki RFID przypisane poszkodowanym i umożliwia śledzenie ich lokalizacji i statusu w czasie rzeczywistym [Lenert i in., 2005]. Jest to rozwiązanie zaawansowane technologicznie, ale wymaga dedykowanej infrastruktury (czytniki RFID, serwer), co ogranicza jego zastosowanie w warunkach polowych.
 
-**e-Triage** — system opracowany przez zespół z Johns Hopkins University Applied Physics Laboratory, wykorzystujący tablety z algorytmem SALT. System umożliwia elektroniczną segregację, gromadzenie danych demograficznych i medycznych oraz transmisję danych do centrum koordynacji [Kirsch i in., 2012]. Badania pilotażowe wykazały skrócenie czasu dokumentacji o 30% w porównaniu z metodą papierową, przy zachowaniu porównywalnej trafności segregacji.
+**Elektroniczny kreator START — badanie Bolduc i współpracowników [2018]** — w badaniu symulacyjnym z udziałem ratowników medycznych, lekarzy i pielęgniarek porównano segregację START wykonywaną za pomocą narzędzia elektronicznego i metodą ręczną. Trafność obu metod była zbliżona (83% vs 80%, różnica nieistotna statystycznie), a ratownicy medyczni segregowali metodą ręczną średnio o 8,4 s szybciej. Autorzy sugerują, że szybkość zależy bardziej od wprawy w posługiwaniu się daną metodą niż od samej metody. Większość uczestników preferowała jednak metodę elektroniczną. Jest to jedno z nielicznych badań bezpośrednio porównujących cyfrową i papierową segregację START i stanowi istotny punkt odniesienia dla niniejszej pracy.
 
 **CESIRA (Centro Situacional de Respuesta a Accidentes)** — hiszpański system zarządzania zdarzeniami masowymi, integrujący moduł segregacji z GPS, komunikacją i koordynacją zasobów [Castro Delgado i in., 2016]. Rozwiązanie o charakterze systemowym, wymagające wdrożenia na poziomie instytucjonalnym.
 
@@ -319,29 +310,23 @@ Powyższe przesłanki uzasadniają postawienie pytania badawczego: *Czy cyfrowa 
 2. Aylwin, C.J. i in. (2006). Reduction in critical mortality in urban mass casualty incidents: analysis of triage, surge, and resource use after the London bombings on July 7, 2005. *The Lancet*, 368(9554), 2219-2225.
 3. Benson, M., Koenig, K.L., Schultz, C.H. (1996). Disaster triage: START, then SAVE — a new method of dynamic triage for victims of a catastrophic earthquake. *Prehospital and Disaster Medicine*, 11(2), 117-124.
 4. Bhalla, M.C. i in. (2015). Prehospital mass casualty triage training: a comparison of two programs. *American Journal of Disaster Medicine*, 10(2), 117-121.
-5. Boulos, M.N.K. i in. (2011). How smartphones are changing the face of mobile and participatory healthcare: an overview, with example from eCAALYX. *BioMedical Engineering OnLine*, 10(1), 24.
-6. Castro Delgado, R. i in. (2016). A new approach to mass casualty triage management. *Prehospital and Disaster Medicine*, 31(S1), S52.
-7. Ciottone, G.R. (Red.). (2016). *Ciottone's Disaster Medicine* (wyd. 2). Elsevier.
-8. CRED (2024). *EM-DAT: The International Disaster Database*. Centre for Research on the Epidemiology of Disasters.
-9. Garner, A. i in. (2001). Comparative analysis of multiple-casualty incident triage algorithms. *Annals of Emergency Medicine*, 38(5), 541-548.
-10. Goniewicz, M. i in. (2012). Preparedness of emergency medical services for mass casualty incidents in Poland. *Prehospital and Disaster Medicine*, 27(S1), S145.
+5. Bolduc, C., Maghraby, N., Fok, P., Luong, T.M., Homier, V. (2018). Comparison of electronic versus manual mass-casualty incident triage. *Prehospital and Disaster Medicine*, 33(3), 273-278. https://doi.org/10.1017/S1049023X1800033X
+6. Boulos, M.N.K. i in. (2011). How smartphones are changing the face of mobile and participatory healthcare: an overview, with example from eCAALYX. *BioMedical Engineering OnLine*, 10(1), 24.
+7. Castro Delgado, R. i in. (2016). A new approach to mass casualty triage management. *Prehospital and Disaster Medicine*, 31(S1), S52.
+8. Ciottone, G.R. (Red.). (2016). *Ciottone's Disaster Medicine* (wyd. 2). Elsevier.
+9. CRED (2024). *EM-DAT: The International Disaster Database*. Centre for Research on the Epidemiology of Disasters.
+10. Garner, A. i in. (2001). Comparative analysis of multiple-casualty incident triage algorithms. *Annals of Emergency Medicine*, 38(5), 541-548.
 11. Hodgetts, T.J., Mackway-Jones, K. (2002). *Major Incident Medical Management and Support*. BMJ Books.
 12. Iserson, K.V., Moskop, J.C. (2007). Triage in medicine, part I: concept, history, and types. *Annals of Emergency Medicine*, 49(3), 275-281.
 13. Jenkins, J.L. i in. (2008). Mass-casualty triage: time for an evidence-based approach. *Prehospital and Disaster Medicine*, 23(1), 3-8.
 14. Kennedy, K. i in. (1996). Triage: techniques and applications in decision making. *Annals of Emergency Medicine*, 28(2), 136-144.
-15. Kilner, T. i in. (2019). Digital innovation in prehospital emergency medicine: a review. *Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine*, 27, 89.
-16. Kirsch, T.D. i in. (2012). Electronic triage systems for mass casualty incidents: preliminary evaluation. *Journal of Emergency Medicine*, 43(5), e341-e346.
-17. Koenig, K.L., Schultz, C.H. (Red.). (2010). *Koenig and Schultz's Disaster Medicine: Comprehensive Principles and Practices*. Cambridge University Press.
-18. Lagadec, P. (2009). A new cosmology of risks and crises: time for a radical shift in paradigm and practice. *Review of Policy Research*, 26(4), 473-486.
-19. Lenert, L.A. i in. (2005). Design and evaluation of a wireless electronic health records system for field care in mass casualty settings. *Journal of the American Medical Informatics Association*, 12(6), 678-685.
-20. Lerner, E.B. i in. (2008). Mass casualty triage: an evaluation of the data and development of a proposed national guideline. *Disaster Medicine and Public Health Preparedness*, 2(S1), S25-S34.
-21. Lerner, E.B. i in. (2010). A comparison of the START and SALT triage systems using a virtual reality mass casualty simulation. *Prehospital Emergency Care*, 14(S1), S83.
-22. Risavi, B.L. i in. (2001). A two-hour intervention using START improves prehospital triage of mass casualty incidents. *Prehospital Emergency Care*, 5(2), 197-199.
-23. Romig, L.E. (2002). Pediatric triage: a system to JumpSTART your triage of young patients at MCIs. *JEMS*, 27(7), 52-63.
-24. Sasser, S.M. i in. (2014). Triage of mass casualty incidents. *Annals of Surgery*, 259(1), 122-128.
-25. Super, G. (1984). *START: Simple Triage and Rapid Treatment Plan*. Hoag Hospital/Newport Beach Fire Department.
-26. Vassallo, J. i in. (2017). A systematic review and meta-analysis of the diagnostic accuracy of mass casualty triage systems. *Annals of Emergency Medicine*, 69(2), 263-274.
-27. Wallis, L.A. i in. (2017). Mobile health technology in mass casualty incidents: a systematic review. *Prehospital and Disaster Medicine*, 32(5), 487-498.
-28. Ministerstwo Zdrowia (2024). *Procedura postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych*, wersja 2.3. Warszawa, 15 czerwca 2024 r. Zatwierdzona przez Marka Kosa, Podsekretarza Stanu.
-29. WHO (2007). *Mass Casualty Management Systems: Strategies and Guidelines for Building Health Sector Capacity*. World Health Organization.
-30. WHO (2016). *Global diffusion of eHealth: making universal health coverage achievable*. World Health Organization.
+15. Koenig, K.L., Schultz, C.H. (Red.). (2010). *Koenig and Schultz's Disaster Medicine: Comprehensive Principles and Practices*. Cambridge University Press.
+16. Lagadec, P. (2009). A new cosmology of risks and crises: time for a radical shift in paradigm and practice. *Review of Policy Research*, 26(4), 473-486.
+17. Lenert, L.A. i in. (2005). Design and evaluation of a wireless electronic health records system for field care in mass casualty settings. *Journal of the American Medical Informatics Association*, 12(6), 678-685.
+18. Lerner, E.B. i in. (2008). Mass casualty triage: an evaluation of the data and development of a proposed national guideline. *Disaster Medicine and Public Health Preparedness*, 2(S1), S25-S34.
+19. Risavi, B.L. i in. (2001). A two-hour intervention using START improves prehospital triage of mass casualty incidents. *Prehospital Emergency Care*, 5(2), 197-199.
+20. Romig, L.E. (2002). Pediatric triage: a system to JumpSTART your triage of young patients at MCIs. *JEMS*, 27(7), 52-63.
+21. Super, G. (1984). *START: Simple Triage and Rapid Treatment Plan*. Hoag Hospital/Newport Beach Fire Department.
+22. Ministerstwo Zdrowia (2024). *Procedura postępowania na wypadek wystąpienia zdarzenia z dużą liczbą poszkodowanych*, wersja 2.3. Warszawa, 15 czerwca 2024 r. Zatwierdzona przez Marka Kosa, Podsekretarza Stanu.
+23. WHO (2007). *Mass Casualty Management Systems: Strategies and Guidelines for Building Health Sector Capacity*. World Health Organization.
+24. WHO (2016). *Global diffusion of eHealth: making universal health coverage achievable*. World Health Organization.
