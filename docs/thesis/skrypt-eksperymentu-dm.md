@@ -148,7 +148,7 @@ Następnie odczytaj:
 
 **W trakcie Podfazy A:**
 - NIE inicjuj kontaktu z uczestnikiem
-- Obserwuj i notuj na Karcie ocen
+- Obserwuj; notuj tylko odstępstwa i problemy techniczne (uwagi na Karcie przebiegu sesji)
 - Jeśli uczestnik się odezwie:
 
 | Pytanie uczestnika | Odpowiedź DM |
@@ -185,7 +185,7 @@ Odczytaj (wstawiając podane przez uczestnika liczby):
 
 > Przyjmuję. Poszkodowani: grupa czerwona — [X], grupa żółta — [X], grupa zielona — [X], grupa czarna — [X]. Łącznie [X] poszkodowanych. Potwierdzam.
 
-**WAŻNE:** Nie koryguj! Nawet jeśli uczestnik podał błędne liczby (np. 2 czerwonych zamiast 3), powtórz dokładnie to, co powiedział. Błąd w raporcie jest częścią mierzonego wyniku.
+**WAŻNE:** Nie koryguj! Nawet jeśli uczestnik podał błędne liczby (np. 3 czerwonych zamiast 4), powtórz dokładnie to, co powiedział. Błąd w raporcie jest częścią mierzonego wyniku.
 
 **Krok B.3 — Informacja o ZRM**
 
