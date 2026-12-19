@@ -130,10 +130,10 @@ Przygotowano dwa scenariusze zdarzenia masowego o zbliżonej trudności i strukt
 
 | Kategoria | Scenariusz 1 | Scenariusz 2 |
 |-----------|-------------|-------------|
-| T1 (czerwony) | 3 | 3 |
+| T1 (czerwony) | 4 | 4 |
 | T2 (żółty) | 3 | 3 |
 | T3 (zielony) | 4 | 4 |
-| T4 (czarny) | 2 | 2 |
+| T4 (czarny) | 1 | 1 |
 | **Razem** | **12** | **12** |
 
 **Scenariusz 1: Wypadek autobusu na drodze krajowej**
@@ -149,7 +149,7 @@ Scenariusze zaprojektowano tak, aby:
 - były realistyczne i klinicznie wiarygodne;
 - różniły się kontekstem i mechanizmem urazu, aby zminimalizować efekt pamięciowy.
 
-Aby ograniczyć efekt sufitu w ocenie trafności (H2), karty nie podają gotowych wartości progowych dla wszystkich pacjentów. W każdym scenariuszu cztery karty zawierają surowe obserwacje, które uczestnik musi sam zinterpretować: liczbę oddechów policzoną w ciągu 15 lub 30 sekund (w tym jeden przypadek z wartością dokładnie na progu 30/min), opis nawrotu kapilarnego zamiast liczby sekund oraz brak tętna promieniowego przy wyczuwalnym tętnie na tętnicy szyjnej. Część kart opisuje pacjentów, których wygląd sugeruje cięższą kategorię, niż wynika z algorytmu (np. rozległe oparzenia lub porażenie kończyn przy prawidłowych parametrach), oraz pacjentów chodzących mimo niepokojących objawów. Na kartach nie wyróżniono pogrubieniem wartości nieprawidłowych. Pełną listę przypadków granicznych zawiera klucz referencyjny w aneksie.
+Aby ograniczyć efekt sufitu w ocenie trafności (H2), karty nie podają gotowych wartości progowych dla wszystkich pacjentów. W każdym scenariuszu cztery karty zawierają surowe obserwacje, które uczestnik musi sam zinterpretować: liczbę oddechów policzoną w ciągu 15 lub 30 sekund (w tym jeden przypadek z wartością dokładnie na progu 30/min), opis nawrotu kapilarnego zamiast liczby sekund oraz brak tętna promieniowego przy wyczuwalnym tętnie na tętnicy szyjnej. W każdym scenariuszu jest też pacjent, który nie oddycha, ale zaczyna oddychać po udrożnieniu dróg oddechowych (T1, nie T4), a w każdym scenariuszu pacjent przytomny i mówiący, który nie wykonuje poleceń (T1). Część kart opisuje pacjentów, których wygląd sugeruje cięższą kategorię, niż wynika z algorytmu (np. rozległe oparzenia lub porażenie kończyn przy prawidłowych parametrach), oraz pacjentów chodzących mimo niepokojących objawów. Na kartach nie wyróżniono pogrubieniem wartości nieprawidłowych. Pełną listę przypadków granicznych zawiera klucz referencyjny w aneksie.
 
 Prawidłowość kategoryzacji każdego przypadku (klucz referencyjny) została ustalona niezależnie przez dwóch doświadczonych ratowników medycznych. W przypadku rozbieżności przeprowadzono dyskusję i osiągnięto konsensus. Ponieważ każdy scenariusz występuje w badaniu zarówno w pierwszej, jak i w drugiej sesji, oraz z każdą z metod (podrozdział 3.4.2), ewentualna różnica trudności scenariuszy jest szacowana w analizie statystycznej i nie wpływa na porównanie metod.
 
@@ -221,7 +221,7 @@ Metoda segregacji (dwa poziomy: tradycyjna vs. aplikacja TRIAGE MCI).
 | Ścieżka decyzyjna | Jakościowa | Sekwencja kroków | Logger*: pełna sekwencja odpowiedzi TAK/NIE w kreatorze START per pacjent (dostępne wyłącznie w sesji z aplikacją) |
 | **WPD — poprawność dokumentacji (miara główna H3)** | Ilościowa | Odsetek (0-100%) | Audyt dokumentacji względem Karty przebiegu sesji (podrozdział 3.4.6) |
 | Kompletność dokumentacji (miara uzupełniająca H3) | Ilościowa dyskretna | Punkty (0-10) | Standaryzowana lista kontrolna Raportu z przebiegu zdarzenia [zał. 14] |
-| Jakość dyslokacji | Ilościowa dyskretna | Punkty (0-12) | Kompletność (0-6 pkt) + zgodność z pojemnością szpitali (0-6 pkt) |
+| Jakość dyslokacji | Ilościowa dyskretna | Punkty (0-13) | Kompletność (0-7 pkt) + zgodność z pojemnością szpitali (0-6 pkt) |
 | Ocena użyteczności (SUS, miara H4) | Ilościowa ciągła | Punkty (0-100) | Kwestionariusz SUS wypełniany po każdej sesji dla jej metody (aplikacja / formularze papierowe) |
 | Preferencja metody | Jakościowa nominalna | Tradycyjna / Cyfrowa | Pytanie zamknięte |
 

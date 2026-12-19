@@ -169,7 +169,7 @@ Dodatkowo, na poziomie pojedynczych klasyfikacji (12 przypadków × 2 sesje na u
 
 ### 4.3.6. Trafność w przypadkach granicznych
 
-**Tabela 4.9a.** Odsetek prawidłowych klasyfikacji w przypadkach granicznych (karty z surowymi obserwacjami lub mylącym obrazem klinicznym, po 4 w każdym scenariuszu)
+**Tabela 4.9a.** Odsetek prawidłowych klasyfikacji w przypadkach granicznych (karty z surowymi obserwacjami lub mylącym obrazem klinicznym, po 6 w każdym scenariuszu)
 
 | Przypadek (pułapka) | Metoda tradycyjna (%) | Aplikacja (%) |
 |---------------------|-----------------------|---------------|
@@ -177,6 +177,8 @@ Dodatkowo, na poziomie pojedynczych klasyfikacji (12 przypadków × 2 sesje na u
 | Wartość progowa 30/min (S2-07) | [_] | [_] |
 | Brak tętna promieniowego (S1-09, S2-10) | [_] | [_] |
 | Ciężki wygląd przy prawidłowych parametrach (S1-05, S2-05) | [_] | [_] |
+| Oddech dopiero po udrożnieniu dróg oddechowych (S1-12, S2-09) | [_] | [_] |
+| Mówi, ale nie wykonuje poleceń (S1-10, S2-11) | [_] | [_] |
 | **Razem przypadki graniczne** | [_] | [_] |
 | **Pozostałe przypadki** | [_] | [_] |
 

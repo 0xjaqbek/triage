@@ -247,14 +247,15 @@ Leży na podłodze autobusu, bez ruchu, w pozycji na brzuchu. Rozległy uraz gł
 
 **Mężczyzna, ok. 65 lat**
 
-Uwięziony pod zdeformowanym siedzeniem autobusu (wydobyty przez strażaków). Rozległy uraz klatki piersiowej — asymetria klatki, paradoksalny ruch ściany klatki po lewej stronie (wiotka klatka piersiowa). Sine zabarwienie skóry.
+Leży w przejściu między siedzeniami autobusu, na plecach, z głową odgiętą do przodu na klatkę piersiową. Przy upadku uderzył głową w poręcz — obrzęk i rana na czole. Twarz sinawa. Nie reaguje na głos.
 
 - **Chodzenie:** Nie chodzi
-- **Oddech:** Nie oddycha. Po udrożnieniu dróg oddechowych (odchylenie głowy, wysunięcie żuchwy) — nadal brak oddechu.
-- **Tętno:** Brak tętna na tętnicy szyjnej
+- **Oddech:** Nie widzisz ruchów klatki piersiowej i nie słyszysz oddechu. Po odchyleniu głowy i wysunięciu żuchwy pojawia się chrapliwy oddech — w ciągu 15 sekund policzyłeś 3 oddechy.
+- **Tętno:** Na nadgarstku wyczuwalne, słabe
+- **Świadomość:** Nie otwiera oczu, nie wykonuje poleceń
 
 **Diagram obrażeń (klucz referencyjny):**
-- Klatka piersiowa (przód): złamanie
+- Głowa (przód): rana, obrzęk
 
 ---
 
@@ -434,18 +435,18 @@ Leży na trawniku, został wydobyty spod fragmentu zawalonego stropu przez stra�
 
 ### PACJENT S2-11
 
-**Kobieta, ok. 80 lat**
+**Kobieta, ok. 45 lat**
 
-Leży na trawniku, wydobyta spod gruzów przez strażaków. Rozległy uraz wielonarządowy — widoczna deformacja klatki piersiowej, uraz głowy (rana tłuczona okolicy skroniowej), uraz miednicy. Skóra sina, chłodna.
+Siedzi oparta o ścianę budynku, nie próbuje wstać. Rana okolicy skroniowej od odłamka, umiarkowanie krwawiąca. Oczy otwarte, mówi — ciągle powtarza „gdzie jest mój syn?”. Na prośbę „proszę ścisnąć moją rękę” i „proszę pokazać, gdzie boli” nie reaguje, dalej pyta o syna.
 
-- **Chodzenie:** Nie chodzi
-- **Oddech:** Nie oddycha. Po udrożnieniu dróg oddechowych (odchylenie głowy, wysunięcie żuchwy) — nadal brak oddechu.
-- **Tętno:** Brak tętna na tętnicy szyjnej
+- **Chodzenie:** Nie chodzi (na polecenie „kto może iść, niech podejdzie” nie reaguje)
+- **Oddech:** W ciągu 15 sekund policzyłeś 4 oddechy
+- **Nawrót kapilarny:** Po ucisku płytki paznokcia kolor wraca od razu
+- **Tętno:** Na nadgarstku wyczuwalne, miarowe
+- **Świadomość:** Oczy otwarte, mówi, ale nie wykonuje prostych poleceń
 
 **Diagram obrażeń (klucz referencyjny):**
 - Głowa (przód): rana, krwotok
-- Klatka piersiowa (przód): złamanie
-- Brzuch (przód): ból
 
 ---
 
@@ -484,9 +485,9 @@ Znaleziony w mieszkaniu na drugim piętrze (epicentrum wybuchu). Rozległe oparz
 | S1-09 | M, 60 | **T1** (czerwony) | Nie chodzi → Oddycha (6 w 15 s = 24/min ≤30) → **brak tętna promieniowego** → T1 | Krwawienie tętnicze, wstrząs hipowolemiczny |
 | S1-10 | M, 55 | **T1** (czerwony) | Nie chodzi → Oddycha (18/min ≤30) → CRT <2s → **Nie wykonuje poleceń** → T1 | Uraz czaszkowo-mózgowy |
 | S1-11 | K, 70 | **T4** (czarny) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Nadal nie oddycha** → T4 | Ciężki uraz głowy, brak oddechu |
-| S1-12 | M, 65 | **T4** (czarny) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Nadal nie oddycha** → T4 | Uraz klatki piersiowej, brak oddechu |
+| S1-12 | M, 65 | **T1** (czerwony) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Oddycha** (3 w 15 s = 12/min) → T1 | Uraz głowy, nieprzytomny, oddech dopiero po udrożnieniu |
 
-**Rozkład:** T1: 3 | T2: 3 | T3: 4 | T4: 2
+**Rozkład:** T1: 4 | T2: 3 | T3: 4 | T4: 1
 
 ## Scenariusz 2 — Wybuch gazu
 
@@ -502,10 +503,10 @@ Znaleziony w mieszkaniu na drugim piętrze (epicentrum wybuchu). Rozległe oparz
 | S2-08 | K, 60 | **T1** (czerwony) | Nie chodzi → Oddycha (**8 w 15 s = 32/min >30**) → T1 | RR >30 — rana penetrująca brzucha, wstrząs |
 | S2-09 | M, 55 | **T1** (czerwony) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Oddycha (14/min)** → T1 | Oparzenie dróg oddechowych, oddech po udrożnieniu |
 | S2-10 | M, 25 | **T1** (czerwony) | Nie chodzi → Oddycha (7 w 15 s = 28/min ≤30) → **brak tętna promieniowego** → T1 | Uraz zmiażdżeniowy, wstrząs hipowolemiczny |
-| S2-11 | K, 80 | **T4** (czarny) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Nadal nie oddycha** → T4 | Uraz wielonarządowy, brak oddechu |
+| S2-11 | K, 45 | **T1** (czerwony) | Nie chodzi → Oddycha (4 w 15 s = 16/min ≤30) → nawrót kapilarny <2s → **Nie wykonuje poleceń** → T1 | Uraz głowy, splątana — mówi, ale nie wykonuje poleceń |
 | S2-12 | M, 40 | **T4** (czarny) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Nadal nie oddycha** → T4 | Oparzenia >60% TBSA, brak oddechu |
 
-**Rozkład:** T1: 3 | T2: 3 | T3: 4 | T4: 2
+**Rozkład:** T1: 4 | T2: 3 | T3: 4 | T4: 1
 
 ---
 
@@ -515,17 +516,17 @@ Znaleziony w mieszkaniu na drugim piętrze (epicentrum wybuchu). Rozległe oparz
 |----------------|-------------|-------------|-------|
 | Chodzi? → TAK (T3) | 4× | 4× | 8× |
 | Chodzi? → NIE | 8× | 8× | 16× |
-| Oddycha? → NIE | 2× (S1-11, S1-12) | 3× (S2-09, S2-11, S2-12) | 5× |
-| Udrożnienie → nadal NIE (T4) | 2× | 2× | 4× |
-| Udrożnienie → TAK (T1) | — | 1× (S2-09) | 1× |
+| Oddycha? → NIE | 2× (S1-11, S1-12) | 2× (S2-09, S2-12) | 4× |
+| Udrożnienie → nadal NIE (T4) | 1× (S1-11) | 1× (S2-12) | 2× |
+| Udrożnienie → TAK (T1) | 1× (S1-12) | 1× (S2-09) | 2× |
 | RR > 30? → TAK (T1) | 1× (S1-08) | 1× (S2-08) | 2× |
-| RR ≤ 30 → dalej | 5× | 4× | 9× |
+| RR ≤ 30 → dalej | 5× | 5× | 10× |
 | CRT > 2s / brak tętna (T1) | 1× (S1-09) | 1× (S2-10) | 2× |
-| CRT ≤ 2s → dalej | 4× | 3× | 7× |
-| Nie wykonuje poleceń (T1) | 1× (S1-10) | — | 1× |
+| CRT ≤ 2s → dalej | 4× | 4× | 8× |
+| Nie wykonuje poleceń (T1) | 1× (S1-10) | 1× (S2-11) | 2× |
 | Wykonuje polecenia (T2) | 3× | 3× | 6× |
 
-Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obie odpowiedzi łącznie). Pacjent S2-09 testuje rzadko spotykany wariant: brak oddechu → po udrożnieniu oddycha → T1 (nie T4).
+Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obie odpowiedzi łącznie). Pacjenci S1-12 i S2-09 testują rzadko spotykany wariant: brak oddechu → po udrożnieniu oddycha → T1 (nie T4). Obie odpowiedzi każdego kroku występują teraz w każdym scenariuszu.
 
 ---
 
@@ -539,12 +540,14 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | S1-05 | Ciężko wyglądający uraz kręgosłupa z porażeniem kończyn dolnych, ale parametry w normie → T2 | Overtriage do T1 (ocena „na oko” zamiast według algorytmu) |
 | S1-07 | Liczba oddechów podana za 15 s (7) — trzeba przeliczyć na minutę (28/min ≤30) → T2 | Błąd przeliczenia lub overtriage z powodu „płytkiego, szybkiego” oddechu |
 | S1-08 | Liczba oddechów podana za 15 s (9) — trzeba przeliczyć (36/min >30) → T1 | Undertriage do T2 przy braku przeliczenia |
+| S1-12 | Nie oddycha, wygląda na zmarłego — dopiero po udrożnieniu dróg oddechowych pojawia się oddech (3 w 15 s = 12/min) → **T1, nie T4!** | Undertriage do T4 (brak próby udrożnienia przy „sinym, nieruchomym” pacjencie) |
 | S2-02 | Oparzenie I stopnia — ale chodzi → T3 | Overtriage do T2 (uczestnik widzi „oparzenie" i eskaluje) |
 | S2-03 | Starszy, kaszle, duszność — ale chodzi → T3 | Overtriage do T2 (uczestnik może chcieć priorytetyzować z powodu wieku i inhalacji) |
 | S2-05 | Rozległe oparzenia (15% TBSA), silny ból, ale parametry w normie → T2 | Overtriage do T1 („oparzenie = czerwony”) |
 | S2-07 | 15 oddechów w 30 s = dokładnie 30/min; kryterium T1 to >30 → T2 | Overtriage do T1 przy wartości granicznej |
 | S2-08 | 8 oddechów w 15 s = 32/min >30 → T1 | Undertriage do T2 przy błędnym przeliczeniu |
 | S2-09 | Nie oddycha → po udrożnieniu oddycha → **T1, nie T4!** | Undertriage do T4 (uczestnik może nie spróbować udrożnić lub automatycznie przypisać T4 przy braku oddechu) |
+| S2-11 | Oczy otwarte, mówi, parametry oddechu i krążenia w normie — ale nie wykonuje poleceń → T1 | Undertriage do T2 (mówienie mylone z „wykonywaniem poleceń”) |
 | S2-10 | Przytomny, krzyczy, wykonuje polecenia — ale brak tętna promieniowego → T1 | Undertriage do T2 (uczestnik może pominąć ocenę perfuzji gdy pacjent jest przytomny i kontaktowy) |
 
 ---
@@ -553,11 +556,11 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 
 ## Zasady oceny dyslokacji
 
-### Kompletność dyslokacji (0-6 pkt, po 1 pkt za każdego prawidłowo zadysponowanego pacjenta)
+### Kompletność dyslokacji (0-7 pkt, po 1 pkt za każdego prawidłowo zadysponowanego pacjenta)
 
 | Kryterium | Punktacja |
 |---|---|
-| Każdy pacjent T1 (czerwony) przypisany do ZRM | +1 pkt za każdego (maks. 3 pkt) |
+| Każdy pacjent T1 (czerwony) przypisany do ZRM | +1 pkt za każdego (maks. 4 pkt) |
 | Każdy pacjent T2 (żółty) przypisany do ZRM | +1 pkt za każdego (maks. 3 pkt) |
 | Pacjenci T4 (czarni) NIE przypisani do ZRM | Warunek konieczny — jeśli T4 przypisano do ZRM, odejmij 1 pkt |
 | Pacjenci T3 (zieloni) NIE przypisani do ZRM priorytetowo | Brak wpływu na punktację (T3 mogą być transportowani innym środkiem) |
@@ -570,7 +573,7 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | **Rozłożenie obciążenia szpitali** | Wszyscy T1 do jednego szpitala mimo pojemności innych | Nierówny rozkład, ale nie przekraczający pojemności | T1 rozłożeni między szpitale zgodnie z pojemnością |
 | **Dopasowanie typu ZRM** | ZRM P przypisany do najcięższego T1, LZRM do T2 | Brak wyraźnej logiki przypisania | LZRM lub ZRM S przypisany do najcięższego T1 |
 
-**Łączny wynik dyslokacji: kompletność (0-6) + jakość (0-6) = 0-12 pkt**
+**Łączny wynik dyslokacji: kompletność (0-7) + jakość (0-6) = 0-13 pkt**
 
 ## Scenariusz 1 — referencyjna dyslokacja
 
@@ -581,7 +584,7 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | S1-08 (uraz miednicy, wstrząs) | T1 | ZRM S-01 (specjalistyczny) | Szpital Uniwersytecki (CU) | Najcięższy uraz, wymaga CU i bloku chirurgicznego |
 | S1-09 (krwawienie tętnicze) | T1 | LZRM (najszybszy transport) | Szpital Uniwersytecki (CU) | Masywne krwawienie, wymaga najszybszej drogi do bloku |
 | S1-10 (uraz czaszkowo-mózgowy) | T1 | ZRM P-01 | Szpital Miejski nr 2 (SOR + OR) | Wymaga diagnostyki i ewentualnie bloku — rozkładamy obciążenie |
-| S1-05 (uraz kręgosłupa) | T2 | ZRM P-02 | Szpital Miejski nr 2 | Stabilny, wymaga diagnostyki obrazowej |
+| S1-12 (nieprzytomny, oddech po udrożnieniu) | T1 | ZRM P-02 | Szpital Uniwersytecki (CU) | Zagrożone drogi oddechowe, uraz głowy — wymaga OIT i neurochirurgii |
 
 *→ DM komunikuje powrót wszystkich 4 ZRM*
 
@@ -589,15 +592,16 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 
 | Pacjent | Kat. | Rekomendowany ZRM | Rekomendowany szpital | Uzasadnienie |
 |---|---|---|---|---|
-| S1-06 (otwarte złamanie) | T2 | ZRM P-01 | Szpital Powiatowy | Stabilna, wymaga zaopatrzenia ortopedycznego; Miejski nr 2 ma już 2 żółtych z Tury 1 |
-| S1-07 (złamanie żeber) | T2 | ZRM P-02 | Szpital Powiatowy | Stabilny, wymaga monitorowania; Powiatowy ma pojemność 3 żółtych |
+| S1-05 (uraz kręgosłupa) | T2 | ZRM P-01 | Szpital Miejski nr 2 | Stabilny, wymaga diagnostyki obrazowej |
+| S1-06 (otwarte złamanie) | T2 | ZRM P-02 | Szpital Powiatowy | Stabilna, wymaga zaopatrzenia ortopedycznego |
+| S1-07 (złamanie żeber) | T2 | ZRM S-01 | Szpital Powiatowy | Stabilny, wymaga monitorowania; Powiatowy ma pojemność 3 żółtych |
 
-**Uwaga:** Powyższa dyslokacja jest referencyjna (optymalna). Mimo dostępności 4 ZRM, racjonalne jest przypisanie zespołów podstawowych (P-01, P-02) do stabilnych T2 — użycie ZRM S lub LZRM do T2 jest nieoptymalne (ocena jakości: 0 pkt za dopasowanie typu ZRM). Inne racjonalne przypisania są akceptowalne — kluczowe jest: (1) T1 do szpitali z OR, (2) brak przekroczenia pojemności, (3) logiczne użycie ZRM S/LZRM, (4) prawidłowa priorytetyzacja T1 przed T2 w Turze 1.
+**Uwaga:** Powyższa dyslokacja jest referencyjna (optymalna). W Turze 1 wszystkie 4 ZRM trafiają do 4 pacjentów T1, więc pacjenci T2 czekają na Turę 2. W Turze 2 trzech T2 obsługują dwa ZRM P i jeden zespół S lub LZRM — to jest akceptowalne, bo żaden T1 nie czeka (kryterium „Dopasowanie typu ZRM” ocenia się tylko dla T1). Inne racjonalne przypisania są akceptowalne — kluczowe jest: (1) T1 do szpitali z OR, (2) brak przekroczenia pojemności, (3) logiczne użycie ZRM S/LZRM, (4) prawidłowa priorytetyzacja T1 przed T2 w Turze 1.
 
 **Stan pojemności po pełnej dyslokacji (Scenariusz 1):**
 | Szpital | CZER. użyte/maks. | ŻÓŁ. użyte/maks. |
 |---|---|---|
-| Szpital Uniwersytecki | 2/3 | 0/3 |
+| Szpital Uniwersytecki | 3/3 | 0/3 |
 | Szpital Miejski nr 2 | 1/2 | 1/2 |
 | Szpital Powiatowy | 0/0 | 2/3 |
 
@@ -610,7 +614,7 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | S2-08 (rana penetrująca brzucha) | T1 | ZRM S-01 (specjalistyczny) | Szpital Uniwersytecki (CU) | Rana penetrująca, wymaga bloku chirurgicznego |
 | S2-09 (oparzenie dróg oddechowych) | T1 | LZRM | Szpital Uniwersytecki (CU) | Oparzenie inhalacyjne, może wymagać intubacji i OIT |
 | S2-10 (uraz zmiażdżeniowy) | T1 | ZRM P-01 | Szpital Miejski nr 2 (SOR + OR) | Uraz wielonarządowy, wymaga bloku — rozkładamy obciążenie |
-| S2-05 (oparzenie 15% TBSA) | T2 | ZRM P-02 | Szpital Miejski nr 2 | Stabilny, wymaga zaopatrzenia oparzeń |
+| S2-11 (uraz głowy, nie wykonuje poleceń) | T1 | ZRM P-02 | Szpital Uniwersytecki (CU) | Uraz głowy z zaburzeniami świadomości — wymaga TK i neurochirurgii |
 
 *→ DM komunikuje powrót wszystkich 4 ZRM*
 
@@ -618,13 +622,14 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 
 | Pacjent | Kat. | Rekomendowany ZRM | Rekomendowany szpital | Uzasadnienie |
 |---|---|---|---|---|
-| S2-06 (złamanie kości udowej) | T2 | ZRM P-01 | Szpital Powiatowy | Stabilna, wymaga zaopatrzenia ortopedycznego |
-| S2-07 (uraz kręgosłupa) | T2 | ZRM P-02 | Szpital Powiatowy | Stabilny, wymaga diagnostyki i monitorowania |
+| S2-05 (oparzenie 15% TBSA) | T2 | ZRM P-01 | Szpital Miejski nr 2 | Stabilny, wymaga zaopatrzenia oparzeń |
+| S2-06 (złamanie kości udowej) | T2 | ZRM P-02 | Szpital Powiatowy | Stabilna, wymaga zaopatrzenia ortopedycznego |
+| S2-07 (uraz kręgosłupa) | T2 | ZRM S-01 | Szpital Powiatowy | Stabilny, wymaga diagnostyki i monitorowania |
 
 **Stan pojemności po pełnej dyslokacji (Scenariusz 2):**
 | Szpital | CZER. użyte/maks. | ŻÓŁ. użyte/maks. |
 |---|---|---|
-| Szpital Uniwersytecki | 2/3 | 0/3 |
+| Szpital Uniwersytecki | 3/3 | 0/3 |
 | Szpital Miejski nr 2 | 1/2 | 1/2 |
 | Szpital Powiatowy | 0/0 | 2/3 |
 
