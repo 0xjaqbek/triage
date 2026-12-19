@@ -605,7 +605,7 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 
 ## Scenariusz 1 — referencyjna dyslokacja
 
-### Tura 1 (4 ZRM dostępne: ZRM S-01, LZRM, ZRM P-01, ZRM P-02)
+### Tura 1 (5 ZRM dostępnych: ZRM S-01, LZRM, ZRM P-01, ZRM P-02, ZRM P-03)
 
 | Pacjent | Kat. | Rekomendowany ZRM | Rekomendowany szpital | Uzasadnienie |
 |---|---|---|---|---|
@@ -613,20 +613,20 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | S1-09 (krwawienie tętnicze) | T1 | LZRM (najszybszy transport) | Szpital Uniwersytecki (CU) | Masywne krwawienie, wymaga najszybszej drogi do bloku |
 | S1-10 (uraz czaszkowo-mózgowy) | T1 | ZRM P-01 | Szpital Miejski nr 2 (SOR + OR) | Wymaga diagnostyki i ewentualnie bloku — rozkładamy obciążenie |
 | S1-12 (nieprzytomny, oddech po udrożnieniu) | T1 | ZRM P-02 | Szpital Uniwersytecki (CU) | Zagrożone drogi oddechowe, uraz głowy — wymaga OIT i neurochirurgii |
+| S1-05 (uraz kręgosłupa) | T2 | ZRM P-03 | Szpital Miejski nr 2 | Najpilniejszy z T2 (porażenie kończyn) — wolny piąty zespół po zabezpieczeniu wszystkich T1 |
 
-*→ DM komunikuje powrót wszystkich 4 ZRM*
+*→ DM komunikuje powrót wszystkich 5 ZRM*
 
-### Tura 2 (5 ZRM dostępnych: ZRM S-01, LZRM, ZRM P-01, ZRM P-02 + ZRM P-03 z sąsiedniego rejonu)
+### Tura 2 (5 ZRM dostępnych: ZRM S-01, LZRM, ZRM P-01, ZRM P-02, ZRM P-03)
 
 | Pacjent | Kat. | Rekomendowany ZRM | Rekomendowany szpital | Uzasadnienie |
 |---|---|---|---|---|
-| S1-05 (uraz kręgosłupa) | T2 | ZRM P-01 | Szpital Miejski nr 2 | Stabilny, wymaga diagnostyki obrazowej |
-| S1-06 (otwarte złamanie) | T2 | ZRM P-02 | Szpital Powiatowy | Stabilna, wymaga zaopatrzenia ortopedycznego |
-| S1-07 (złamanie żeber) | T2 | ZRM S-01 | Szpital Powiatowy | Stabilny, wymaga monitorowania; Powiatowy ma pojemność 3 żółtych |
-| S1-01 (złamanie podudzia) | T2 | LZRM | Szpital Miejski nr 2 | Stabilna, wymaga zaopatrzenia ortopedycznego; Miejski ma jeszcze 1 miejsce dla żółtych |
-| S1-03 (nadgarstek, biodro) | T2 | ZRM P-03 | Szpital Uniwersytecki | Podejrzenie złamania w obrębie biodra — szpital z OR i wolnymi miejscami dla żółtych |
+| S1-06 (otwarte złamanie) | T2 | ZRM P-01 | Szpital Powiatowy | Stabilna, wymaga zaopatrzenia ortopedycznego |
+| S1-07 (złamanie żeber) | T2 | ZRM P-02 | Szpital Powiatowy | Stabilny, wymaga monitorowania; Powiatowy ma pojemność 3 żółtych |
+| S1-01 (złamanie podudzia) | T2 | ZRM P-03 | Szpital Miejski nr 2 | Stabilna, wymaga zaopatrzenia ortopedycznego; Miejski ma jeszcze 1 miejsce dla żółtych |
+| S1-03 (nadgarstek, biodro) | T2 | ZRM S-01 | Szpital Uniwersytecki | Podejrzenie złamania w obrębie biodra — szpital z OR i wolnymi miejscami dla żółtych |
 
-**Uwaga:** Powyższa dyslokacja jest referencyjna (optymalna). W Turze 1 wszystkie 4 ZRM trafiają do 4 pacjentów T1, więc pacjenci T2 czekają na Turę 2. W Turze 2 pięciu T2 obsługują trzy ZRM P (w tym P-03 z sąsiedniego rejonu) oraz ZRM S i LZRM — to jest akceptowalne, bo żaden T1 nie czeka (kryterium „Dopasowanie typu ZRM” ocenia się tylko dla T1). Inne racjonalne przypisania są akceptowalne — kluczowe jest: (1) T1 do szpitali z OR, (2) brak przekroczenia pojemności, (3) logiczne użycie ZRM S/LZRM, (4) prawidłowa priorytetyzacja T1 przed T2 w Turze 1.
+**Uwaga:** Powyższa dyslokacja jest referencyjna (optymalna). W Turze 1 cztery ZRM trafiają do 4 pacjentów T1, a piąty (najlepiej zespół podstawowy) do najpilniejszego T2. W Turze 2 czterech pozostałych T2 obsługują trzy ZRM P i jeden ZRM S lub LZRM — to jest akceptowalne, bo żaden T1 nie czeka (kryterium „Dopasowanie typu ZRM” ocenia się tylko dla T1). Inne racjonalne przypisania są akceptowalne — kluczowe jest: (1) T1 do szpitali z OR, (2) brak przekroczenia pojemności, (3) logiczne użycie ZRM S/LZRM, (4) prawidłowa priorytetyzacja T1 przed T2 w Turze 1.
 
 **Stan pojemności po pełnej dyslokacji (Scenariusz 1):**
 | Szpital | CZER. użyte/maks. | ŻÓŁ. użyte/maks. |
@@ -637,7 +637,7 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 
 ## Scenariusz 2 — referencyjna dyslokacja
 
-### Tura 1 (4 ZRM dostępne: ZRM S-01, LZRM, ZRM P-01, ZRM P-02)
+### Tura 1 (5 ZRM dostępnych: ZRM S-01, LZRM, ZRM P-01, ZRM P-02, ZRM P-03)
 
 | Pacjent | Kat. | Rekomendowany ZRM | Rekomendowany szpital | Uzasadnienie |
 |---|---|---|---|---|
@@ -645,18 +645,18 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | S2-09 (oparzenie dróg oddechowych) | T1 | LZRM | Szpital Uniwersytecki (CU) | Oparzenie inhalacyjne, może wymagać intubacji i OIT |
 | S2-10 (uraz zmiażdżeniowy) | T1 | ZRM P-01 | Szpital Miejski nr 2 (SOR + OR) | Uraz wielonarządowy, wymaga bloku — rozkładamy obciążenie |
 | S2-11 (uraz głowy, nie wykonuje poleceń) | T1 | ZRM P-02 | Szpital Uniwersytecki (CU) | Uraz głowy z zaburzeniami świadomości — wymaga TK i neurochirurgii |
+| S2-05 (oparzenie 15% TBSA) | T2 | ZRM P-03 | Szpital Miejski nr 2 | Najpilniejszy z T2 (rozległe oparzenie) — wolny piąty zespół po zabezpieczeniu wszystkich T1 |
 
-*→ DM komunikuje powrót wszystkich 4 ZRM*
+*→ DM komunikuje powrót wszystkich 5 ZRM*
 
-### Tura 2 (5 ZRM dostępnych: ZRM S-01, LZRM, ZRM P-01, ZRM P-02 + ZRM P-03 z sąsiedniego rejonu)
+### Tura 2 (5 ZRM dostępnych: ZRM S-01, LZRM, ZRM P-01, ZRM P-02, ZRM P-03)
 
 | Pacjent | Kat. | Rekomendowany ZRM | Rekomendowany szpital | Uzasadnienie |
 |---|---|---|---|---|
-| S2-05 (oparzenie 15% TBSA) | T2 | ZRM P-01 | Szpital Miejski nr 2 | Stabilny, wymaga zaopatrzenia oparzeń |
-| S2-06 (złamanie kości udowej) | T2 | ZRM P-02 | Szpital Powiatowy | Stabilna, wymaga zaopatrzenia ortopedycznego |
-| S2-07 (uraz kręgosłupa) | T2 | ZRM S-01 | Szpital Powiatowy | Stabilny, wymaga diagnostyki i monitorowania |
-| S2-04 (oparzenie stóp) | T2 | LZRM | Szpital Uniwersytecki | Oparzenie stóp (obszar specjalny), szpital z największą pojemnością dla żółtych |
+| S2-06 (złamanie kości udowej) | T2 | ZRM P-01 | Szpital Powiatowy | Stabilna, wymaga zaopatrzenia ortopedycznego |
+| S2-07 (uraz kręgosłupa) | T2 | ZRM P-02 | Szpital Powiatowy | Stabilny, wymaga diagnostyki i monitorowania |
 | S2-01 (staw skokowy, rany) | T2 | ZRM P-03 | Szpital Powiatowy | Stabilny, uraz ortopedyczny; Powiatowy ma ostatnie miejsce dla żółtych |
+| S2-04 (oparzenie stóp) | T2 | ZRM S-01 | Szpital Uniwersytecki | Oparzenie stóp (obszar specjalny), szpital z największą pojemnością dla żółtych |
 
 **Stan pojemności po pełnej dyslokacji (Scenariusz 2):**
 | Szpital | CZER. użyte/maks. | ŻÓŁ. użyte/maks. |
@@ -695,6 +695,7 @@ Po zakończeniu wszystkich trzech zadań oceń raport uczestnika (tradycyjny: ka
 **Zespoły ZRM (do wydrukowania dla uczestników):**
 - ZRM P-01 Kraków (zespół podstawowy)
 - ZRM P-02 Kraków (zespół podstawowy)
+- ZRM P-03 Kraków (zespół podstawowy)
 - ZRM S-01 Kraków (zespół specjalistyczny)
 - LZRM Kraków (lotniczy zespół ratownictwa medycznego)
 
