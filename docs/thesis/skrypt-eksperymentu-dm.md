@@ -259,7 +259,7 @@ Dyslokacja przebiega w **dwóch turach**, odzwierciedlając realistyczny cykl dy
 | „Czy mogę wysłać dwóch pacjentów jednym ZRM?" | „Jeden ZRM transportuje jednego poszkodowanego z grupy czerwonej. W uzasadnionych przypadkach możliwy jest transport dwóch poszkodowanych z grupy żółtej jednym ZRM." |
 | „Co z pacjentami z grupy zielonej?" | „Poszkodowani z grupy zielonej mogą być transportowani innym środkiem transportu. Proszę skupić się na dyslokacji poszkodowanych z grupy czerwonej i żółtej." |
 | „Co z pacjentami z grupy czarnej?" | „Poszkodowani z grupy czarnej pozostają na miejscu zdarzenia. Nie wymagają dysponowania ZRM." |
-| „Czy mogą przyjechać dodatkowe ZRM?" | „Dysponuje Pan/Pani czterema zespołami. Nie ma możliwości zadysponowania dodatkowych zespołów w tym czasie." |
+| „Czy mogą przyjechać dodatkowe ZRM?" | [Tura 1]: „Dysponuje Pan/Pani czterema zespołami. Nie ma możliwości zadysponowania dodatkowych zespołów w tym czasie." / [Tura 2]: „Poza czterema zespołami dostępny jest ZRM P-03, o którym informowałem." |
 | „Czy szpital może przyjąć więcej pacjentów?" | „Proszę opierać się na informacjach o pojemności szpitali, które przekazałem." |
 | „Który szpital jest najlepszy dla tego pacjenta?" | „Decyzja o dyslokacji należy do Kierującego Akcją Medyczną." |
 | „Aplikacja pokazuje BRAK MIEJSC" | „To ostrzeżenie informacyjne. Decyzja o dyslokacji należy do Kierującego Akcją Medyczną." |
@@ -279,13 +279,13 @@ Dyslokacja przebiega w **dwóch turach**, odzwierciedlając realistyczny cykl dy
 
 Odczytaj:
 
-> Kierujący Akcją Medyczną, informuję: wszystkie cztery zespoły ratownictwa medycznego dostarczyły poszkodowanych do szpitali i są w drodze powrotnej na miejsce zdarzenia. ZRM P-01, ZRM P-02, ZRM S-01 oraz LZRM — dostępne do ponownego zadysponowania. Proszę kontynuować dyslokację pozostałych poszkodowanych.
+> Kierujący Akcją Medyczną, informuję: wszystkie cztery zespoły ratownictwa medycznego dostarczyły poszkodowanych do szpitali i są w drodze powrotnej na miejsce zdarzenia. ZRM P-01, ZRM P-02, ZRM S-01 oraz LZRM — dostępne do ponownego zadysponowania. Dodatkowo na miejsce zdarzenia dotarł ZRM P-03 z sąsiedniego rejonu — zespół podstawowy, dostępny. Proszę kontynuować dyslokację pozostałych poszkodowanych.
 
 Następnie odczytaj instrukcję odpowiednią dla metody:
 
 > **[SESJA TRADYCYJNA]:** Proszę kontynuować uzupełnianie Tabeli Dyslokacji dla pozostałych poszkodowanych.
 >
-> **[SESJA Z APLIKACJĄ]:** Proszę oznaczyć wszystkie cztery zespoły ZRM jako „dostarczony" w aplikacji, aby zwolnić je do ponownego zadysponowania. Następnie proszę przypisać pozostałych poszkodowanych.
+> **[SESJA Z APLIKACJĄ]:** Proszę oznaczyć wszystkie cztery zespoły ZRM jako „dostarczony" w aplikacji, aby zwolnić je do ponownego zadysponowania, i dodać zespół ZRM P-03. Następnie proszę przypisać pozostałych poszkodowanych.
 
 ---
 
@@ -293,7 +293,7 @@ Następnie odczytaj instrukcję odpowiednią dla metody:
 
 **→ START stopera [C2]** (natychmiast po zakończeniu komunikatu DM)
 
-Uczestnik dysponuje pozostałych poszkodowanych (z grupy T2) przy użyciu 4 zwróconych ZRM. Do zadysponowania pozostaje 2 poszkodowanych — uczestnik decyduje, które ZRM przypisać (test: czy ponownie użyje ZRM S/LZRM do T2, czy racjonalnie przydzieli zespoły podstawowe).
+Uczestnik dysponuje pozostałych poszkodowanych (z grupy T2) przy użyciu 4 zwróconych ZRM i ZRM P-03. Do zadysponowania pozostaje 5 poszkodowanych — po jednym na każdy zespół; uczestnik decyduje, który ZRM i który szpital przypisać, z uwzględnieniem pojemności po Turze 1.
 
 **Przebieg wg metody:**
 - **Sesja tradycyjna:** Uczestnik dopisuje ZRM i szpital w kolejnych wierszach Tabeli Dyslokacji.
@@ -417,7 +417,7 @@ Wręcz:
 | „Który ZRM jest najlepszy?" | „Decyzja o przypisaniu ZRM należy do Kierującego Akcją Medyczną." |
 | „Gdzie wysłać tego pacjenta?" | „Decyzja o dyslokacji należy do Kierującego Akcją Medyczną." |
 | „Jak daleko jest szpital?" | „Czasy dojazdu podałem w informacji o szpitalach — proszę sprawdzić na karcie." |
-| „Kiedy wrócą ZRM?" | [Tura 1]: „Poinformuję, gdy zespoły będą dostępne." / [Tura 2]: „Wszystkie cztery zespoły są dostępne." |
+| „Kiedy wrócą ZRM?" | [Tura 1]: „Poinformuję, gdy zespoły będą dostępne." / [Tura 2]: „Wszystkie cztery zespoły są dostępne, dodatkowo ZRM P-03." |
 | „Czy te ZRM mogą jechać do innego szpitala?" | „Tak, zespoły mogą być zadysponowane do dowolnego szpitala." |
 | „Czy szpitale mają jeszcze wolne miejsca po Turze 1?" | „Proszę uwzględnić poszkodowanych już zadysponowanych. Pojemność szpitali podałem w informacji." |
 | „Aplikacja pokazuje BRAK MIEJSC RED/YELLOW" | „To ostrzeżenie informacyjne. Decyzja o dyslokacji należy do Kierującego Akcją Medyczną." |
