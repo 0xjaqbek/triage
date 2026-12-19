@@ -169,7 +169,7 @@ Dodatkowo, na poziomie pojedynczych klasyfikacji (12 przypadków × 2 sesje na u
 
 ### 4.3.6. Trafność w przypadkach granicznych
 
-**Tabela 4.9a.** Odsetek prawidłowych klasyfikacji w przypadkach granicznych (karty z surowymi obserwacjami lub mylącym obrazem klinicznym, po 6 w każdym scenariuszu)
+**Tabela 4.9a.** Odsetek prawidłowych klasyfikacji w przypadkach granicznych (karty z surowymi obserwacjami lub mylącym obrazem klinicznym, po 8 w każdym scenariuszu)
 
 | Przypadek (pułapka) | Metoda tradycyjna (%) | Aplikacja (%) |
 |---------------------|-----------------------|---------------|
@@ -179,6 +179,8 @@ Dodatkowo, na poziomie pojedynczych klasyfikacji (12 przypadków × 2 sesje na u
 | Ciężki wygląd przy prawidłowych parametrach (S1-05, S2-05) | [_] | [_] |
 | Oddech dopiero po udrożnieniu dróg oddechowych (S1-12, S2-09) | [_] | [_] |
 | Mówi, ale nie wykonuje poleceń (S1-10, S2-11) | [_] | [_] |
+| Lekko wyglądający, ale nie chodzi (S1-01, S2-04) | [_] | [_] |
+| Chodzi mimo splątania lub szybkiego oddechu (S1-03, S2-01) | [_] | [_] |
 | **Razem przypadki graniczne** | [_] | [_] |
 | **Pozostałe przypadki** | [_] | [_] |
 

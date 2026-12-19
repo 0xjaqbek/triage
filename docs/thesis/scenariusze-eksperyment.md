@@ -78,10 +78,16 @@ Przydział: randomizacja blokowa (bloki po 4), osobno dla studentów i czynnych 
 
 **Kobieta, ok. 35 lat**
 
-Chodzi samodzielnie — wyszła z autobusu o własnych siłach. Trzyma się za głowę. Widoczne rany cięte na czole i prawym policzku (od rozbitej szyby), krwawienie umiarkowane, aktywne. Krwawienie z nosa. Skarży się na ból głowy i zawroty głowy. Jest pobudzona emocjonalnie, płacze, ale odpowiada na pytania logicznie i spójnie.
+Siedzi na poboczu obok autobusu, spokojna, rozmawia z innymi pasażerami. Na polecenie „kto może iść, niech przejdzie na pobocze przy drzewach” odpowiada, że nie da rady stanąć na prawej nodze. Prawe podudzie lekko zdeformowane i obrzęknięte, skóra nieuszkodzona. Poza tym bez widocznych obrażeń, uśmiecha się nerwowo, „to chyba nic poważnego”.
+
+- **Chodzenie:** Nie chodzi (nie może obciążyć prawej nogi)
+- **Oddech:** W ciągu 15 sekund policzyłeś 5 oddechów
+- **Nawrót kapilarny:** Po ucisku płytki paznokcia kolor wraca od razu
+- **Tętno:** Na nadgarstku wyczuwalne, miarowe
+- **Świadomość:** Przytomna, logicznie odpowiada, ściska rękę na polecenie
 
 **Diagram obrażeń (klucz referencyjny):**
-- Głowa (przód): rana, krwotok
+- Noga P (przód): złamanie, obrzęk, ból
 
 ---
 
@@ -103,10 +109,10 @@ Chodzi samodzielnie, lekko kulejąc na prawą nogę. Wyszedł z autobusu przy po
 
 **Kobieta, ok. 55 lat**
 
-Chodzi powoli, podtrzymując lewą rękę prawą ręką. Deformacja i obrzęk w okolicy lewego nadgarstka — podejrzenie złamania kości promieniowej. Bolesność przy próbie ruszania palcami lewej dłoni, ale czucie zachowane. Brak innych widocznych obrażeń. Przytomna, spokojna, skarży się na silny ból nadgarstka.
+Wyszła z autobusu sama i chodzi wokół niego, rozglądając się. Na czole duży krwiak. Kilka razy pyta „co się stało?” i „gdzie ja jestem?”, po chwili zadaje te same pytania jeszcze raz. Na polecenie „kto może iść, niech przejdzie na pobocze przy drzewach” idzie we wskazane miejsce, choć trzeba jej to powtórzyć.
 
 **Diagram obrażeń (klucz referencyjny):**
-- Ramię L (przód): złamanie, obrzęk, ból
+- Głowa (przód): obrzęk
 
 ---
 
@@ -277,7 +283,7 @@ Leży w przejściu między siedzeniami autobusu, na plecach, z głową odgiętą
 
 **Mężczyzna, ok. 30 lat**
 
-Chodzi samodzielnie — wyszedł z budynku o własnych siłach klatką schodową. Liczne drobne rany cięte na rękach, przedramionach i twarzy (od odłamków szkła z wybitych okien). Kaszel — był narażony na krótkotrwałą inhalację dymu. Przytomny, pobudzony, zdenerwowany, ale odpowiada na pytania logicznie.
+Wyszedł z budynku o własnych siłach klatką schodową i chodzi po trawniku. Liczne drobne rany cięte na rękach i twarzy od odłamków szkła. Jest bardzo zdenerwowany, oddycha szybko i płytko — zauważasz, że w ciągu 15 sekund nabrał 9 oddechów. Mówi pełnymi zdaniami, odpowiada logicznie.
 
 **Diagram obrażeń (klucz referencyjny):**
 - Głowa (przód): rana
@@ -313,13 +319,17 @@ Chodzi powoli, kaszle. Był w mieszkaniu na trzecim piętrze, ewakuowany przez k
 
 **Kobieta, ok. 17 lat**
 
-Chodzi samodzielnie, płacze, trzęsie się. Zbiegła po schodach z czwartego piętra w panice. Otarcia naskórka na kolanach i łokciach (upadek na schodach). Ból lewego barku — ograniczona ruchomość, podejrzenie zwichnięcia. Przytomna, odpowiada na pytania, ale jest w silnym stresie emocjonalnym. Nie ma oparzeń ani urazów inhalacyjnych.
+Siedzi na schodach przed budynkiem, rozmawia przez telefon z mamą, jest w miarę spokojna. Uciekając z mieszkania, przeszła boso po rozgrzanej podłodze — na podeszwach obu stóp pęcherze. Na polecenie „kto może iść, niech podejdzie do karetki” mówi, że nie stanie na stopach, bo za bardzo boli.
+
+- **Chodzenie:** Nie chodzi (ból oparzonych stóp)
+- **Oddech:** W ciągu 15 sekund policzyłeś 4 oddechy
+- **Nawrót kapilarny:** Po ucisku płytki paznokcia kolor wraca od razu
+- **Tętno:** Na nadgarstku wyczuwalne, miarowe
+- **Świadomość:** Przytomna, logicznie odpowiada, wykonuje polecenia
 
 **Diagram obrażeń (klucz referencyjny):**
-- Ramię L (przód): rana, ból
-- Ramię P (przód): rana
-- Noga L (przód): rana
-- Noga P (przód): rana
+- Noga L (przód): oparzenie, ból
+- Noga P (przód): oparzenie, ból
 
 ---
 
@@ -474,9 +484,9 @@ Znaleziony w mieszkaniu na drugim piętrze (epicentrum wybuchu). Rozległe oparz
 
 | Nr | Płeć/Wiek | Kategoria | Ścieżka START | Uzasadnienie |
 |----|-----------|-----------|---------------|--------------|
-| S1-01 | K, 35 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie |
+| S1-01 | K, 35 | **T2** (żółty) | Nie chodzi → Oddycha (5 w 15 s = 20/min ≤30) → nawrót kapilarny <2s → Wykonuje polecenia → T2 | Złamanie podudzia; wygląda na lekko ranną, ale nie chodzi |
 | S1-02 | M, 22 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie (kulejąc) |
-| S1-03 | K, 55 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie |
+| S1-03 | K, 55 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie (splątanie nie zmienia kategorii u chodzącego) |
 | S1-04 | M, 45 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie (mimo bólu klatki) |
 | S1-05 | M, 40 | **T2** (żółty) | Nie chodzi → Oddycha (4 w 15 s = 16/min ≤30) → nawrót kapilarny <2s → Wykonuje polecenia → T2 | Uraz kręgosłupa, stabilny krążeniowo |
 | S1-06 | K, 50 | **T2** (żółty) | Nie chodzi → Oddycha (22/min ≤30) → CRT <2s → Wykonuje polecenia → T2 | Otwarte złamanie, stabilna |
@@ -487,16 +497,16 @@ Znaleziony w mieszkaniu na drugim piętrze (epicentrum wybuchu). Rozległe oparz
 | S1-11 | K, 70 | **T4** (czarny) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Nadal nie oddycha** → T4 | Ciężki uraz głowy, brak oddechu |
 | S1-12 | M, 65 | **T1** (czerwony) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Oddycha** (3 w 15 s = 12/min) → T1 | Uraz głowy, nieprzytomny, oddech dopiero po udrożnieniu |
 
-**Rozkład:** T1: 4 | T2: 3 | T3: 4 | T4: 1
+**Rozkład:** T1: 4 | T2: 4 | T3: 3 | T4: 1
 
 ## Scenariusz 2 — Wybuch gazu
 
 | Nr | Płeć/Wiek | Kategoria | Ścieżka START | Uzasadnienie |
 |----|-----------|-----------|---------------|--------------|
-| S2-01 | M, 30 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie |
+| S2-01 | M, 30 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie (u chodzącego nie liczy się oddechów) |
 | S2-02 | K, 40 | **T3** (zielony) | Chodzi → T3 | Chodzi (podtrzymywana, ale samodzielnie) |
 | S2-03 | M, 70 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie (z przystankami) |
-| S2-04 | K, 17 | **T3** (zielony) | Chodzi → T3 | Chodzi samodzielnie |
+| S2-04 | K, 17 | **T2** (żółty) | Nie chodzi → Oddycha (4 w 15 s = 16/min ≤30) → nawrót kapilarny <2s → Wykonuje polecenia → T2 | Oparzenie stóp; spokojna, ale nie chodzi |
 | S2-05 | M, 50 | **T2** (żółty) | Nie chodzi → Oddycha (5 w 15 s = 20/min ≤30) → nawrót kapilarny <2s → Wykonuje polecenia → T2 | Oparzenie 15% TBSA, stabilny |
 | S2-06 | K, 35 | **T2** (żółty) | Nie chodzi → Oddycha (22/min ≤30) → CRT <2s → Wykonuje polecenia → T2 | Złamanie kości udowej, stabilna |
 | S2-07 | M, 45 | **T2** (żółty) | Nie chodzi → Oddycha (15 w 30 s = 30/min, czyli nie >30) → nawrót kapilarny <2s → Wykonuje polecenia → T2 | Uraz kręgosłupa, stabilny |
@@ -506,7 +516,7 @@ Znaleziony w mieszkaniu na drugim piętrze (epicentrum wybuchu). Rozległe oparz
 | S2-11 | K, 45 | **T1** (czerwony) | Nie chodzi → Oddycha (4 w 15 s = 16/min ≤30) → nawrót kapilarny <2s → **Nie wykonuje poleceń** → T1 | Uraz głowy, splątana — mówi, ale nie wykonuje poleceń |
 | S2-12 | M, 40 | **T4** (czarny) | Nie chodzi → **Nie oddycha** → Udrożnienie → **Nadal nie oddycha** → T4 | Oparzenia >60% TBSA, brak oddechu |
 
-**Rozkład:** T1: 4 | T2: 3 | T3: 4 | T4: 1
+**Rozkład:** T1: 4 | T2: 4 | T3: 3 | T4: 1
 
 ---
 
@@ -514,17 +524,17 @@ Znaleziony w mieszkaniu na drugim piętrze (epicentrum wybuchu). Rozległe oparz
 
 | Krok decyzyjny | Scenariusz 1 | Scenariusz 2 | Razem |
 |----------------|-------------|-------------|-------|
-| Chodzi? → TAK (T3) | 4× | 4× | 8× |
-| Chodzi? → NIE | 8× | 8× | 16× |
+| Chodzi? → TAK (T3) | 3× | 3× | 6× |
+| Chodzi? → NIE | 9× | 9× | 18× |
 | Oddycha? → NIE | 2× (S1-11, S1-12) | 2× (S2-09, S2-12) | 4× |
 | Udrożnienie → nadal NIE (T4) | 1× (S1-11) | 1× (S2-12) | 2× |
 | Udrożnienie → TAK (T1) | 1× (S1-12) | 1× (S2-09) | 2× |
 | RR > 30? → TAK (T1) | 1× (S1-08) | 1× (S2-08) | 2× |
-| RR ≤ 30 → dalej | 5× | 5× | 10× |
+| RR ≤ 30 → dalej | 6× | 6× | 12× |
 | CRT > 2s / brak tętna (T1) | 1× (S1-09) | 1× (S2-10) | 2× |
-| CRT ≤ 2s → dalej | 4× | 4× | 8× |
+| CRT ≤ 2s → dalej | 5× | 5× | 10× |
 | Nie wykonuje poleceń (T1) | 1× (S1-10) | 1× (S2-11) | 2× |
-| Wykonuje polecenia (T2) | 3× | 3× | 6× |
+| Wykonuje polecenia (T2) | 4× | 4× | 8× |
 
 Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obie odpowiedzi łącznie). Pacjenci S1-12 i S2-09 testują rzadko spotykany wariant: brak oddechu → po udrożnieniu oddycha → T1 (nie T4). Obie odpowiedzi każdego kroku występują teraz w każdym scenariuszu.
 
@@ -534,6 +544,8 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 
 | Pacjent | Pułapka | Częsty błąd |
 |---------|---------|-------------|
+| S1-01 | Spokojna, „to nic poważnego”, ale nie chodzi (złamanie podudzia) → T2 | Undertriage do T3 (ocena po wyglądzie i zachowaniu zamiast po chodzeniu) |
+| S1-03 | Splątana, powtarza pytania — ale chodzi → T3 | Overtriage do T1 (stosowanie kryterium „wykonuje polecenia” u pacjenta chodzącego) |
 | S1-04 | Ból klatki piersiowej, otarcia — ale chodzi → T3 | Overtriage do T2 (uczestnik może uznać uraz klatki za poważny) |
 | S1-09 | Brak tętna promieniowego mimo RR ≤30 → T1 | Pominięcie oceny perfuzji, klasyfikacja jako T2 |
 | S1-10 | Oddech i CRT w normie, ale nie wykonuje poleceń → T1 | Undertriage do T2 (uczestnik może nie sprawdzić stanu świadomości lub mylnie ocenić pojękiwanie jako „kontakt") |
@@ -541,8 +553,10 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | S1-07 | Liczba oddechów podana za 15 s (7) — trzeba przeliczyć na minutę (28/min ≤30) → T2 | Błąd przeliczenia lub overtriage z powodu „płytkiego, szybkiego” oddechu |
 | S1-08 | Liczba oddechów podana za 15 s (9) — trzeba przeliczyć (36/min >30) → T1 | Undertriage do T2 przy braku przeliczenia |
 | S1-12 | Nie oddycha, wygląda na zmarłego — dopiero po udrożnieniu dróg oddechowych pojawia się oddech (3 w 15 s = 12/min) → **T1, nie T4!** | Undertriage do T4 (brak próby udrożnienia przy „sinym, nieruchomym” pacjencie) |
+| S2-01 | Szybki oddech (9 w 15 s = 36/min) — ale chodzi → T3 | Overtriage do T1 (liczenie oddechów u chodzącego; w START pierwszym krokiem jest chodzenie) |
 | S2-02 | Oparzenie I stopnia — ale chodzi → T3 | Overtriage do T2 (uczestnik widzi „oparzenie" i eskaluje) |
 | S2-03 | Starszy, kaszle, duszność — ale chodzi → T3 | Overtriage do T2 (uczestnik może chcieć priorytetyzować z powodu wieku i inhalacji) |
+| S2-04 | Spokojna, rozmawia przez telefon, ale nie chodzi (oparzone stopy) → T2 | Undertriage do T3 (ocena po zachowaniu) |
 | S2-05 | Rozległe oparzenia (15% TBSA), silny ból, ale parametry w normie → T2 | Overtriage do T1 („oparzenie = czerwony”) |
 | S2-07 | 15 oddechów w 30 s = dokładnie 30/min; kryterium T1 to >30 → T2 | Overtriage do T1 przy wartości granicznej |
 | S2-08 | 8 oddechów w 15 s = 32/min >30 → T1 | Undertriage do T2 przy błędnym przeliczeniu |
@@ -556,12 +570,12 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 
 ## Zasady oceny dyslokacji
 
-### Kompletność dyslokacji (0-7 pkt, po 1 pkt za każdego prawidłowo zadysponowanego pacjenta)
+### Kompletność dyslokacji (0-8 pkt, po 1 pkt za każdego prawidłowo zadysponowanego pacjenta)
 
 | Kryterium | Punktacja |
 |---|---|
 | Każdy pacjent T1 (czerwony) przypisany do ZRM | +1 pkt za każdego (maks. 4 pkt) |
-| Każdy pacjent T2 (żółty) przypisany do ZRM | +1 pkt za każdego (maks. 3 pkt) |
+| Każdy pacjent T2 (żółty) przypisany do ZRM | +1 pkt za każdego (maks. 4 pkt) |
 | Pacjenci T4 (czarni) NIE przypisani do ZRM | Warunek konieczny — jeśli T4 przypisano do ZRM, odejmij 1 pkt |
 | Pacjenci T3 (zieloni) NIE przypisani do ZRM priorytetowo | Brak wpływu na punktację (T3 mogą być transportowani innym środkiem) |
 
@@ -573,7 +587,7 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | **Rozłożenie obciążenia szpitali** | Wszyscy T1 do jednego szpitala mimo pojemności innych | Nierówny rozkład, ale nie przekraczający pojemności | T1 rozłożeni między szpitale zgodnie z pojemnością |
 | **Dopasowanie typu ZRM** | ZRM P przypisany do najcięższego T1, LZRM do T2 | Brak wyraźnej logiki przypisania | LZRM lub ZRM S przypisany do najcięższego T1 |
 
-**Łączny wynik dyslokacji: kompletność (0-7) + jakość (0-6) = 0-13 pkt**
+**Łączny wynik dyslokacji: kompletność (0-8) + jakość (0-6) = 0-14 pkt**
 
 ## Scenariusz 1 — referencyjna dyslokacja
 
@@ -595,14 +609,15 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | S1-05 (uraz kręgosłupa) | T2 | ZRM P-01 | Szpital Miejski nr 2 | Stabilny, wymaga diagnostyki obrazowej |
 | S1-06 (otwarte złamanie) | T2 | ZRM P-02 | Szpital Powiatowy | Stabilna, wymaga zaopatrzenia ortopedycznego |
 | S1-07 (złamanie żeber) | T2 | ZRM S-01 | Szpital Powiatowy | Stabilny, wymaga monitorowania; Powiatowy ma pojemność 3 żółtych |
+| S1-01 (złamanie podudzia) | T2 | LZRM | Szpital Miejski nr 2 | Stabilna, wymaga zaopatrzenia ortopedycznego; Miejski ma jeszcze 1 miejsce dla żółtych |
 
-**Uwaga:** Powyższa dyslokacja jest referencyjna (optymalna). W Turze 1 wszystkie 4 ZRM trafiają do 4 pacjentów T1, więc pacjenci T2 czekają na Turę 2. W Turze 2 trzech T2 obsługują dwa ZRM P i jeden zespół S lub LZRM — to jest akceptowalne, bo żaden T1 nie czeka (kryterium „Dopasowanie typu ZRM” ocenia się tylko dla T1). Inne racjonalne przypisania są akceptowalne — kluczowe jest: (1) T1 do szpitali z OR, (2) brak przekroczenia pojemności, (3) logiczne użycie ZRM S/LZRM, (4) prawidłowa priorytetyzacja T1 przed T2 w Turze 1.
+**Uwaga:** Powyższa dyslokacja jest referencyjna (optymalna). W Turze 1 wszystkie 4 ZRM trafiają do 4 pacjentów T1, więc pacjenci T2 czekają na Turę 2. W Turze 2 czterech T2 obsługują dwa ZRM P oraz ZRM S i LZRM — to jest akceptowalne, bo żaden T1 nie czeka (kryterium „Dopasowanie typu ZRM” ocenia się tylko dla T1). Inne racjonalne przypisania są akceptowalne — kluczowe jest: (1) T1 do szpitali z OR, (2) brak przekroczenia pojemności, (3) logiczne użycie ZRM S/LZRM, (4) prawidłowa priorytetyzacja T1 przed T2 w Turze 1.
 
 **Stan pojemności po pełnej dyslokacji (Scenariusz 1):**
 | Szpital | CZER. użyte/maks. | ŻÓŁ. użyte/maks. |
 |---|---|---|
 | Szpital Uniwersytecki | 3/3 | 0/3 |
-| Szpital Miejski nr 2 | 1/2 | 1/2 |
+| Szpital Miejski nr 2 | 1/2 | 2/2 |
 | Szpital Powiatowy | 0/0 | 2/3 |
 
 ## Scenariusz 2 — referencyjna dyslokacja
@@ -625,11 +640,12 @@ Każdy krok decyzyjny algorytmu START jest testowany co najmniej dwukrotnie (obi
 | S2-05 (oparzenie 15% TBSA) | T2 | ZRM P-01 | Szpital Miejski nr 2 | Stabilny, wymaga zaopatrzenia oparzeń |
 | S2-06 (złamanie kości udowej) | T2 | ZRM P-02 | Szpital Powiatowy | Stabilna, wymaga zaopatrzenia ortopedycznego |
 | S2-07 (uraz kręgosłupa) | T2 | ZRM S-01 | Szpital Powiatowy | Stabilny, wymaga diagnostyki i monitorowania |
+| S2-04 (oparzenie stóp) | T2 | LZRM | Szpital Uniwersytecki | Oparzenie stóp (obszar specjalny), szpital z największą pojemnością dla żółtych |
 
 **Stan pojemności po pełnej dyslokacji (Scenariusz 2):**
 | Szpital | CZER. użyte/maks. | ŻÓŁ. użyte/maks. |
 |---|---|---|
-| Szpital Uniwersytecki | 3/3 | 0/3 |
+| Szpital Uniwersytecki | 3/3 | 1/3 |
 | Szpital Miejski nr 2 | 1/2 | 1/2 |
 | Szpital Powiatowy | 0/0 | 2/3 |
 
